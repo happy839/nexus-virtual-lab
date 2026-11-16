@@ -1,0 +1,1397 @@
+{
+ "cpu-i5-14400f": {
+  "zol": "Intel 酷睿 i5 14400",
+  "url": "https://detail.zol.com.cn/cpu/index1972499.shtml",
+  "score": 86
+ },
+ "cpu-i5-14600kf": {
+  "zol": "Intel 酷睿 i5 14600KF 14核20线程，睿频至高可达5.3Ghz，24M三级缓存",
+  "url": "https://detail.zol.com.cn/cpu/index1929615.shtml",
+  "score": 86
+ },
+ "cpu-i7-14700k": {
+  "zol": "Intel 酷睿 i7 14700K 酷睿14代，20核28线程， 睿频至高可达5.6Ghz",
+  "url": "https://detail.zol.com.cn/cpu/index1814492.shtml",
+  "score": 86
+ },
+ "cpu-i9-14900k": {
+  "zol": "Intel 酷睿 i9 14900K 酷睿14代，24核32线程，36M三级缓存",
+  "url": "https://detail.zol.com.cn/cpu/index1805095.shtml",
+  "score": 86
+ },
+ "cpu-r5-7600": {
+  "zol": "AMD Ryzen 5 7600X 适用类型:台式机 制作工艺:5纳米 CPU架构:Zen 3+",
+  "url": "https://detail.zol.com.cn/cpu/index1367038.shtml",
+  "score": 86
+ },
+ "cpu-r7-7800x3d": {
+  "zol": "AMD Ryzen 7 7800X3D",
+  "url": "https://detail.zol.com.cn/cpu/index1440585.shtml",
+  "score": 86
+ },
+ "cpu-r9-7950x": {
+  "zol": "AMD Ryzen 9 7950X 适用类型:台式机 CPU系列:AMD Ryzen 9 7000系列 CPU主频:4.5GHz 核心数量:十六核心 线程数量:三十二线程 二级缓存:16MB 三级缓存:64MB",
+  "url": "https://detail.zol.com.cn/cpu/index1424741.shtml",
+  "score": 86
+ },
+ "cpu-r5-5600": {
+  "zol": "AMD Ryzen 5 5600 适用类型:笔记本 CPU系列:AMD Ryzen 5 5000 制作工艺:7纳米 插槽类型:Socket AM4 内存类型:DDR4 CPU主频:3.5GHz 核心数量:六核心",
+  "url": "https://detail.zol.com.cn/cpu/index1403088.shtml",
+  "score": 86
+ },
+ "mb-b760m-a-ddr5": {
+  "zol": "微星PRO B760M-A DDR4 II",
+  "url": "https://detail.zol.com.cn/motherboard/index1984971.shtml",
+  "score": 95.9
+ },
+ "mb-z790-tuf-ddr5": {
+  "zol": "华硕TUF GAMING Z790-PLUS WIFI",
+  "url": "https://detail.zol.com.cn/motherboard/index1466011.shtml",
+  "score": 97.8
+ },
+ "mb-b760m-ds3h-ddr4": {
+  "zol": "技嘉B760M AORUS ELITE DDR4",
+  "url": "https://detail.zol.com.cn/motherboard/index1440151.shtml",
+  "score": 96.0
+ },
+ "mb-x670e-strix": {
+  "zol": "华硕ROG STRIX X670E-A GAMING WIFI 吹雪",
+  "url": "https://detail.zol.com.cn/motherboard/index1430816.shtml",
+  "score": 97.4
+ },
+ "mb-b550m-vdh": {
+  "zol": "微星MAG B550M MORTAR WIFI 11路供电，支持PCIE-4.0，2.5G有线网卡，WiFi6，M.2冰霜铠甲",
+  "url": "https://detail.zol.com.cn/motherboard/index1327592.shtml",
+  "score": 93.8
+ },
+ "ram-16-ddr5-5600": {
+  "zol": "英睿达16GB DDR5 5600 笔记本内存条 颗粒内置，ECC智能纠错，全面支持新一代CPU",
+  "url": "https://detail.zol.com.cn/memory/index1708969.shtml",
+  "score": 94.6
+ },
+ "ram-32-ddr5-6000": {
+  "zol": "金士顿FURY Beast 32GB DDR5 6000 白色款",
+  "url": "https://detail.zol.com.cn/memory/index1788673.shtml",
+  "score": 97.8
+ },
+ "ram-16-ddr4-3200": {
+  "zol": "金士顿FURY Beast 16GB DDR4 3200特别版",
+  "url": "https://detail.zol.com.cn/memory/index1432066.shtml",
+  "score": 95.6
+ },
+ "ram-32-ddr4-3600": {
+  "zol": "海盗船复仇者LPX 32GB DDR4 3600 适用类型:台式机 容量描述:单条（32GB） 内存类型:DDR4 内存主频:3600MHz 内存容量:32GB 针脚数:288pin CL延迟:18",
+  "url": "https://detail.zol.com.cn/memory/index1328685.shtml",
+  "score": 92.1
+ },
+ "ssd-990evo-2t": {
+  "zol": "三星990 PRO NVMe M.2散热片版",
+  "url": "https://detail.zol.com.cn/series/626/10716527_1.html",
+  "score": 95.9
+ },
+ "ssd-sn850x-2t": {
+  "zol": "西部数据WD_BLACK SN850X",
+  "url": "https://detail.zol.com.cn/series/626/10717315_1.html",
+  "score": 97.9
+ },
+ "ssd-nv2-500g": {
+  "zol": "金士顿NV1 存储容量:500GB 接口类型:M.2 PCIe接口（NGFF） 闪存架构:QLC四层单元 读取速度:2100MB/s 质保期限:3年 产品定位:消费类 写入速度:1700MB/s",
+  "url": "https://detail.zol.com.cn/series/626/33506_1.html",
+  "score": 91.9
+ },
+ "ssd-t705-4t": {
+  "zol": "英睿达T705 Gen5 美光原厂232层TLC颗粒，读速高达14100MB/s，冷酷马甲散热",
+  "url": "https://detail.zol.com.cn/series/626/10858326_1.html",
+  "score": 94.3
+ },
+ "gpu-rtx3050-6g": {
+  "zol": "NVIDIA GeForce RTX 3050显卡 3D API:DirectX 12，OpenGL 4.6 显卡芯片:GeForce RTX 3050 显存类型:GDDR6 显存位宽:128bit 显存容量:8GB 最大分辨率:7680×4320 I/O接口:1×HDMI接口，2×DisplayPort接口",
+  "url": "https://detail.zol.com.cn/vga/index1395284.shtml",
+  "score": 86
+ },
+ "gpu-rtx4060-8g": {
+  "zol": "七彩虹iGame GeForce RTX 4060 Ultra W DUO 8GB",
+  "url": "https://detail.zol.com.cn/vga/index1794057.shtml",
+  "score": 86
+ },
+ "gpu-rtx4070s-12g": {
+  "zol": "七彩虹战斧 GeForce RTX 4070 Ti SUPER 豪华版 16GB",
+  "url": "https://detail.zol.com.cn/vga/index1980409.shtml",
+  "score": 86
+ },
+ "gpu-rtx4080s-16g": {
+  "zol": "七彩虹iGame GeForce RTX 4080 SUPER Ultra W OC 16GB 漫画RGB，三风扇散热，一键超频",
+  "url": "https://detail.zol.com.cn/vga/index1980420.shtml",
+  "score": 86
+ },
+ "gpu-rtx4090-24g": {
+  "zol": "NVIDIA GeForce RTX 4090 24GB公版FE 24GB，DLSS3，16384核心",
+  "url": "https://detail.zol.com.cn/vga/index1406879.shtml",
+  "score": 86
+ },
+ "gpu-rx7600-8g": {
+  "zol": "AMD RX 7600",
+  "url": "https://detail.zol.com.cn/vga/index1629066.shtml",
+  "score": 86
+ },
+ "gpu-rx7900xtx-24g": {
+  "zol": "讯景RADEON RX 7900 XTX 24GB 海外版Pro 电竞显卡，设计显卡，三风扇",
+  "url": "https://detail.zol.com.cn/vga/index1971177.shtml",
+  "score": 86
+ },
+ "gpu-a4000-16g": {
+  "zol": "NVIDIA RTX A4000 NVIDIA Ampere 架构，第二代 RT Core，单插槽外形规格",
+  "url": "https://detail.zol.com.cn/vga/index1385304.shtml",
+  "score": 86
+ },
+ "psu-650-gold": {
+  "zol": "酷冷至尊V650 Gold",
+  "url": "https://detail.zol.com.cn/power/index1295667.shtml",
+  "score": 85.9
+ },
+ "psu-750-gold": {
+  "zol": "海韵FOCUS v5 GX 750W 白金认证，全模组化，支持宽幅",
+  "url": "https://detail.zol.com.cn/power/index2164678.shtml",
+  "score": 85.1
+ },
+ "psu-850-gold": {
+  "zol": "九州风神PQ850G-PD 全新升级，强力供电，高效稳定",
+  "url": "https://detail.zol.com.cn/power/index2116590.shtml",
+  "score": 83.2
+ },
+ "psu-1000-platinum": {
+  "zol": "Seasonic（海韵）VERTEX PX-1000 白金牌，主动式，温控",
+  "url": "https://detail.zol.com.cn/power/index1935240.shtml",
+  "score": 85.0
+ },
+ "cool-lp-150": {
+  "zol": "利民AXP90-X47 4热管，回流焊，金属背板扣",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424274.shtml",
+  "score": 83.3
+ },
+ "cool-ak400": {
+  "zol": "九州风神冰立方 AK400 散热器类型:CPU散热器 散热方式:风冷，热管 风扇尺寸:120×120×25mm 噪音:≤28dB 适用范围:Intel LGA 1700\r\nAMD AM4 轴承类型:流体动态轴承（FDB） 最高转数:1850RPM",
+  "url": "https://detail.zol.com.cn/cooling_product/index1402840.shtml",
+  "score": 78.1
+ },
+ "cool-pa120": {
+  "zol": "利民Peerless Assassin 120 绝双刺客 逆重力热管散热器，支持双平台，全金属设计",
+  "url": "https://detail.zol.com.cn/cooling_product/index1367396.shtml",
+  "score": 84.7
+ },
+ "cool-nhd15": {
+  "zol": "猫头鹰NH-D15 G2 风冷散热，性能更好，尺寸更小",
+  "url": "https://detail.zol.com.cn/cooling_product/index2143969.shtml",
+  "score": 95.3
+ },
+ "mon-27-1440": {
+  "zol": "AOC Q27G3XMN",
+  "url": "https://detail.zol.com.cn/lcd/index1815116.shtml",
+  "score": 83.8
+ },
+ "kb-k845": {
+  "zol": "罗技K845口红佳人 产品定位:机械键盘 连接方式:有线 键盘接口:USB 按键数:104键 按键技术:机械轴 多媒体快捷键:支持 背光功能:支持",
+  "url": "https://detail.zol.com.cn/ergonomic_keyboard/index1348411.shtml",
+  "score": 92.9
+ },
+ "mouse-m100": {
+  "zol": "罗技M100R二代鼠标 3按键设计，左右手通用，即插即用，滚动加缩放功能",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index366087.shtml",
+  "score": 94.9
+ },
+ "mouse-g502": {
+  "zol": "罗技G502 HERO游戏鼠标 适用类型:竞技游戏 鼠标大小:大鼠 工作方式:光电 连接方式:有线 鼠标接口:USB 最高分辨率:25600dpi 人体工学:右手设计",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1230541.shtml",
+  "score": 94.5
+ },
+ "cpu-i3-12100f": {
+  "zol": "Intel 酷睿 i3 12100 适用类型:台式机 CPU系列:酷睿i3 12代系列 制作工艺:Intel 7（10纳米） 核心代号:Alder Lake 插槽类型:LGA 1700 内存类型:DDR5 4800MHz，DDR4 3200MHz CPU主频:3.3GHz",
+  "url": "https://detail.zol.com.cn/cpu/index1394655.shtml",
+  "score": 86
+ },
+ "cpu-i5-12400f": {
+  "zol": "Intel 酷睿 i5 12400F 适用类型:台式机 CPU系列:酷睿i5 12代系列 制作工艺:Intel 7 核心代号:Alder Lake-S 插槽类型:LGA 1700 CPU主频:2.5GHz 核心数量:六核心",
+  "url": "https://detail.zol.com.cn/cpu/index1338644.shtml",
+  "score": 86
+ },
+ "cpu-i5-13400f": {
+  "zol": "Intel 酷睿 i5 13400F",
+  "url": "https://detail.zol.com.cn/cpu/index1440555.shtml",
+  "score": 86
+ },
+ "cpu-i7-12700f": {
+  "zol": "Intel 酷睿 i7 12700KF 适用类型:台式机 CPU系列:酷睿i7 12代系列 制作工艺:Intel 7 核心代号:Alder Lake 插槽类型:LGA 1700 CPU主频:3.6GHz 核心数量:十二核心",
+  "url": "https://detail.zol.com.cn/cpu/index1393369.shtml",
+  "score": 86
+ },
+ "cpu-r5-5500": {
+  "zol": "AMD Ryzen 5 5600 适用类型:笔记本 CPU系列:AMD Ryzen 5 5000 制作工艺:7纳米 插槽类型:Socket AM4 内存类型:DDR4 CPU主频:3.5GHz 核心数量:六核心",
+  "url": "https://detail.zol.com.cn/cpu/index1403088.shtml",
+  "score": 86
+ },
+ "cpu-r7-5700x": {
+  "zol": "AMD Ryzen 7 5700X 适用类型:笔记本 CPU系列:AMD Ryzen 7 5000 制作工艺:7纳米 插槽类型:Socket AM4 内存类型:DDR4 CPU主频:3.4GHz 核心数量:八核心",
+  "url": "https://detail.zol.com.cn/cpu/index1403089.shtml",
+  "score": 86
+ },
+ "cpu-r7-9700x": {
+  "zol": "AMD Ryzen 7 9700X",
+  "url": "https://detail.zol.com.cn/cpu/index2018966.shtml",
+  "score": 86
+ },
+ "cpu-r9-9950x": {
+  "zol": "AMD Ryzen 9 9950X3D",
+  "url": "https://detail.zol.com.cn/cpu/index2118101.shtml",
+  "score": 86
+ },
+ "mb-h610m-ddr4": {
+  "zol": "技嘉H610M GAMING WIFI DDR4",
+  "url": "https://detail.zol.com.cn/motherboard/index2070826.shtml",
+  "score": 95.8
+ },
+ "mb-h610m-ddr5": {
+  "zol": "华硕PRIME H610M-K ARGB",
+  "url": "https://detail.zol.com.cn/motherboard/index1929867.shtml",
+  "score": 97.9
+ },
+ "mb-a620m-k": {
+  "zol": "华硕PRIME A620M-K",
+  "url": "https://detail.zol.com.cn/motherboard/index1929865.shtml",
+  "score": 97.9
+ },
+ "mb-b550-aorus": {
+  "zol": "技嘉B550M AORUS ELITE 主芯片组:AMD B550 CPU插槽:Socket AM4 内存类型:4×DDR4 DIMM USB接口:基于CPU：\r\n4×USB3.2 Gen1接口（背板）\r\n基于芯片组：\r\n2×USB3.2 Gen1接口（2内置），6×USB2.0/1.1接口（背板） PCI-E标准:PCI-E 4.0 存储接口:2×M.2接口，4×SATA III接口",
+  "url": "https://detail.zol.com.cn/motherboard/index1331148.shtml",
+  "score": 90.0
+ },
+ "mb-b650e-master": {
+  "zol": "技嘉B650E AORUS MASTER",
+  "url": "https://detail.zol.com.cn/motherboard/index1430315.shtml",
+  "score": 97.6
+ },
+ "mb-x870-tomahawk": {
+  "zol": "微星MAG X870 TOMAHAWK WIFI 14+2+1相路智能供电，显卡快拆设计",
+  "url": "https://detail.zol.com.cn/motherboard/index2108986.shtml",
+  "score": 97.1
+ },
+ "ram-8-ddr4-2666": {
+  "zol": "金士顿8GB DDR4 2666（KVR26N19S8/8） 全平台兼容，可靠节能，标准版型设计",
+  "url": "https://detail.zol.com.cn/memory/index1177300.shtml",
+  "score": 94.7
+ },
+ "ssd-mx500-1t": {
+  "zol": "英睿达MX500 SATA 存储容量:1TB 接口类型:SATA3（6Gbps） 闪存架构:TLC三层单元 读取速度:560MB/s 硬盘尺寸:2.5英寸 外形尺寸:130.18×130.18×19.05mm 产品重量:142g",
+  "url": "https://detail.zol.com.cn/series/626/23907_1.html",
+  "score": 91.0
+ },
+ "ssd-970evo-1t": {
+  "zol": "三星970 EVO Plus NVMe M.2 TLC闪存架构，NVMe M.2接口，三星Phoenix控制器",
+  "url": "https://detail.zol.com.cn/series/626/29949_1.html",
+  "score": 96.5
+ },
+ "ssd-9100pro-4t": {
+  "zol": "三星9100 PRO NVMe协议，PCIe5.0*4，读速14800MB/S",
+  "url": "https://detail.zol.com.cn/series/626/10912519_1.html",
+  "score": 95.0
+ },
+ "hdd-exos-16t": {
+  "zol": "希捷银河Exos X16 16TB 7200转 256MB SATA3（ST16000NM001G） SATA接口?，3.5英寸，企业级硬盘",
+  "url": "https://detail.zol.com.cn/hard_drives/index1297921.shtml",
+  "score": 95.5
+ },
+ "gpu-gt1030-2g": {
+  "zol": "七彩虹GeForce GT1030 黄金版 2G V7 显卡芯片:GeForce GT 1030 制作工艺:14纳米 散热方式:散热风扇 显存类型:GDDR5 显存位宽:64bit 显存容量:2GB 接口类型:PCI Express 3.0 4X",
+  "url": "https://detail.zol.com.cn/vga/index1385242.shtml",
+  "score": 86
+ },
+ "gpu-rx6500xt-4g": {
+  "zol": "AMD Radeon RX 6500 XT显卡 散热方式:散热风扇 显卡芯片:Radeon RX 6500 XT 制作工艺:6纳米 显存类型:GDDR6 显存容量:4GB 显存位宽:64bit 最大分辨率:7680×4320",
+  "url": "https://detail.zol.com.cn/vga/index1395282.shtml",
+  "score": 86
+ },
+ "gpu-rtx3060-12g": {
+  "zol": "NVIDIA GeForce RTX 3060 12G NVIDIA Ampere架构，12GB超大显存，170w最大功耗",
+  "url": "https://detail.zol.com.cn/vga/index1355946.shtml",
+  "score": 86
+ },
+ "gpu-rtx4060ti-16g": {
+  "zol": "微星GeForce RTX 4060 Ti VENTUS 3X 16G OC",
+  "url": "https://detail.zol.com.cn/vga/index1958490.shtml",
+  "score": 86
+ },
+ "gpu-rx7800xt-16g": {
+  "zol": "AMD RX 7800 XT 显卡 5nm，RDNA3架构，16GB GDDR6",
+  "url": "https://detail.zol.com.cn/vga/index1857618.shtml",
+  "score": 86
+ },
+ "psu-450-bronze": {
+  "zol": "酷冷至尊MWE BRONZE 450W（MPX-4501-ACAAB-CN） GX450升级版,MWE铜牌",
+  "url": "https://detail.zol.com.cn/power/index1227716.shtml",
+  "score": 84.3
+ },
+ "psu-750-platinum": {
+  "zol": "长城PRIME 750W 银牌能效，智能温控，12V大电流",
+  "url": "https://detail.zol.com.cn/power/index1899926.shtml",
+  "score": 85.2
+ },
+ "psu-850-platinum": {
+  "zol": "振华LEADEX PE 850W 全模组化，白金认证，卓越散热",
+  "url": "https://detail.zol.com.cn/power/index2181664.shtml",
+  "score": 85.5
+ },
+ "psu-1000-gold": {
+  "zol": "Phanteks AMP 1000W Gold 标配PCIE5.0，风扇启停，全日系电容",
+  "url": "https://detail.zol.com.cn/power/index1981471.shtml",
+  "score": 84.7
+ },
+ "psu-1300-platinum": {
+  "zol": "振华LEADEX VII 1300W 十年保固，三重认证，八大保护",
+  "url": "https://detail.zol.com.cn/power/index1980871.shtml",
+  "score": 85.4
+ },
+ "psu-1600-titanium": {
+  "zol": "海韵PRIME PX-1600 白金牌，智能启停，原生12V-2×6 PCIe5",
+  "url": "https://detail.zol.com.cn/power/index2105041.shtml",
+  "score": 84.8
+ },
+ "cool-nhu12s": {
+  "zol": "猫头鹰NH-U12S 散热器类型:CPU散热器 散热方式:风冷，热管，散热片 噪音:22.4dB 适用范围:Intel LGA 2011/1150/115x\r\nAMD AM2+/AM2+/AM3/AM3+/FM1/FM2 最高转数:1500RPM 智能温控:支持智能温控 热管数量:5个",
+  "url": "https://detail.zol.com.cn/cooling_product/index363593.shtml",
+  "score": 89.7
+ },
+ "cool-r4000": {
+  "zol": "超频三东海R4000S 4热管，黑化鳍片，AM4平台",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424638.shtml",
+  "score": 83.2
+ },
+ "mon-24-esports": {
+  "zol": "Redmi  G24 高清屏幕，丰富色彩，细节丰富",
+  "url": "https://detail.zol.com.cn/lcd/index2029668.shtml",
+  "score": 85.6
+ },
+ "kb-61-tri": {
+  "zol": "罗技G613机械键盘 高效节能，双重连接技术，一键切换",
+  "url": "https://detail.zol.com.cn/keyboard/index1364220.shtml",
+  "score": 83.2
+ },
+ "kb-k380": {
+  "zol": "罗技K380 LINE FRIENDS 产品定位:超薄键盘 连接方式:无线（蓝牙） 键盘接口:USB 按键数:87键 多媒体快捷键:支持 人体工学:支持 系统支持:Windows，Mac",
+  "url": "https://detail.zol.com.cn/ergonomic_keyboard/index1331913.shtml",
+  "score": 79.7
+ },
+ "kb-v500": {
+  "zol": "雷柏V500PRO草莓牛奶背光游戏机械键盘 雷柏自主轴，PBT透光键帽，悬浮式键帽",
+  "url": "https://detail.zol.com.cn/ergonomic_keyboard/index1367369.shtml",
+  "score": 82.3
+ },
+ "mouse-g304": {
+  "zol": "罗技G304 X-EH版 HERO传感器，轻量化，LIGHTSPEED无线技术",
+  "url": "https://detail.zol.com.cn/mice/index2158611.shtml",
+  "score": 82.6
+ },
+ "spk-r101v": {
+  "zol": "漫步者R101V 木质细长机身，强劲低音效果",
+  "url": "https://detail.zol.com.cn/speaker/index151736.shtml",
+  "score": 83.5
+ },
+ "spk-r501bt": {
+  "zol": "漫步者R501BT 音箱类型:电脑音箱，低音炮音箱 音箱系统:5.1声道 有源无源:有源 调节方式:旋钮，遥控 防磁功能:支持 音箱材质:木质 供电方式:电源：220V/50Hz",
+  "url": "https://detail.zol.com.cn/speaker/index1248287.shtml",
+  "score": 80.1
+ },
+ "cpu-i3-13100f": {
+  "zol": "Intel 酷睿 i3 13100F",
+  "url": "https://detail.zol.com.cn/cpu/index1440455.shtml",
+  "score": 86
+ },
+ "cpu-i5-13400": {
+  "zol": "Intel 酷睿 i5 13400F",
+  "url": "https://detail.zol.com.cn/cpu/index1440555.shtml",
+  "score": 86
+ },
+ "cpu-i5-13600kf": {
+  "zol": "Intel 酷睿 i5 13600K",
+  "url": "https://detail.zol.com.cn/cpu/index1428846.shtml",
+  "score": 86
+ },
+ "cpu-i5-14400": {
+  "zol": "Intel 酷睿 i5 14400",
+  "url": "https://detail.zol.com.cn/cpu/index1972499.shtml",
+  "score": 86
+ },
+ "cpu-i5-14500": {
+  "zol": "Intel酷睿i5 14500",
+  "url": "https://detail.zol.com.cn/cpu/index1972503.shtml",
+  "score": 86
+ },
+ "cpu-i7-13700k": {
+  "zol": "Intel 酷睿 i7 13700K 适用类型:台式机 CPU系列:酷睿i7 13代系列 制作工艺:10纳米 插槽类型:LGA 1700 核心数量:十六核心 线程数量:二十四线程 最高睿频:5.3GHz",
+  "url": "https://detail.zol.com.cn/cpu/index1428845.shtml",
+  "score": 86
+ },
+ "cpu-i7-14700kf": {
+  "zol": "Intel 酷睿 i7 14700K 酷睿14代，20核28线程， 睿频至高可达5.6Ghz",
+  "url": "https://detail.zol.com.cn/cpu/index1814492.shtml",
+  "score": 86
+ },
+ "cpu-i9-13900k": {
+  "zol": "Intel 酷睿 i9 13900K",
+  "url": "https://detail.zol.com.cn/cpu/index1428844.shtml",
+  "score": 86
+ },
+ "cpu-r5-3600": {
+  "zol": "Intel 酷睿 i5 13600K",
+  "url": "https://detail.zol.com.cn/cpu/index1428846.shtml",
+  "score": 86
+ },
+ "cpu-r5-5600x": {
+  "zol": "AMD Ryzen 5 5600 适用类型:笔记本 CPU系列:AMD Ryzen 5 5000 制作工艺:7纳米 插槽类型:Socket AM4 内存类型:DDR4 CPU主频:3.5GHz 核心数量:六核心",
+  "url": "https://detail.zol.com.cn/cpu/index1403088.shtml",
+  "score": 86
+ },
+ "cpu-r7-5800x3d": {
+  "zol": "AMD Ryzen 7 5800X 8核心/16线程，AM4接口，3.8GHz，105W",
+  "url": "https://detail.zol.com.cn/cpu/index1342130.shtml",
+  "score": 86
+ },
+ "cpu-r9-5900x": {
+  "zol": "AMD Ryzen 9 5900X 12核心/24线程，3.7GHz，105W，6MB二级缓存",
+  "url": "https://detail.zol.com.cn/cpu/index1340449.shtml",
+  "score": 86
+ },
+ "cpu-r5-7500f": {
+  "zol": "AMD Ryzen 7 5700X 适用类型:笔记本 CPU系列:AMD Ryzen 7 5000 制作工艺:7纳米 插槽类型:Socket AM4 内存类型:DDR4 CPU主频:3.4GHz 核心数量:八核心",
+  "url": "https://detail.zol.com.cn/cpu/index1403089.shtml",
+  "score": 86
+ },
+ "cpu-r5-9600x": {
+  "zol": "AMD Ryzen 5 9600X",
+  "url": "https://detail.zol.com.cn/cpu/index2018967.shtml",
+  "score": 86
+ },
+ "cpu-r7-7700": {
+  "zol": "Intel 酷睿i7 7700 4核心/8线程，LGA 1151，3.6GHz，8M三级缓存",
+  "url": "https://detail.zol.com.cn/cpu/index1159128.shtml",
+  "score": 86
+ },
+ "cpu-r7-9800x3d": {
+  "zol": "AMD Ryzen 7 9800X3D",
+  "url": "https://detail.zol.com.cn/cpu/index2113342.shtml",
+  "score": 86
+ },
+ "cpu-r7-9850x3d": {
+  "zol": "AMD Ryzen 7 9850X3D",
+  "url": "https://detail.zol.com.cn/cpu/index2158673.shtml",
+  "score": 86
+ },
+ "cpu-r9-7950x3d": {
+  "zol": "AMD Ryzen 9 7950X 适用类型:台式机 CPU系列:AMD Ryzen 9 7000系列 CPU主频:4.5GHz 核心数量:十六核心 线程数量:三十二线程 二级缓存:16MB 三级缓存:64MB",
+  "url": "https://detail.zol.com.cn/cpu/index1424741.shtml",
+  "score": 86
+ },
+ "cpu-r9-7900x": {
+  "zol": "AMD Ryzen 9 7900X 适用类型:台式机 CPU系列:AMD Ryzen 9 7000系列 CPU主频:4.7GHz 核心数量:十二核心 线程数量:二十四线程 二级缓存:12MB 三级缓存:64MB",
+  "url": "https://detail.zol.com.cn/cpu/index1424742.shtml",
+  "score": 86
+ },
+ "cpu-r9-9900x": {
+  "zol": "AMD Ryzen 9 9900X",
+  "url": "https://detail.zol.com.cn/cpu/index2018965.shtml",
+  "score": 86
+ },
+ "gpu-rtx5090-32g": {
+  "zol": "NVIDIA RTX 5090",
+  "url": "https://detail.zol.com.cn/vga/index2118113.shtml",
+  "score": 86
+ },
+ "gpu-rtx5080-16g": {
+  "zol": "影驰GeForce RTX 5080 金属大师白金版",
+  "url": "https://detail.zol.com.cn/vga/index2119814.shtml",
+  "score": 86
+ },
+ "gpu-rtx5070ti-16g": {
+  "zol": "华硕TUF-RTX5070TI-O16G 双滚珠轴承风扇，3.125插槽设计，DLSS4",
+  "url": "https://detail.zol.com.cn/vga/index2121275.shtml",
+  "score": 86
+ },
+ "gpu-rtx5070-12g": {
+  "zol": "华硕TUF-RTX5070TI-O16G 双滚珠轴承风扇，3.125插槽设计，DLSS4",
+  "url": "https://detail.zol.com.cn/vga/index2121275.shtml",
+  "score": 86
+ },
+ "gpu-rtx5060ti-16g": {
+  "zol": "技嘉GeForce RTX 5060 Ti GAMING OC 16G 风之力散热系统，双BIOS模式，RGB灯光",
+  "url": "https://detail.zol.com.cn/vga/index2130983.shtml",
+  "score": 86
+ },
+ "gpu-rtx5060-8g": {
+  "zol": "技嘉GeForce RTX 5060 Ti GAMING OC 16G 风之力散热系统，双BIOS模式，RGB灯光",
+  "url": "https://detail.zol.com.cn/vga/index2130983.shtml",
+  "score": 86
+ },
+ "gpu-rtx5050-8g": {
+  "zol": "华硕PRIME-RTX5050-O8G 双滚珠轴流风扇，2.5槽设计，双 BIOS",
+  "url": "https://detail.zol.com.cn/vga/index2162743.shtml",
+  "score": 86
+ },
+ "gpu-rtx4090d-24g": {
+  "zol": "NVIDIA GeForce RTX 4090 24GB公版FE 24GB，DLSS3，16384核心",
+  "url": "https://detail.zol.com.cn/vga/index1406879.shtml",
+  "score": 86
+ },
+ "gpu-rtx4070tis-16g": {
+  "zol": "七彩虹战斧 GeForce RTX 4070 Ti SUPER 豪华版 16GB",
+  "url": "https://detail.zol.com.cn/vga/index1980409.shtml",
+  "score": 86
+ },
+ "gpu-rtx4070ti-12g": {
+  "zol": "华硕TUF-RTX4070TI-12G-GAMING",
+  "url": "https://detail.zol.com.cn/vga/index1440594.shtml",
+  "score": 86
+ },
+ "gpu-rtx4070-12g": {
+  "zol": "华硕DUAL-RTX4070-12G",
+  "url": "https://detail.zol.com.cn/vga/index1511486.shtml",
+  "score": 86
+ },
+ "gpu-rtx4060ti-8g": {
+  "zol": "微星GeForce RTX 4060 Ti VENTUS 3X 16G OC",
+  "url": "https://detail.zol.com.cn/vga/index1958490.shtml",
+  "score": 86
+ },
+ "gpu-rtx3090-24g": {
+  "zol": "NVIDIA GeForce RTX 3090显卡 NVIDIA Ampere架构，24GB超大显存，350w最大功耗，双风扇强劲散热",
+  "url": "https://detail.zol.com.cn/vga/index1338284.shtml",
+  "score": 86
+ },
+ "gpu-rtx3080ti-12g": {
+  "zol": "技嘉GeForce RTX 3080 Ti GAMING OC 12G 显卡芯片:GeForce RTX 3080Ti 制作工艺:8纳米 散热方式:三风扇散热 显存类型:GDDR6X 显存位宽:384bit 显存容量:12GB 接口类型:PCI Express 4.0 16X",
+  "url": "https://detail.zol.com.cn/vga/index1375668.shtml",
+  "score": 86
+ },
+ "gpu-rtx3080-10g": {
+  "zol": "NVIDIA GeForce RTX 3080显卡 NVIDIA Ampere架构，10GB超大显存，320w最大功耗，三风扇强劲散热",
+  "url": "https://detail.zol.com.cn/vga/index1338280.shtml",
+  "score": 86
+ },
+ "gpu-rtx3070ti-8g": {
+  "zol": "NVIDIA GeForce RTX 3070 Ti NVIDIA Ampere 架构，SM多单元流处理器，DLSS AI加速",
+  "url": "https://detail.zol.com.cn/vga/index1373070.shtml",
+  "score": 86
+ },
+ "gpu-rtx3070-8g": {
+  "zol": "NVIDIA GeForce RTX 3070 Ti NVIDIA Ampere 架构，SM多单元流处理器，DLSS AI加速",
+  "url": "https://detail.zol.com.cn/vga/index1373070.shtml",
+  "score": 86
+ },
+ "gpu-rtx3060ti-8g": {
+  "zol": "NVIDIA GeForce RTX 3060 Ti显卡 NVIDIA Ampere架构，8GB超大显存，200w最大功耗，双风扇强劲散热",
+  "url": "https://detail.zol.com.cn/vga/index1350133.shtml",
+  "score": 86
+ },
+ "gpu-rtx3050-8g": {
+  "zol": "NVIDIA GeForce RTX 3050显卡 3D API:DirectX 12，OpenGL 4.6 显卡芯片:GeForce RTX 3050 显存类型:GDDR6 显存位宽:128bit 显存容量:8GB 最大分辨率:7680×4320 I/O接口:1×HDMI接口，2×DisplayPort接口",
+  "url": "https://detail.zol.com.cn/vga/index1395284.shtml",
+  "score": 86
+ },
+ "gpu-rtx2060-6g": {
+  "zol": "七彩虹iGame GeForce RTX 2060 Ultra 基于TU106显示核心打造，装甲背板，3*90mm负载变速散热风扇",
+  "url": "https://detail.zol.com.cn/vga/index1251900.shtml",
+  "score": 86
+ },
+ "gpu-rx9070xt-16g": {
+  "zol": "瀚铠Radeon RX 9070 XT 红色超合金PRO 高品质PCB板材，三风扇强劲散热，智能温控启停",
+  "url": "https://detail.zol.com.cn/vga/index2181691.shtml",
+  "score": 86
+ },
+ "gpu-rx9070-16g": {
+  "zol": "瀚铠Radeon RX 9070 XT 红色超合金PRO 高品质PCB板材，三风扇强劲散热，智能温控启停",
+  "url": "https://detail.zol.com.cn/vga/index2181691.shtml",
+  "score": 86
+ },
+ "gpu-rx9060xt-16g": {
+  "zol": "蓝宝石NITRO+氮动 RX 9060 XT OC 16G D6 9相数位电源，双滚珠轴承风扇，金属背板",
+  "url": "https://detail.zol.com.cn/vga/index2131082.shtml",
+  "score": 86
+ },
+ "gpu-rx7900xt-20g": {
+  "zol": "讯景RADEON RX 7900 XTX 24GB 海外版Pro 电竞显卡，设计显卡，三风扇",
+  "url": "https://detail.zol.com.cn/vga/index1971177.shtml",
+  "score": 86
+ },
+ "gpu-rx7700xt-12g": {
+  "zol": "蓝宝石RX 7700 XT 12G D6 极地版OC",
+  "url": "https://detail.zol.com.cn/vga/index1857623.shtml",
+  "score": 86
+ },
+ "gpu-rx6900xt-16g": {
+  "zol": "AMD Radeon RX 6900 XT显卡 AMD RDNA2架构，16GB超大显存，300w最大功耗，三风扇强劲散热",
+  "url": "https://detail.zol.com.cn/vga/index1340262.shtml",
+  "score": 86
+ },
+ "gpu-rx6800xt-16g": {
+  "zol": "AMD Radeon RX 6800 XT显卡 AMD RDNA2架构，16GB超大显存，300w最大功耗，三风扇强劲散热",
+  "url": "https://detail.zol.com.cn/vga/index1345117.shtml",
+  "score": 86
+ },
+ "gpu-rx6700xt-12g": {
+  "zol": "AMD Radeon RX 6700 XT显卡 AMD FidelityFX，Radeon 图像锐化，Radeon Anti-Lag，Radeon Boost VRS",
+  "url": "https://detail.zol.com.cn/vga/index1361600.shtml",
+  "score": 86
+ },
+ "gpu-rx6600xt-8g": {
+  "zol": "AMD Radeon RX 6600 XT显卡 AMD RDNA 2计算单元，AMD Infinity Cache，8GB GDDR6显存",
+  "url": "https://detail.zol.com.cn/vga/index1370318.shtml",
+  "score": 86
+ },
+ "gpu-rx6600-8g": {
+  "zol": "盈通Radeon RX6600 8GD6 大地之神 RDNA2架构，滚珠静音风扇，镀镍铜管散热器",
+  "url": "https://detail.zol.com.cn/vga/index1391587.shtml",
+  "score": 86
+ },
+ "gpu-a2000-12g": {
+  "zol": "NVIDIA RTX A2000 12G 散热方式:主动式 显卡芯片:GeForce RTX A2000 显存类型:GDDR6 显存容量:12GB 显存位宽:192bit 接口类型:PCI Express 4.0 16X I/O接口:4×Mini DisplayPort1.4接口",
+  "url": "https://detail.zol.com.cn/vga/index1400012.shtml",
+  "score": 86
+ },
+ "gpu-rtx4000ada-20g": {
+  "zol": "NVIDIA RTX A4000 NVIDIA Ampere 架构，第二代 RT Core，单插槽外形规格",
+  "url": "https://detail.zol.com.cn/vga/index1385304.shtml",
+  "score": 86
+ },
+ "mb-h610m-d5": {
+  "zol": "微星PRO H610M-E DDR4",
+  "url": "https://detail.zol.com.cn/motherboard/index1544325.shtml",
+  "score": 84.0
+ },
+ "mb-b660m-d4": {
+  "zol": "技嘉B660M AORUS ELITE AX DDR4",
+  "url": "https://detail.zol.com.cn/motherboard/index1416161.shtml",
+  "score": 83.5
+ },
+ "mb-b660-atx": {
+  "zol": "华硕PRIME B660-PLUS D4 主芯片组:Intel B660 CPU插槽:LGA 1700 内存类型:4×DDR4 DIMM PCI-E标准:PCI-E 4.0 存储接口:2×M.2接口，4×SATA III接口 集成芯片:声卡/网卡 音频芯片:集成Realtek 7.1声道音效芯片",
+  "url": "https://detail.zol.com.cn/motherboard/index1396974.shtml",
+  "score": 79.5
+ },
+ "mb-b760m-d4": {
+  "zol": "精粤B760M GAMING D4",
+  "url": "https://detail.zol.com.cn/motherboard/index1654621.shtml",
+  "score": 86.0
+ },
+ "mb-b760-atx": {
+  "zol": "华硕PRIME B760-PLUS D4",
+  "url": "https://detail.zol.com.cn/motherboard/index1465775.shtml",
+  "score": 85.9
+ },
+ "mb-b760i-itx": {
+  "zol": "华硕ROG STRIX B760-I GAMING WIFI",
+  "url": "https://detail.zol.com.cn/motherboard/index1440079.shtml",
+  "score": 86.0
+ },
+ "mb-z790-d5": {
+  "zol": "微星MPG Z790 EDGE WIFI DDR4 4插槽，DDR4，LGA1700",
+  "url": "https://detail.zol.com.cn/motherboard/index1429464.shtml",
+  "score": 84.9
+ },
+ "mb-z790-d4": {
+  "zol": "华硕ROG STRIX Z790-A GAMING WIFI S",
+  "url": "https://detail.zol.com.cn/motherboard/index1984978.shtml",
+  "score": 85.8
+ },
+ "mb-h810m": {
+  "zol": "技嘉H810M K 内存支持6400MT/s，6(3+1+2)相供电，干兆高速网络",
+  "url": "https://detail.zol.com.cn/motherboard/index2161555.shtml",
+  "score": 82.6
+ },
+ "mb-b860m": {
+  "zol": "msi微星MAG B860M MORTAR WIFI LGA 1851插槽，支持DDR5内存 ，WiFi7",
+  "url": "https://detail.zol.com.cn/motherboard/index2118276.shtml",
+  "score": 84.5
+ },
+ "mb-z890-atx": {
+  "zol": "华硕ROG STRIX Z890-A GAMING WIFI S吹雪 16+1+2+2相供电，Al智能优化",
+  "url": "https://detail.zol.com.cn/motherboard/index2110130.shtml",
+  "score": 85.0
+ },
+ "mb-a520m": {
+  "zol": "华硕PRIME A520M-A 主芯片组:AMD A520 CPU插槽:Socket AM4 内存类型:4×DDR4 DIMM PCI-E标准:PCI-E 3.0 存储接口:1×M.2接口，4×SATA III接口 主板板型:Micro ATX板型",
+  "url": "https://detail.zol.com.cn/motherboard/index1336321.shtml",
+  "score": 78.4
+ },
+ "mb-b550m": {
+  "zol": "华硕TUF GAMING B550M-E WIFI AMD AM4 插槽，电竞特工散热，AURA SYNC神光同步",
+  "url": "https://detail.zol.com.cn/motherboard/index1369407.shtml",
+  "score": 84.2
+ },
+ "mb-b550-atx": {
+  "zol": "华硕TUF GAMING B550-PLUS 主芯片组:AMD B550 CPU插槽:Socket AM4 内存类型:4×DDR4 DIMM PCI-E标准:PCI-E 4.0 存储接口:2×M.2接口，6×SATA III接口 主板板型:ATX板型",
+  "url": "https://detail.zol.com.cn/motherboard/index1327740.shtml",
+  "score": 80.8
+ },
+ "mb-b650m": {
+  "zol": "华硕TUF GAMING B650M-PLUS WIFI",
+  "url": "https://detail.zol.com.cn/motherboard/index1430243.shtml",
+  "score": 86.0
+ },
+ "mb-b650-atx": {
+  "zol": "技嘉B650 AORUS ELITE AX",
+  "url": "https://detail.zol.com.cn/motherboard/index1430316.shtml",
+  "score": 86.0
+ },
+ "mb-b650e": {
+  "zol": "华硕ROG STRIX B650E-E GAMING WIFI",
+  "url": "https://detail.zol.com.cn/motherboard/index1430251.shtml",
+  "score": 86.0
+ },
+ "mb-b850m": {
+  "zol": "七彩虹BATTLE-AX B850M-PLUS WIFI V14 10+2+1相供电设计，WiFi 6，寒霜散热装甲",
+  "url": "https://detail.zol.com.cn/motherboard/index2143425.shtml",
+  "score": 84.7
+ },
+ "mb-b850-atx": {
+  "zol": "技嘉B850 AORUS ELITE WIFI7 全覆盖散热装甲，Wi-Fi7+2.5千兆网卡，AI超频法宝",
+  "url": "https://detail.zol.com.cn/motherboard/index2118282.shtml",
+  "score": 84.6
+ },
+ "mb-x870": {
+  "zol": "华硕PRIME X870-P WIFI 14(80A)+2(80A)+1(80A) 供电，AI 解决方案",
+  "url": "https://detail.zol.com.cn/motherboard/index2109003.shtml",
+  "score": 84.7
+ },
+ "mb-x870e": {
+  "zol": "华硕ROG STRIX X870E-E GAMING WIFI 混合双模超频，AI智能优化",
+  "url": "https://detail.zol.com.cn/motherboard/index2109014.shtml",
+  "score": 85.3
+ },
+ "ram-16-ddr4-2666": {
+  "zol": "美商海盗船复仇者LPX 16GB DDR4 2666",
+  "url": "https://detail.zol.com.cn/memory/index1426636.shtml",
+  "score": 83.5
+ },
+ "ram-8-ddr4-3200": {
+  "zol": "沃存16GB DDR4 3200",
+  "url": "https://detail.zol.com.cn/memory/index1770075.shtml",
+  "score": 84.0
+ },
+ "ram-32-ddr4-3200": {
+  "zol": "沃存32GB（2×16GB）DDR4 3200",
+  "url": "https://detail.zol.com.cn/memory/index1770076.shtml",
+  "score": 83.9
+ },
+ "ram-64-ddr4-3600": {
+  "zol": "七彩虹战斧 赤焰 64GB（2×32GB）DDR4 3600",
+  "url": "https://detail.zol.com.cn/memory/index1610762.shtml",
+  "score": 83.6
+ },
+ "ram-16-ddr5-4800": {
+  "zol": "玖合忆界 16GB DDR5 4800",
+  "url": "https://detail.zol.com.cn/memory/index1631513.shtml",
+  "score": 83.9
+ },
+ "ram-16-ddr5-6000": {
+  "zol": "玖合星域 16GB DDR5 6000",
+  "url": "https://detail.zol.com.cn/memory/index2170726.shtml",
+  "score": 83.9
+ },
+ "ram-24-ddr5-5600": {
+  "zol": "金邦千禧 DDR5 5600 24GB 终身保固，特挑颗粒，ECC纠错",
+  "url": "https://detail.zol.com.cn/memory/index2113878.shtml",
+  "score": 83.2
+ },
+ "ram-32-ddr5-4800": {
+  "zol": "英睿达32GB（2×16GB）DDR5 4800 笔记本内存条",
+  "url": "https://detail.zol.com.cn/memory/index1708656.shtml",
+  "score": 83.5
+ },
+ "ram-32-ddr5-5200": {
+  "zol": "美商海盗船复仇者 32GB DDR5 5200",
+  "url": "https://detail.zol.com.cn/memory/index1460963.shtml",
+  "score": 83.6
+ },
+ "ram-48-ddr5-6000": {
+  "zol": "金邦巨蟹 DDR5 6000 48GB（2×24GB） 金属马甲，海力士颗粒，支持XMP",
+  "url": "https://detail.zol.com.cn/memory/index1985266.shtml",
+  "score": 82.9
+ },
+ "ram-48-ddr5-7200": {
+  "zol": "阿斯加特吹雪 DDR5 7200 48GB（2×24GB） 吹雪联名，海力士颗粒，超低时序",
+  "url": "https://detail.zol.com.cn/memory/index1985154.shtml",
+  "score": 82.9
+ },
+ "ram-64-ddr5-6000": {
+  "zol": "金百达银爵 64GB（2×32GB）DDR5 6000",
+  "url": "https://detail.zol.com.cn/memory/index1440044.shtml",
+  "score": 83.8
+ },
+ "ram-64-ddr5-8000": {
+  "zol": "威刚XPG 龙耀 D500G 吹雪 DDR5 8000 64GB(32GBx2) ROG炫光，吹雪联名，ECC纠错",
+  "url": "https://detail.zol.com.cn/memory/index1984414.shtml",
+  "score": 82.3
+ },
+ "ram-96-ddr5-6000": {
+  "zol": "Origin Code Vortex DDR5 6000MT/s CL26 96GB（48GB×2）台式机内存条 双滚珠轴承风扇，幻彩RGB，EXPO超频",
+  "url": "https://detail.zol.com.cn/memory/index2169433.shtml",
+  "score": 81.2
+ },
+ "ram-96-ddr5-6400": {
+  "zol": "金百达星刃 DDR5 6400 96GB(48GBx2) 海力士颗粒，EXPO超频，不锁电压",
+  "url": "https://detail.zol.com.cn/memory/index1985001.shtml",
+  "score": 82.9
+ },
+ "ssd-870evo-1t": {
+  "zol": "东芝 Q300系列 960GB/随机读IOPS87000/随机写IOPS83000",
+  "url": "https://detail.zol.com.cn/series/626/19810_1.html",
+  "score": 82.4
+ },
+ "ssd-870evo-2t": {
+  "zol": "东芝 Q300系列 960GB/随机读IOPS87000/随机写IOPS83000",
+  "url": "https://detail.zol.com.cn/series/626/19810_1.html",
+  "score": 82.4
+ },
+ "ssd-sc001-1t": {
+  "zol": "致态SC001 XT",
+  "url": "https://detail.zol.com.cn/series/626/10822415_1.html",
+  "score": 83.9
+ },
+ "ssd-sn580-1t": {
+  "zol": "西部数据BLUE SN580",
+  "url": "https://detail.zol.com.cn/series/626/10803657_1.html",
+  "score": 83.8
+ },
+ "ssd-980pro-1t": {
+  "zol": "三星980 TLC闪存架构，V-NAND技术，SLC模拟缓存加速",
+  "url": "https://detail.zol.com.cn/series/626/33239_1.html",
+  "score": 83.0
+ },
+ "ssd-990evo-1t": {
+  "zol": "三星990 PRO NVMe M.2散热片版",
+  "url": "https://detail.zol.com.cn/series/626/10716527_1.html",
+  "score": 83.6
+ },
+ "ssd-990pro-1t": {
+  "zol": "三星990 PRO NVMe M.2散热片版",
+  "url": "https://detail.zol.com.cn/series/626/10716527_1.html",
+  "score": 83.6
+ },
+ "ssd-990pro-2t": {
+  "zol": "三星990 PRO NVMe M.2散热片版",
+  "url": "https://detail.zol.com.cn/series/626/10716527_1.html",
+  "score": 83.6
+ },
+ "ssd-990pro-4t": {
+  "zol": "三星990 PRO NVMe M.2散热片版",
+  "url": "https://detail.zol.com.cn/series/626/10716527_1.html",
+  "score": 83.6
+ },
+ "ssd-sn770-1t": {
+  "zol": "西部数据SN770M M.2接口，PCIe4.0 2230，性能提升",
+  "url": "https://detail.zol.com.cn/series/626/10831426_1.html",
+  "score": 82.9
+ },
+ "ssd-sn850x-1t": {
+  "zol": "西部数据WD_BLACK SN850X",
+  "url": "https://detail.zol.com.cn/series/626/10717315_1.html",
+  "score": 83.6
+ },
+ "ssd-sn850x-4t": {
+  "zol": "西部数据WD_BLACK SN850X",
+  "url": "https://detail.zol.com.cn/series/626/10717315_1.html",
+  "score": 83.6
+ },
+ "ssd-tiplus7100-1t": {
+  "zol": "长江存储·致态TiPlus7100",
+  "url": "https://detail.zol.com.cn/series/626/10719652_1.html",
+  "score": 85.9
+ },
+ "ssd-tiplus7100-2t": {
+  "zol": "长江存储·致态TiPlus7100",
+  "url": "https://detail.zol.com.cn/series/626/10719652_1.html",
+  "score": 85.9
+ },
+ "ssd-kp260-1t": {
+  "zol": "金百达KP260",
+  "url": "https://detail.zol.com.cn/series/626/10726507_1.html",
+  "score": 83.8
+ },
+ "ssd-kp260-2t": {
+  "zol": "金百达KP260",
+  "url": "https://detail.zol.com.cn/series/626/10726507_1.html",
+  "score": 83.8
+ },
+ "ssd-t500-1t": {
+  "zol": "英睿达T500 PCIe4.0*4，7400MB/s高读速，独立大缓存",
+  "url": "https://detail.zol.com.cn/series/626/10852438_1.html",
+  "score": 82.8
+ },
+ "ssd-t500-2t": {
+  "zol": "英睿达T500 PCIe4.0*4，7400MB/s高读速，独立大缓存",
+  "url": "https://detail.zol.com.cn/series/626/10852438_1.html",
+  "score": 82.8
+ },
+ "ssd-s790-2t": {
+  "zol": "梵想S790",
+  "url": "https://detail.zol.com.cn/series/626/10792831_1.html",
+  "score": 83.8
+ },
+ "ssd-9100pro-1t": {
+  "zol": "三星9100 PRO NVMe协议，PCIe5.0*4，读速14800MB/S",
+  "url": "https://detail.zol.com.cn/series/626/10912519_1.html",
+  "score": 82.7
+ },
+ "ssd-9100pro-2t": {
+  "zol": "三星9100 PRO NVMe协议，PCIe5.0*4，读速14800MB/S",
+  "url": "https://detail.zol.com.cn/series/626/10912519_1.html",
+  "score": 82.7
+ },
+ "ssd-t705-1t": {
+  "zol": "英睿达T705 Gen5 美光原厂232层TLC颗粒，读速高达14100MB/s，冷酷马甲散热",
+  "url": "https://detail.zol.com.cn/series/626/10858326_1.html",
+  "score": 82.1
+ },
+ "ssd-tipro9000-2t": {
+  "zol": "致态TiPro9000 Gen5旗舰，新一代晶栈Xtacking4.0架构，读取高达14000MB/s",
+  "url": "https://detail.zol.com.cn/series/626/10908891_1.html",
+  "score": 84.1
+ },
+ "ssd-p41-2t": {
+  "zol": "SOLIDIGM P41 PLUS",
+  "url": "https://detail.zol.com.cn/series/626/10736979_1.html",
+  "score": 85.9
+ },
+ "hdd-exos-12t": {
+  "zol": "希捷银河Exos X24 12TB 512MB 7200转 SATA（ST12000NM002H）",
+  "url": "https://detail.zol.com.cn/hard_drives/index2165671.shtml",
+  "score": 84.3
+ },
+ "hdd-wd-gold-18t": {
+  "zol": "kdnra 18TB",
+  "url": "https://detail.zol.com.cn/hard_drives/index1983570.shtml",
+  "score": 83.9
+ },
+ "hdd-exos-20t": {
+  "zol": "希捷银河Exos X24 20TB 512MB 7200转 SATA（ST20000NM002H） CMR垂直磁记录，SATA接口，512MB超大缓存",
+  "url": "https://detail.zol.com.cn/hard_drives/index2168035.shtml",
+  "score": 82.9
+ },
+ "hdd-wd-blue-2t-54": {
+  "zol": "西部数据蓝盘 2TB 5400转 256MB SATA3（WD20EZAZ） 3.5英寸台式机械硬盘，5400rpm转速，64MB缓存",
+  "url": "https://detail.zol.com.cn/hard_drives/index1347324.shtml",
+  "score": 81.4
+ },
+ "hdd-toshiba-p300-3t": {
+  "zol": "东芝P300 2TB 7200转 64M SATA3（HDWD120） 台式机硬盘，机械硬盘，SATA接口，",
+  "url": "https://detail.zol.com.cn/hard_drives/index1137696.shtml",
+  "score": 81.9
+ },
+ "psu-500-bronze": {
+  "zol": "Tt 途腾 600s 途腾600s︱500w",
+  "url": "https://detail.zol.com.cn/power/index1462713.shtml",
+  "score": 83.5
+ },
+ "psu-750-bronze": {
+  "zol": "鑫谷GM750W",
+  "url": "https://detail.zol.com.cn/power/index1465843.shtml",
+  "score": 83.9
+ },
+ "psu-850-bronze": {
+  "zol": "酷冷至尊GX Bronze 850 V2 铜牌认证，日系电容，压花线材",
+  "url": "https://detail.zol.com.cn/power/index2164697.shtml",
+  "score": 85.2
+ },
+ "psu-850-gold-atx3": {
+  "zol": "海韵FOCUS+850PX",
+  "url": "https://detail.zol.com.cn/power/index1264769.shtml",
+  "score": 85.7
+ },
+ "psu-1200-gold": {
+  "zol": "振华LEADEX VII 1200W 负载瞬时，强化显卡，稳定输出",
+  "url": "https://detail.zol.com.cn/power/index1980369.shtml",
+  "score": 85.3
+ },
+ "psu-550-gold-sfx": {
+  "zol": "酷冷至尊V550 Gold 电源类型:台式机电源 额定功率:550W 显卡接口（6+2Pin）:2个 PFC类型:主动式（功率因数为0.98） 80PLUS认证:金牌 适用范围:支持Intel和AMD全系列CPU 电源版本:ATX 12V 2.52",
+  "url": "https://detail.zol.com.cn/power/index1342372.shtml",
+  "score": 80.4
+ },
+ "psu-400-bronze": {
+  "zol": "先马刺客530 额定功率400W，宽幅设计，被动式PFC",
+  "url": "https://detail.zol.com.cn/power/index359899.shtml",
+  "score": 83.0
+ },
+ "psu-300-bronze": {
+  "zol": "海韵PX1300W 高兼容性，精确输出，全模组设计",
+  "url": "https://detail.zol.com.cn/power/index1896933.shtml",
+  "score": 83.3
+ },
+ "psu-2000-titanium": {
+  "zol": "长城G20 80PLUS，12V大电流，2000W功率",
+  "url": "https://detail.zol.com.cn/power/index1913380.shtml",
+  "score": 83.1
+ },
+ "psu-600-bronze": {
+  "zol": "华硕ROG-THORⅡ-1600W",
+  "url": "https://detail.zol.com.cn/power/index1427687.shtml",
+  "score": 83.6
+ },
+ "psu-700-bronze": {
+  "zol": "长城泱泱华夏 秦-700W 铂金能效，金牌价格",
+  "url": "https://detail.zol.com.cn/power/index2034392.shtml",
+  "score": 83.4
+ },
+ "psu-500-gold": {
+  "zol": "Tt 途腾 600s 途腾600s︱500w",
+  "url": "https://detail.zol.com.cn/power/index1462713.shtml",
+  "score": 83.5
+ },
+ "psu-650-titanium": {
+  "zol": "长城PRIME650 650W，8PIN，台系主电容",
+  "url": "https://detail.zol.com.cn/power/index1913359.shtml",
+  "score": 85.3
+ },
+ "cool-aio120": {
+  "zol": "利民Frozen Magic 360 散热器类型:CPU散热器 散热方式:水冷 发光方式:RGB 风扇尺寸:120×120×25mm 噪音:25.6dB 水冷排类型:360mm冷排 适用范围:Intel，AMD",
+  "url": "https://detail.zol.com.cn/cooling_product/index1346515.shtml",
+  "score": 81.6
+ },
+ "cool-aio240-white": {
+  "zol": "利民FROZEN VISION 240 WHITE 双风扇，一体式水冷，金属冷头",
+  "url": "https://detail.zol.com.cn/cooling_product/index2111771.shtml",
+  "score": 82.6
+ },
+ "cool-aio360-argb": {
+  "zol": "瓦尔基里E360",
+  "url": "https://detail.zol.com.cn/cooling_product/index1775047.shtml",
+  "score": 84.0
+ },
+ "cool-air-4pipe": {
+  "zol": "利民AX120R 逆重力热管，4热管，S-FDB",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424109.shtml",
+  "score": 83.4
+ },
+ "cool-air-6pipe": {
+  "zol": "利民PA120 数显版 良好兼容，双闪搭配，风冷散热",
+  "url": "https://detail.zol.com.cn/cooling_product/index2143956.shtml",
+  "score": 83.2
+ },
+ "cool-air-ak620": {
+  "zol": "九州风神冰立方AK620 静音风扇，大风量，支持多代",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424034.shtml",
+  "score": 83.2
+ },
+ "cool-air-thermalright-fc140": {
+  "zol": "利民FC140 纯黑版 5热管，回流焊，双风扇",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424258.shtml",
+  "score": 83.3
+ },
+ "cool-air-9cm": {
+  "zol": "利民AXP90-X36 下压散热器，回流焊，金属背板扣",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424269.shtml",
+  "score": 83.2
+ },
+ "cool-air-jonsbo-cr1000": {
+  "zol": "乔思伯CR-1000 PRO 塔式散热，七彩流光，6热管",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424345.shtml",
+  "score": 83.2
+ },
+ "cool-air-ga401": {
+  "zol": "航嘉暴风雪T400 飞雪",
+  "url": "https://detail.zol.com.cn/cooling_product/index1946776.shtml",
+  "score": 83.8
+ },
+ "cool-air-ak500": {
+  "zol": "九州风神冰立方AK500 大风量，静音风扇，5热管",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424032.shtml",
+  "score": 83.2
+ },
+ "cool-air-axp120": {
+  "zol": "利民AXP120-X67 散热器类型:CPU散热器 散热方式:风冷，热管 风扇尺寸:120×120×15mm 噪音:26.1dB 适用范围:Intel：LGA 115X/1200/1700/2011/2066\r\nAMD：AM4 转数描述:1800±10%RPM 最大风量:59CFM",
+  "url": "https://detail.zol.com.cn/cooling_product/index1402824.shtml",
+  "score": 77.2
+ },
+ "cool-aio240-budget": {
+  "zol": "天极风GS240",
+  "url": "https://detail.zol.com.cn/cooling_product/index2154184.shtml",
+  "score": 83.9
+ },
+ "cool-aio360-budget": {
+  "zol": "瓦尔基里E360",
+  "url": "https://detail.zol.com.cn/cooling_product/index1775047.shtml",
+  "score": 83.9
+ },
+ "cool-air-server": {
+  "zol": "乔思伯CR-1000 PRO 塔式散热，七彩流光，6热管",
+  "url": "https://detail.zol.com.cn/cooling_product/index1424345.shtml",
+  "score": 83.2
+ },
+ "mon-24-1080-ips": {
+  "zol": "戴尔P2425 IPS，100Hz，硬件级防蓝光",
+  "url": "https://detail.zol.com.cn/lcd/index2104689.shtml",
+  "score": 83.6
+ },
+ "mon-27-1440-ips": {
+  "zol": "戴尔S2721DS 亮度:350cd/㎡ 产品类型:广视角显示器，护眼显示器 产品定位:设计制图，电子竞技 屏幕尺寸:27英寸 最佳分辨率:2560x1440 屏幕比例:16:9（宽屏） 面板类型:IPS",
+  "url": "https://detail.zol.com.cn/lcd/index1337726.shtml",
+  "score": 79.5
+ },
+ "mon-27-1440-240": {
+  "zol": "华硕TUF GAMING VG27AQ1A 2K显示器，170Hz刷新率，IPS屏幕",
+  "url": "https://detail.zol.com.cn/lcd/index1372232.shtml",
+  "score": 82.7
+ },
+ "mon-34-uw-1440": {
+  "zol": "AOC CU34G2X 超宽带鱼屏，144Hz刷新率，支持HDR技术",
+  "url": "https://detail.zol.com.cn/lcd/index1321261.shtml",
+  "score": 83.2
+ },
+ "mon-32-1440-165": {
+  "zol": "三星S32BG754NC 4K显示器，HDR2000，165Hz",
+  "url": "https://detail.zol.com.cn/lcd/index1423956.shtml",
+  "score": 83.2
+ },
+ "mon-27-4k-oled": {
+  "zol": "ROG PG27UCDM QD-OLED，240Hz，4K画质",
+  "url": "https://detail.zol.com.cn/lcd/index2122891.shtml",
+  "score": 85.9
+ },
+ "mon-27-1440-300": {
+  "zol": "HKC G27H4Plus FastIPS，300Hz高刷，HDR400",
+  "url": "https://detail.zol.com.cn/lcd/index2133599.shtml",
+  "score": 82.9
+ },
+ "mon-34-uw-100": {
+  "zol": "AOC CU34G2X 超宽带鱼屏，144Hz刷新率，支持HDR技术",
+  "url": "https://detail.zol.com.cn/lcd/index1321261.shtml",
+  "score": 83.5
+ },
+ "mon-49-5k-oled": {
+  "zol": "三星S49AG952NC 双2K屏幕，OLED量子点技术，240Hz刷新率",
+  "url": "https://detail.zol.com.cn/lcd/index1308288.shtml",
+  "score": 85.0
+ },
+ "mon-27-1440-ips-budget": {
+  "zol": "Redmi A27Q 2025款 商务办公，IPS屏，100Hz",
+  "url": "https://detail.zol.com.cn/lcd/index2115690.shtml",
+  "score": 83.2
+ },
+ "kb-k580": {
+  "zol": "罗技K580无线蓝牙键盘 产品定位:超薄键盘 连接方式:无线（蓝牙） 键盘接口:USB 按键数:87键 多媒体快捷键:支持 人体工学:支持 系统支持:Windows，Mac",
+  "url": "https://detail.zol.com.cn/ergonomic_keyboard/index1331908.shtml",
+  "score": 80.1
+ },
+ "kb-k845-white": {
+  "zol": "罗技K845口红佳人 产品定位:机械键盘 连接方式:有线 键盘接口:USB 按键数:104键 按键技术:机械轴 多媒体快捷键:支持 背光功能:支持",
+  "url": "https://detail.zol.com.cn/ergonomic_keyboard/index1348411.shtml",
+  "score": 80.8
+ },
+ "kb-rk87": {
+  "zol": "RK R87全键热插拔RGB版机械键盘 青轴 热插拔，全键无冲，人体工学",
+  "url": "https://detail.zol.com.cn/keyboard/index1421087.shtml",
+  "score": 82.7
+ },
+ "kb-kb-61": {
+  "zol": "罗技G613机械键盘 高效节能，双重连接技术，一键切换",
+  "url": "https://detail.zol.com.cn/keyboard/index1364220.shtml",
+  "score": 83.1
+ },
+ "ms-g304": {
+  "zol": "罗技G304 X-EH版 HERO传感器，轻量化，LIGHTSPEED无线技术",
+  "url": "https://detail.zol.com.cn/mice/index2158611.shtml",
+  "score": 82.7
+ },
+ "ms-g102": {
+  "zol": "罗技G102游戏鼠标 1680万色智能RGB灯光，主按键张力系统，新型传感器，板载内存",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1158706.shtml",
+  "score": 82.4
+ },
+ "ms-g502-hero": {
+  "zol": "罗技G502 HERO游戏鼠标 适用类型:竞技游戏 鼠标大小:大鼠 工作方式:光电 连接方式:有线 鼠标接口:USB 最高分辨率:25600dpi 人体工学:右手设计",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1230541.shtml",
+  "score": 82.1
+ },
+ "ms-m330": {
+  "zol": "罗技M330无线静音鼠标 静音设计，即插即用微型接收器，无线自由连接，电池寿命长",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1157748.shtml",
+  "score": 82.4
+ },
+ "ms-m170": {
+  "zol": "罗技M170无线鼠标 电池寿命长达12个月，即插即用，10米无线接收，3款颜色可选",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1135526.shtml",
+  "score": 82.4
+ },
+ "ms-m90": {
+  "zol": "罗技M90鼠标 手感舒适，简洁外观，3键设计，性价比高",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index250809.shtml",
+  "score": 83.2
+ },
+ "ms-gaming-rgb": {
+  "zol": "雷柏V28S（磨砂黑） 适用类型:竞技游戏 鼠标大小:大鼠 工作方式:光电 连接方式:有线 鼠标接口:USB 滚轮方向:双向滚轮 最高分辨率:7000dpi",
+  "url": "https://detail.zol.com.cn/Ergonomics_mouse/index1276174.shtml",
+  "score": 80.6
+ },
+ "ms-trackball": {
+  "zol": "罗技ERGO M575 轨迹球鼠标，蓝牙鼠标，无线鼠标",
+  "url": "https://detail.zol.com.cn/mice/index1992962.shtml",
+  "score": 85.4
+ },
+ "spk-s880": {
+  "zol": "漫步者S880 精致简约，同时接驳多种音源，全数字功效，HIFI有源2.0音箱",
+  "url": "https://detail.zol.com.cn/speaker/index1171041.shtml",
+  "score": 82.6
+ },
+ "spk-e3100": {
+  "zol": "漫步者R101V 木质细长机身，强劲低音效果",
+  "url": "https://detail.zol.com.cn/speaker/index151736.shtml",
+  "score": 83.5
+ },
+ "spk-hivi-m200": {
+  "zol": "惠威M200MKIII原木豪华版 原木纹理机身，高音清澈细腻，HiFi音效，防磁功能",
+  "url": "https://detail.zol.com.cn/speaker/index150925.shtml",
+  "score": 84.4
+ },
+ "case-zol-1999765": {
+  "zol": "航嘉S900沙尘暴",
+  "url": "https://detail.zol.com.cn/case/index1999765.shtml",
+  "score": 84.0
+ },
+ "case-zol-1935586": {
+  "zol": "爱国者YOGO T21 ATX主板，360水冷，高兼容性",
+  "url": "https://detail.zol.com.cn/case/index1935586.shtml",
+  "score": 85.2
+ },
+ "case-zol-1980881": {
+  "zol": "Tt AX1000 TG 支持E-ATX，LCD液晶屏，水冷机箱",
+  "url": "https://detail.zol.com.cn/case/index2180032.shtml",
+  "score": 83.5
+ },
+ "case-zol-1235067": {
+  "zol": "航嘉GS500C 机箱类型:台式机箱（中塔） 机箱样式:立式 机箱结构:ATX 面板接口:USB2.0接口 x2\r\nUSB3.0接口 x1\r\n耳机接口 x1\r\n麦克风接口 x1 理线功能:背部理线 机箱材质:SPCC（轧碳钢薄板及带） 3.5英寸仓位:2个",
+  "url": "https://detail.zol.com.cn/case/index1235067.shtml",
+  "score": 78.2
+ },
+ "case-zol-2109051": {
+  "zol": "航嘉G63战戟 快拆玻璃侧板，格珊网孔面板",
+  "url": "https://detail.zol.com.cn/case/index2109051.shtml",
+  "score": 83.3
+ },
+ "case-zol-2125241": {
+  "zol": "微星PAG PANO M110L 水晶塔 侧透机箱，电竞机箱，M-ATX机箱",
+  "url": "https://detail.zol.com.cn/case/index2125241.shtml",
+  "score": 85.2
+ },
+ "case-zol-1999756": {
+  "zol": "航嘉GX750A掠夺者 精致铁网，钢玻侧板，360水冷",
+  "url": "https://detail.zol.com.cn/case/index1999756.shtml",
+  "score": 83.2
+ },
+ "case-zol-2125072": {
+  "zol": "动力火车未知玩家P40 支持MATX/ITX主板，显卡限长350MM，支持ATX电源",
+  "url": "https://detail.zol.com.cn/case/index2125072.shtml",
+  "score": 82.4
+ },
+ "case-zol-2166582": {
+  "zol": "微星PAG PANO M120L 碉堡 支持40系显卡，无立柱结构，顶部360水冷",
+  "url": "https://detail.zol.com.cn/case/index2166582.shtml",
+  "score": 84.9
+ },
+ "case-zol-2161177": {
+  "zol": "爱国者炫影 G10 精巧机身，强效散热，支持水冷",
+  "url": "https://detail.zol.com.cn/case/index2161177.shtml",
+  "score": 83.3
+ },
+ "case-zol-2136119": {
+  "zol": "爱国者御风W20 高效对流，提高效率，有效散热",
+  "url": "https://detail.zol.com.cn/case/index2136119.shtml",
+  "score": 83.3
+ },
+ "case-zol-1841482": {
+  "zol": "航嘉S960暴风雪X 全景版 黑色",
+  "url": "https://detail.zol.com.cn/case/index1841482.shtml",
+  "score": 84.0
+ },
+ "case-zol-1435136": {
+  "zol": "航嘉S960暴风雪 X（黑）",
+  "url": "https://detail.zol.com.cn/case/index1435136.shtml",
+  "score": 84.0
+ },
+ "case-zol-1277799": {
+  "zol": "酷冷至尊MB520 Mesh",
+  "url": "https://detail.zol.com.cn/case/index1422443.shtml",
+  "score": 83.8
+ },
+ "case-zol-2180707": {
+  "zol": "微星MAG FORGE 320R AIRFLOW 360冷排位，磁吸防尘滤网，风道机箱",
+  "url": "https://detail.zol.com.cn/case/index2180707.shtml",
+  "score": 85.0
+ },
+ "case-zol-2115692": {
+  "zol": "瓦尔基里VK03-M 支持360水冷，6.2吋触摸屏，270°海景房",
+  "url": "https://detail.zol.com.cn/case/index2115692.shtml",
+  "score": 82.8
+ },
+ "case-zol-2166289": {
+  "zol": "乔思伯D33 高效散热，出众效率，简洁外观",
+  "url": "https://detail.zol.com.cn/case/index2166289.shtml",
+  "score": 83.3
+ },
+ "case-zol-1981741": {
+  "zol": "乔思伯D300 无立柱曲面，360冷排，ATX电源",
+  "url": "https://detail.zol.com.cn/case/index1981741.shtml",
+  "score": 83.1
+ },
+ "case-zol-2090335": {
+  "zol": "瓦尔基里VK03 Lite",
+  "url": "https://detail.zol.com.cn/case/index2087863.shtml",
+  "score": 83.8
+ },
+ "case-zol-1955915": {
+  "zol": "骨伽乘风MX600 MAX 散热防尘，抑制灰尘，高效散热",
+  "url": "https://detail.zol.com.cn/case/index2173444.shtml",
+  "score": 83.1
+ },
+ "case-zol-1955966": {
+  "zol": "联力L216",
+  "url": "https://detail.zol.com.cn/case/index1955966.shtml",
+  "score": 84.0
+ },
+ "case-zol-2150533": {
+  "zol": "乔思伯X400 简约布局，强悍散热，时尚外观",
+  "url": "https://detail.zol.com.cn/case/index2150533.shtml",
+  "score": 83.3
+ },
+ "case-zol-2180704": {
+  "zol": "微星MPG VIXTA 300R AIRFLOW PZ 35mm背部理线，ATX背插主板，梯形底座设计",
+  "url": "https://detail.zol.com.cn/case/index2180704.shtml",
+  "score": 84.7
+ },
+ "case-zol-2180705": {
+  "zol": "微星MPG VIXTA 300R AIRFLOW PZ 35mm背部理线，ATX背插主板，梯形底座设计",
+  "url": "https://detail.zol.com.cn/case/index2180704.shtml",
+  "score": 84.8
+ },
+ "case-zol-2172438": {
+  "zol": "微星MPG VIXTA 300R PZ 一体式曲面钢化玻璃，梯形底座设计，预装3把风扇",
+  "url": "https://detail.zol.com.cn/case/index2172438.shtml",
+  "score": 84.7
+ },
+ "case-zol-2131234": {
+  "zol": "联力L217 方便快捷，支架可拆，卓越兼容",
+  "url": "https://detail.zol.com.cn/case/index2131234.shtml",
+  "score": 83.3
+ },
+ "case-zol-1432961": {
+  "zol": "华硕TUF GAMING GT502 双仓设计，免工具拆卸，双面侧透",
+  "url": "https://detail.zol.com.cn/case/index1432961.shtml",
+  "score": 85.2
+ },
+ "case-zol-2173465": {
+  "zol": "酷冷至尊酷方500 马卡龙",
+  "url": "https://detail.zol.com.cn/case/index1958482.shtml",
+  "score": 84.0
+ },
+ "case-zol-2170761": {
+  "zol": "华硕ROG GR801幻世神 豪华版 强大兼容，背部埋线，钢化玻璃",
+  "url": "https://detail.zol.com.cn/case/index2170762.shtml",
+  "score": 83.4
+ }
+}

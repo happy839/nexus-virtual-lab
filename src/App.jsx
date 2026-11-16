@@ -54,6 +54,7 @@ import HardwareLabScene from './components/HardwareLabScene'
 import LabScene from './components/LabScene'
 import PerformanceChart from './components/PerformanceChart'
 import demoConfigs from './data/demo-configs.json'
+import { imageFor } from './data/hardwareImages'
 import QRCode from 'qrcode'
 import { activity, overview, zones } from './data/labConfig'
 import {
@@ -352,7 +353,16 @@ function HardwareCard({
       style={{ '--item-tone': tone }}
     >
       <span className="hardware-card-icon">
-        <Icon size={16} strokeWidth={1.8} />
+        {mode === 'pc' && imageFor(item.id) ? (
+          <img
+            className="hardware-card-thumb"
+            src={imageFor(item.id)}
+            alt={`${item.name} 产品图`}
+            loading="lazy"
+          />
+        ) : (
+          <Icon size={16} strokeWidth={1.8} />
+        )}
       </span>
       <span className="hardware-card-main">
         <span className="hardware-card-name">{item.name}</span>
