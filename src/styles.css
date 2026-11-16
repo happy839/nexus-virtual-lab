@@ -4651,3 +4651,22 @@ body.is-pointing-station {
   font-weight: 700;
   letter-spacing: 0.02em;
 }
+
+.video-list > section > header strong {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.video-list > section > header strong em {
+  flex-shrink: 0;
+  color: var(--teal);
+  font-size: 8px;
+  font-style: normal;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  opacity: 0.85;
+  white-space: nowrap;
+}

@@ -70,11 +70,13 @@ import {
 } from './data/simulationConfig'
 import { PC_FAULT_CASES, PC_GUIDE_STEPS } from './data/teachingContent'
 import {
+  VIDEO_GROUPS,
   VIDEO_TUTORIALS,
   formatVideoDuration,
   formatVideoViews,
   videoEmbedUrl,
   videoForStep,
+  videoGroupHours,
   videoPageUrl,
   videoTotalHours,
 } from './data/videoTutorials'
@@ -1390,17 +1392,17 @@ function TeachingModal({ onClose, onStartGuide, onStartChallenge, onOpenVideos }
           <div className="teaching-card-icon is-video">
             <Play size={22} fill="currentColor" />
           </div>
-          <h3>视频教程 · 真机装机实录</h3>
+          <h3>视频教程 · 装机与装系统</h3>
           <p>
             {VIDEO_TUTORIALS.length} 段 B
-            站精选视频：三维动画全流程、双平台实拍、水冷与走线专题、装系统。卡在哪一步就看哪一段。
+            站精选视频，分三条线：整机安装（三维动画 / 零基础实拍 / 双平台）、分步专题、系统安装（做启动盘到装完开荒）。
           </p>
           <div className="teaching-card-meta">
             <span>{VIDEO_TUTORIALS.length} 段视频</span>
             <span>共约 {videoTotalHours()} 小时</span>
           </div>
           <div className="teaching-video-tags">
-            {['全流程', '分步精讲', '散热', '电源', '装系统'].map((tag) => (
+            {['整机安装', '分步专题', '系统安装', 'BIOS', 'Win11'].map((tag) => (
               <span key={tag}>{tag}</span>
             ))}
           </div>
@@ -1444,10 +1446,7 @@ function VideoTutorialModal({ initialStepId, onClose }) {
     >
       <div className="video-layout">
         <aside className="video-list">
-          {[
-            { id: 'full', label: '全流程', hint: '第一次装机，从头看一遍' },
-            { id: 'topic', label: '分步专题', hint: '卡在哪一步，就看哪一段' },
-          ].map((group) => {
+          {VIDEO_GROUPS.map((group) => {
             const videos = VIDEO_TUTORIALS.filter(
               (video) => video.group === group.id,
             )
@@ -1455,7 +1454,12 @@ function VideoTutorialModal({ initialStepId, onClose }) {
             return (
               <section key={group.id}>
                 <header>
-                  <strong>{group.label}</strong>
+                  <strong>
+                    {group.label}
+                    <em>
+                      {videos.length} 段 · {videoGroupHours(group.id)} 小时
+                    </em>
+                  </strong>
                   <small>{group.hint}</small>
                 </header>
                 {videos.map((video) => (
