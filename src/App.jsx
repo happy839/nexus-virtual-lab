@@ -2903,6 +2903,17 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
                 <span>教学</span>
               </button>
             )}
+            {mode === 'pc' && (
+              <button
+                type="button"
+                className="topbar-button is-video"
+                onClick={() => openVideo(null)}
+                aria-label="打开视频教程"
+              >
+                <Play size={14} fill="currentColor" />
+                <span>视频</span>
+              </button>
+            )}
             <button
               type="button"
               className="topbar-button"
@@ -3380,6 +3391,7 @@ const zoneIconMap = {
 function LabView({ onEnterCompute }) {
   const [selectedId, setSelectedId] = useState('overview')
   const [hoveredStationId, setHoveredStationId] = useState(null)
+  const [videoOpen, setVideoOpen] = useState(false)
 
   const selectedZone = zones.find((zone) => zone.id === selectedId) ?? null
 
@@ -3446,6 +3458,19 @@ function LabView({ onEnterCompute }) {
             )
           })}
         </nav>
+
+        <button
+          type="button"
+          className="lab-nav-item is-video"
+          onClick={() => setVideoOpen(true)}
+          aria-label="打开视频教程"
+        >
+          <Play size={15} fill="currentColor" />
+          <span className="lab-nav-text">
+            <strong>视频教程</strong>
+            <small>{VIDEO_TUTORIALS.length} 段 · 装机与装系统</small>
+          </span>
+        </button>
 
         <footer className="lab-sidebar-footer">
           <span>
@@ -3605,6 +3630,13 @@ function LabView({ onEnterCompute }) {
           </>
         )}
       </aside>
+
+      {videoOpen && (
+        <VideoTutorialModal
+          initialStepId={null}
+          onClose={() => setVideoOpen(false)}
+        />
+      )}
     </div>
   )
 }

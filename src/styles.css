@@ -4670,3 +4670,35 @@ body.is-pointing-station {
   opacity: 0.85;
   white-space: nowrap;
 }
+
+/* ---------------------------------------------------------------- */
+/* 视频教程快捷入口（首页侧栏 + 工作台顶栏）                          */
+/* ---------------------------------------------------------------- */
+
+.lab-nav-item.is-video {
+  margin-top: 6px;
+  color: var(--teal);
+  background: var(--teal-soft);
+  border-color: rgba(85, 214, 194, 0.26);
+}
+
+.lab-nav-item.is-video:hover {
+  color: var(--teal);
+  background: rgba(85, 214, 194, 0.14);
+  border-color: rgba(85, 214, 194, 0.48);
+}
+
+.lab-nav-item.is-video .lab-nav-text small {
+  color: var(--teal);
+  opacity: 0.66;
+}
+
+.topbar-button.is-video {
+  color: var(--teal);
+}
+
+.topbar-button.is-video:hover {
+  color: var(--teal);
+  background: var(--teal-soft);
+  border-color: rgba(85, 214, 194, 0.34);
+}
