@@ -164,6 +164,19 @@ function formatPower(value) {
   return `${Math.round(value)} W`
 }
 
+// 中关村在线参数检索：按型号名跳转到搜索结果页
+const ZOL_SEARCH_ENDPOINT =
+  'https://detail.zol.com.cn/index.php?c=SearchList&keyword='
+
+function zolUrl(name) {
+  return `${ZOL_SEARCH_ENDPOINT}${encodeURIComponent(name)}`
+}
+
+function formatPrice(value) {
+  if (typeof value !== 'number' || value <= 0) return null
+  return `¥${value.toLocaleString('zh-CN')}`
+}
+
 function selectedCount(mode, selection) {
   if (mode === 'pc') return Object.keys(selection).length
   return Object.values(selection).reduce(
@@ -298,18 +311,26 @@ function HardwareCard({
   const precisionField =
     mode === 'cluster' ? CLUSTER_PRECISION_FIELD[task.precision] : null
   const peak = precisionField ? item[precisionField] : 0
+  const price = formatPrice(item.price)
 
   return (
-    <button
-      type="button"
+    <div
+      role="button"
+      tabIndex={0}
+      aria-pressed={selected}
       className={`hardware-card ${selected ? 'is-selected' : ''}`}
       draggable
       onDragStart={(event) => onDragStart(event, item)}
       onDragEnd={onDragEnd}
       onClick={() => onAdd(item)}
+      onKeyDown={(event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault()
+          onAdd(item)
+        }
+      }}
       onMouseEnter={() => onHover(item)}
       onMouseLeave={() => onHover(null)}
-      aria-pressed={selected}
       title={item.desc}
       style={{ '--item-tone': tone }}
     >
@@ -330,6 +351,18 @@ function HardwareCard({
           {mode === 'cluster' && (
             <span>{peak > 0 ? `${peak} TF` : item.subType}</span>
           )}
+          {price && <span className="hardware-card-price">{price}</span>}
+          <a
+            className="hardware-card-zol"
+            href={zolUrl(item.name)}
+            target="_blank"
+            rel="noreferrer"
+            title="在中关村在线查看该型号的详细参数"
+            onClick={(event) => event.stopPropagation()}
+            onMouseDown={(event) => event.stopPropagation()}
+          >
+            参数↗
+          </a>
         </span>
       </span>
       {selected ? (
@@ -339,7 +372,7 @@ function HardwareCard({
       ) : (
         <Plus className="hardware-card-add" size={14} />
       )}
-    </button>
+    </div>
   )
 }
 
@@ -500,6 +533,11 @@ function HardwareDescription({ item, dragType }) {
           ? '释放到 3D 视口中，硬件会吸附到对应槽位。'
           : item.desc}
       </p>
+      {!dragType && formatPrice(item.price) && (
+        <span className="hardware-description-price">
+          参考价 {formatPrice(item.price)}
+        </span>
+      )}
     </div>
   )
 }
@@ -624,6 +662,19 @@ function SelectionRow({
       <span className="selection-row-copy">
         <strong>{item.name}</strong>
         <small>{item.spec}</small>
+        {(formatPrice(item.price) || item.name) && (
+          <span className="selection-row-meta">
+            {formatPrice(item.price) && <b>{formatPrice(item.price)}</b>}
+            <a
+              href={zolUrl(item.name)}
+              target="_blank"
+              rel="noreferrer"
+              title="在中关村在线查看该型号的详细参数"
+            >
+              中关村参数 ↗
+            </a>
+          </span>
+        )}
         {issue && (
           <em>
             <AlertTriangle size={11} />

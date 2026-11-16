@@ -1,3 +1,8 @@
+import pcLibrary from './hardware/pc-hardware.json'
+
+// 配件数量随硬件库自动变化，避免手写数字过期
+const PC_PART_COUNT = pcLibrary.items.length
+
 export const overview = {
   id: 'overview',
   name: '实验总览',
@@ -25,7 +30,7 @@ export const zones = [
       target: [6.2, 1.4, 1.4],
     },
     statistics: [
-      { label: '硬件配件', value: '131 件' },
+      { label: '硬件配件', value: `${PC_PART_COUNT} 件` },
       { label: '装机步骤', value: '09 步' },
       { label: '故障案例', value: '05 关' },
     ],
@@ -40,9 +45,9 @@ export const zones = [
       rotation: [0, -0.35, 0],
       headline: '整机组装与故障诊断',
       summary: '从认识配件到动手装机、开机自检，再挑战五类真实故障排查。',
-      hardware: '131 件硬件库 · 虚拟装机台',
+      hardware: `${PC_PART_COUNT} 件硬件库 · 虚拟装机台`,
       metrics: [
-        { label: '配件库', value: '131' },
+        { label: '配件库', value: String(PC_PART_COUNT) },
         { label: '教学关卡', value: '14' },
         { label: '运行状态', value: '开放' },
       ],

@@ -4163,3 +4163,68 @@ body.is-pointing-station {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------------------------------------------------------------- */
+/* 参考价与中关村参数外链                                            */
+/* ---------------------------------------------------------------- */
+
+.hardware-card {
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+
+.hardware-card-price {
+  color: var(--amber);
+  font-variant-numeric: tabular-nums;
+}
+
+.hardware-card-zol {
+  margin-left: auto;
+  padding: 1px 4px;
+  color: var(--text-dim);
+  border: 1px solid transparent;
+  border-radius: 3px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition:
+    color 140ms ease,
+    border-color 140ms ease;
+}
+
+.hardware-card-zol:hover {
+  color: var(--teal);
+  border-color: color-mix(in srgb, var(--teal) 34%, transparent);
+}
+
+.hardware-description-price {
+  color: var(--amber);
+  font-size: 9px;
+  font-variant-numeric: tabular-nums;
+}
+
+.selection-row-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  color: var(--text-dim);
+  font-size: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.selection-row-meta b {
+  color: var(--amber);
+  font-weight: 600;
+}
+
+.selection-row-meta a {
+  color: var(--text-dim);
+  text-decoration: none;
+  border-bottom: 1px dashed var(--line-strong);
+}
+
+.selection-row-meta a:hover {
+  color: var(--teal);
+  border-bottom-color: var(--teal);
+}
