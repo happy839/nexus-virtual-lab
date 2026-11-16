@@ -25,17 +25,27 @@ export const CASE = {
   boardZ: -1.0,
 }
 
+/*
+ * 材质基准：按真实材料属性设定，而不是按「看起来黑」来设。
+ * - 机箱钢板是喷涂哑光漆，漫反射为主，metalness 必须低（高 metalness 会整片反射环境变成灰白）
+ * - 阳极氧化铝 / 镀镍 / 镀铬才是真金属，metalness 给 1，靠 roughness 区分表面处理
+ * - PCB 是深绿阻焊层，metalness 接近 0
+ */
 const MAT = {
-  steel: { color: '#12171b', metalness: 0.24, roughness: 0.46 },
-  steelDeep: { color: '#090c0f', metalness: 0.18, roughness: 0.58 },
-  steelLight: { color: '#39434b', metalness: 0.55, roughness: 0.24 },
-  plastic: { color: '#070a0c', metalness: 0.06, roughness: 0.78 },
-  plasticSoft: { color: '#10151a', metalness: 0.1, roughness: 0.66 },
-  pcb: { color: '#0a1014', metalness: 0.22, roughness: 0.74 },
-  copper: { color: '#b87942', metalness: 1, roughness: 0.3 },
-  gold: { color: '#c9a227', metalness: 1, roughness: 0.26 },
-  alu: { color: '#98a4ac', metalness: 1, roughness: 0.32 },
-  chrome: { color: '#cfd8de', metalness: 1, roughness: 0.12 },
+  steel: { color: '#2e373e', metalness: 0.24, roughness: 0.52 },
+  steelDeep: { color: '#1a2026', metalness: 0.2, roughness: 0.6 },
+  steelLight: { color: '#58636c', metalness: 0.64, roughness: 0.3 },
+  plastic: { color: '#12171a', metalness: 0.05, roughness: 0.82 },
+  plasticSoft: { color: '#1e252b', metalness: 0.09, roughness: 0.7 },
+  pcb: { color: '#0e2419', metalness: 0.08, roughness: 0.76 },
+  copper: { color: '#b87333', metalness: 1, roughness: 0.34 },
+  gold: { color: '#d4af37', metalness: 1, roughness: 0.24 },
+  alu: { color: '#a7b1b8', metalness: 1, roughness: 0.42 },
+  aluDark: { color: '#7b858d', metalness: 1, roughness: 0.44 },
+  nickel: { color: '#c3c8cc', metalness: 1, roughness: 0.19 },
+  chrome: { color: '#e2e8ec', metalness: 1, roughness: 0.1 },
+  rubber: { color: '#0b0c0d', metalness: 0.02, roughness: 0.96 },
+  solder: { color: '#9aa3a9', metalness: 0.9, roughness: 0.44 },
 }
 
 /* ------------------------------------------------------------------ *
@@ -212,6 +222,154 @@ export function usePcbTexture() {
 }
 
 /* ------------------------------------------------------------------ *
+ * 真实结构件：螺丝 / 翼型扇叶 / 梳齿散热 / 局部铭牌
+ * 这些是「形状由几何承担」的基础零件，避免用贴图去假装结构
+ * ------------------------------------------------------------------ */
+
+/** 带十字槽的螺丝 */
+export function Screw({
+  position = [0, 0, 0],
+  rotation = [0, 0, 0],
+  radius = 0.028,
+  height = 0.014,
+  color = '#8e9aa4',
+}) {
+  return (
+    <group position={position} rotation={rotation}>
+      <mesh castShadow>
+        <cylinderGeometry args={[radius, radius, height, 14]} />
+        <meshStandardMaterial color={color} metalness={1} roughness={0.3} />
+      </mesh>
+      <mesh position={[0, height / 2 + 0.0006, 0]}>
+        <boxGeometry args={[radius * 1.45, 0.0016, radius * 0.3]} />
+        <meshStandardMaterial color="#3a444c" metalness={0.5} roughness={0.78} />
+      </mesh>
+      <mesh position={[0, height / 2 + 0.0006, 0]}>
+        <boxGeometry args={[radius * 0.3, 0.0016, radius * 1.45]} />
+        <meshStandardMaterial color="#3a444c" metalness={0.5} roughness={0.78} />
+      </mesh>
+    </group>
+  )
+}
+
+/**
+ * 轴流风扇叶片：用挤出几何做出「渐宽弧面 + 迎角」。
+ * 真实扇叶不是长方体——它是一片绕轴弯曲的薄壳，靠近轮毂窄、靠外缘宽，
+ * 并且整体绕径向倾斜一个迎角（pitch），这才是风扇看起来对的关键。
+ */
+export function BladeSet({
+  radius = 0.5,
+  blades = 9,
+  hub = 0.3,
+  thickness = 0.011,
+  pitch = 0.46,
+  chord = 1.05,
+  color = '#1a2126',
+  opacity = 1,
+}) {
+  const geometry = useMemo(() => {
+    const inner = radius * hub
+    const outer = radius * 0.995
+    const shape = new THREE.Shape()
+    // 外缘弧段；内缘弧段反向闭合，形成环状扇区
+    shape.absarc(0, 0, outer, -chord / 2 + 0.06, chord / 2 + 0.1, false)
+    shape.absarc(0, 0, inner, chord / 2 - 0.1, -chord / 2 - 0.02, true)
+    const geo = new THREE.ExtrudeGeometry(shape, {
+      depth: thickness,
+      bevelEnabled: false,
+      curveSegments: 10,
+    })
+    geo.translate(0, 0, -thickness / 2)
+    return geo
+  }, [radius, hub, chord, thickness])
+
+  const angles = useMemo(
+    () => Array.from({ length: blades }, (_, i) => (i / blades) * TAU),
+    [blades],
+  )
+
+  const material = useMemo(
+    () => ({
+      color,
+      metalness: 0.18,
+      roughness: 0.58,
+      transparent: opacity < 1,
+      opacity,
+      side: THREE.DoubleSide,
+    }),
+    [color, opacity],
+  )
+
+  return (
+    <group>
+      {angles.map((angle, index) => (
+        <group key={index} rotation={[0, 0, angle]}>
+          {/* 绕径向倾斜 = 迎角 */}
+          <mesh geometry={geometry} rotation={[pitch, 0, 0]} castShadow>
+            <meshStandardMaterial {...material} />
+          </mesh>
+        </group>
+      ))}
+    </group>
+  )
+}
+
+/** 梳齿状散热片（主板 VRM / 芯片组 / 内存马甲侧面都用这个） */
+export function Ribs({
+  count = 9,
+  size = [0.028, 0.4, 0.024],
+  gap = 0.05,
+  position = [0, 0, 0],
+  rotation = [0, 0, 0],
+  color = '#2b353c',
+}) {
+  return (
+    <group position={position} rotation={rotation}>
+      {Array.from({ length: count }).map((_, index) => (
+        <mesh
+          key={index}
+          position={[index * gap - ((count - 1) * gap) / 2, 0, 0]}
+          castShadow
+        >
+          <boxGeometry args={size} />
+          <meshStandardMaterial color={color} metalness={0.94} roughness={0.34} />
+        </mesh>
+      ))}
+    </group>
+  )
+}
+
+/**
+ * 局部铭牌 / 贴纸。
+ * 只贴在现实中确实有贴纸的窄面上（显卡侧标、电源铭牌、硬盘标签），
+ * 且按真实长宽比等比缩放，不再拉满整个面。
+ */
+export function Sticker({
+  product,
+  width = 0.6,
+  height = 0.2,
+  position = [0, 0, 0],
+  rotation = [0, 0, 0],
+  opacity = 1,
+}) {
+  if (!product) return null
+  const [w, h] = fitPlane(product, width, height)
+  return (
+    <mesh position={position} rotation={rotation}>
+      <planeGeometry args={[w, h]} />
+      <meshStandardMaterial
+        map={product.texture}
+        transparent
+        alphaTest={0.04}
+        metalness={0.06}
+        roughness={0.66}
+        opacity={opacity}
+      />
+    </mesh>
+  )
+}
+
+/* ------------------------------------------------------------------ *
  * 风扇：导光环 + 扇叶 + 转子
  * ------------------------------------------------------------------ */
 export function Fan({
@@ -224,89 +382,123 @@ export function Fan({
   blades = 9,
 }) {
   const rotor = useRef(null)
-  const ringColor = useRgbColor(offset)
+  const ringColor = useRgbColor(offset, 0.72, 0.48)
   const haloColor = useRgbColor(offset, 0.95, 0.5)
-  const r = size / 2
+  const half = size / 2
+  const r = size * 0.455 // 风道半径
+  const depth = size * 0.25 // 真实 120mm 风扇厚度就是 25mm
 
   useFrame((_, delta) => {
     if (rotor.current) rotor.current.rotation.z += delta * spin
   })
 
+  /*
+   * 外框用「带圆孔的方形挤出体」一次成型。
+   * 之前的方盒子 + 圆片，从任何斜角看都是两个平面叠在一起，最假。
+   * 现在框是有厚度的实体，中间真的透空，能看到对面的部件。
+   */
+  const frameGeo = useMemo(() => {
+    const shape = new THREE.Shape()
+    shape.moveTo(-half, -half)
+    shape.lineTo(half, -half)
+    shape.lineTo(half, half)
+    shape.lineTo(-half, half)
+    shape.closePath()
+    const hole = new THREE.Path()
+    hole.absarc(0, 0, r, 0, TAU, true)
+    shape.holes.push(hole)
+    const geo = new THREE.ExtrudeGeometry(shape, {
+      depth,
+      bevelEnabled: false,
+      curveSegments: 44,
+    })
+    geo.translate(0, 0, -depth / 2)
+    return geo
+  }, [size])
+
   return (
     <group position={position} rotation={rotation}>
-      {/* 外框 */}
-      <mesh castShadow>
-        <boxGeometry args={[size, size, 0.22]} />
+      {/* 外框实体（带真实透空风道） */}
+      <mesh geometry={frameGeo} castShadow receiveShadow>
         <meshStandardMaterial {...MAT.plasticSoft} />
       </mesh>
 
-      {/* 风道底 */}
-      <mesh position={[0, 0, 0.045]}>
-        <circleGeometry args={[r * 0.9, 48]} />
-        <meshStandardMaterial color="#04070a" roughness={0.92} metalness={0.15} />
+      {/* 风道内壁 */}
+      <mesh rotation={[Math.PI / 2, 0, 0]}>
+        <cylinderGeometry args={[r, r, depth, 48, 1, true]} />
+        <meshStandardMaterial
+          color="#0a0e11"
+          metalness={0.12}
+          roughness={0.84}
+          side={THREE.BackSide}
+        />
       </mesh>
 
-      {/* 扇叶 */}
-      <group ref={rotor} position={[0, 0, 0.1]}>
-        {Array.from({ length: blades }).map((_, index) => {
-          const angle = (index / blades) * TAU
-          return (
-            <group key={index} rotation={[0, 0, angle]}>
-              <mesh position={[r * 0.13, r * 0.5, 0]} rotation={[0.5, 0, 0.16]}>
-                <boxGeometry args={[r * 0.3, r * 0.62, 0.016]} />
-                <meshStandardMaterial
-                  color="#20272c"
-                  metalness={0.35}
-                  roughness={0.52}
-                  transparent
-                  opacity={0.92}
-                />
-              </mesh>
-            </group>
-          )
-        })}
-        <mesh>
-          <cylinderGeometry args={[r * 0.21, r * 0.23, 0.11, 24]} />
-          <meshStandardMaterial color="#0d1216" metalness={0.7} roughness={0.38} />
+      {/* 转子：翼型扇叶 + 轮毂 */}
+      <group ref={rotor} position={[0, 0, depth * 0.08]}>
+        <BladeSet
+          radius={r * 0.97}
+          blades={blades}
+          hub={0.34}
+          thickness={size * 0.013}
+          pitch={0.52}
+          chord={1.02}
+          color="#2d373f"
+        />
+        <mesh rotation={[Math.PI / 2, 0, 0]} castShadow>
+          <cylinderGeometry args={[r * 0.3, r * 0.32, size * 0.14, 28]} />
+          <meshStandardMaterial color="#0f1519" metalness={0.45} roughness={0.5} />
         </mesh>
-        <mesh position={[0, 0, 0.058]}>
-          <cylinderGeometry args={[r * 0.1, r * 0.1, 0.02, 20]} />
-          <meshStandardMaterial color="#1d252b" metalness={0.85} roughness={0.28} />
+        {/* 轮毂中心的电机盖 */}
+        <mesh position={[0, 0, size * 0.072]} rotation={[0, 0, 0]}>
+          <circleGeometry args={[r * 0.25, 28]} />
+          <meshStandardMaterial color="#1a2228" metalness={0.72} roughness={0.34} />
         </mesh>
       </group>
 
+      {/* 四角安装柱 + 橡胶减震垫 */}
+      {[
+        [-1, -1],
+        [1, -1],
+        [-1, 1],
+        [1, 1],
+      ].map(([sx, sy], index) => (
+        <group
+          key={`mount-${index}`}
+          position={[sx * (half - 0.085), sy * (half - 0.085), 0]}
+        >
+          <mesh rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[0.04, 0.04, depth + 0.006, 14]} />
+            <meshStandardMaterial {...MAT.rubber} />
+          </mesh>
+          <mesh position={[0, 0, depth / 2 + 0.005]}>
+            <circleGeometry args={[0.026, 14]} />
+            <meshStandardMaterial color="#05070a" metalness={0.25} roughness={0.9} />
+          </mesh>
+        </group>
+      ))}
+
       {glowing && (
         <>
-          {/* 导光环 */}
-          <mesh position={[0, 0, 0.116]}>
-            <ringGeometry args={[r * 0.84, r * 0.95, 64]} />
+          {/* 导光环：嵌在框沿上，不是浮在表面 */}
+          <mesh position={[0, 0, depth / 2 - 0.002]}>
+            <ringGeometry args={[r * 0.93, r * 1.0, 64]} />
             <meshBasicMaterial
               color={ringColor}
               toneMapped={false}
+              transparent
+              opacity={0.82}
               side={THREE.DoubleSide}
             />
           </mesh>
           {/* 柔光晕 */}
-          <mesh position={[0, 0, 0.12]}>
-            <ringGeometry args={[r * 0.58, r * 1.03, 64]} />
+          <mesh position={[0, 0, depth / 2 + 0.001]}>
+            <ringGeometry args={[r * 0.62, r * 1.04, 64]} />
             <meshBasicMaterial
               color={haloColor}
               toneMapped={false}
               transparent
-              opacity={0.17}
-              blending={THREE.AdditiveBlending}
-              depthWrite={false}
-              side={THREE.DoubleSide}
-            />
-          </mesh>
-          {/* 内圈氛围光 */}
-          <mesh position={[0, 0, 0.118]}>
-            <ringGeometry args={[r * 0.24, r * 0.55, 48]} />
-            <meshBasicMaterial
-              color={haloColor}
-              toneMapped={false}
-              transparent
-              opacity={0.1}
+              opacity={0.09}
               blending={THREE.AdditiveBlending}
               depthWrite={false}
               side={THREE.DoubleSide}
@@ -342,58 +534,39 @@ export function Motherboard({ position = [0, 0, 0], glowing = true, offset = 0, 
     return list
   }, [])
 
-  if (product) {
-    const [plateWidth, plateHeight] = fitPlane(product, 2.98, 2.38)
-    return (
-      <group position={position}>
-        <mesh castShadow receiveShadow>
-          <boxGeometry args={[3.02, 2.42, 0.055]} />
-          <meshStandardMaterial color="#0d141a" metalness={0.45} roughness={0.58} />
-        </mesh>
-        {/* 官方产品图 */}
-        <mesh position={[0, 0, 0.031]}>
-          <planeGeometry args={[plateWidth, plateHeight]} />
-          <meshStandardMaterial
-            map={product.texture}
-            transparent
-            alphaTest={0.05}
-            metalness={0.32}
-            roughness={0.62}
-          />
-        </mesh>
-        {/* 保留内存插槽，让内存条有落点 */}
-        {[0, 1, 2, 3].map((index) => (
-          <group key={`dimm-${index}`} position={[0.5 + index * 0.135, 0.42, 0.055]}>
-            <mesh>
-              <boxGeometry args={[0.075, 1.36, 0.055]} />
-              <meshStandardMaterial color="#1b2228" metalness={0.55} roughness={0.55} />
-            </mesh>
-          </group>
-        ))}
-        {glowing && (
-          <mesh position={[-0.54, -0.02, 0.09]}>
-            <planeGeometry args={[0.02, 1.2]} />
-            <meshBasicMaterial color={traceGlow} toneMapped={false} transparent opacity={0.45} />
-          </mesh>
-        )}
-      </group>
-    )
-  }
-
   return (
     <group position={position}>
-      {/* PCB */}
+      {/* PCB 实体板（阻焊层是深绿，不是金属） */}
       <mesh castShadow receiveShadow>
         <boxGeometry args={[3.02, 2.42, 0.055]} />
         <meshStandardMaterial
           map={pcbMap}
-          color="#d6e6ee"
-          metalness={0.42}
-          roughness={0.58}
-          emissive="#0a1a22"
-          emissiveIntensity={0.55}
+          color="#9fb4ac"
+          metalness={0.08}
+          roughness={0.76}
+          emissive="#08150f"
+          emissiveIntensity={0.4}
         />
       </mesh>
+
+      {/*
+       * 产品图降级为「丝印层」：只贴在板面上做图案与文字，
+       * 下方的插槽/散热/电容等实体结构继续渲染在它之上，
+       * 这样既有真实型号的原厂丝印，又不会变成一张平板。
+       */}
+      {product && (
+        <mesh position={[0, 0, 0.0295]}>
+          <planeGeometry args={fitPlane(product, 2.98, 2.38)} />
+          <meshStandardMaterial
+            map={product.texture}
+            transparent
+            alphaTest={0.02}
+            metalness={0.04}
+            roughness={0.78}
+            opacity={0.3}
+          />
+        </mesh>
+      )}
 
       {/* 板边丝印 */}
       <mesh position={[0, 1.16, 0.031]}>
@@ -445,18 +618,43 @@ export function Motherboard({ position = [0, 0, 0], glowing = true, offset = 0, 
         <meshBasicMaterial color={traceGlow} toneMapped={false} transparent opacity={0.85} />
       </mesh>
 
-      {/* CPU 插座 */}
+      {/* CPU 插座：塑料底座 + 触点阵列 + 金属压板 + 拉杆 */}
       <mesh position={[-0.54, 0.42, 0.05]} castShadow>
-        <boxGeometry args={[0.5, 0.5, 0.05]} />
-        <meshStandardMaterial color="#1a2026" metalness={0.6} roughness={0.5} />
+        <boxGeometry args={[0.54, 0.54, 0.045]} />
+        <meshStandardMaterial color="#15191d" metalness={0.15} roughness={0.82} />
       </mesh>
-      <mesh position={[-0.54, 0.42, 0.085]}>
-        <boxGeometry args={[0.34, 0.34, 0.012]} />
-        <meshStandardMaterial color="#2b3640" metalness={0.85} roughness={0.32} />
+      {/* 触点阵列底面 */}
+      <mesh position={[-0.54, 0.42, 0.0745]}>
+        <boxGeometry args={[0.4, 0.4, 0.006]} />
+        <meshStandardMaterial color="#8c7a4a" metalness={0.95} roughness={0.42} />
       </mesh>
-      {/* 插座拉杆 */}
-      <mesh position={[-0.29, 0.42, 0.075]}>
-        <cylinderGeometry args={[0.012, 0.012, 0.42, 8]} />
+      {/* 针脚细密网格 */}
+      <Ribs
+        count={13}
+        size={[0.006, 0.36, 0.004]}
+        gap={0.028}
+        position={[-0.54, 0.42, 0.079]}
+        color="#b79a55"
+      />
+      {/* 金属压板：四边框（带开口，不是一块盖板） */}
+      {[
+        [[-0.54, 0.7, 0.08], [0.58, 0.03, 0.018]],
+        [[-0.54, 0.14, 0.08], [0.58, 0.03, 0.018]],
+        [[-0.82, 0.42, 0.08], [0.03, 0.58, 0.018]],
+        [[-0.26, 0.42, 0.08], [0.03, 0.58, 0.018]],
+      ].map(([pos, size], index) => (
+        <mesh key={`ilf-${index}`} position={pos} castShadow>
+          <boxGeometry args={size} />
+          <meshStandardMaterial color="#5c666e" metalness={1} roughness={0.3} />
+        </mesh>
+      ))}
+      {/* 拉杆：竖杆 + 末端弯钩 */}
+      <mesh position={[-0.845, 0.42, 0.072]} rotation={[0, 0, Math.PI / 2]}>
+        <cylinderGeometry args={[0.011, 0.011, 0.52, 8]} />
+        <meshStandardMaterial {...MAT.chrome} />
+      </mesh>
+      <mesh position={[-0.845, 0.69, 0.088]} rotation={[Math.PI / 2, 0, 0]}>
+        <cylinderGeometry args={[0.011, 0.011, 0.08, 8]} />
         <meshStandardMaterial {...MAT.chrome} />
       </mesh>
 
@@ -471,10 +669,17 @@ export function Motherboard({ position = [0, 0, 0], glowing = true, offset = 0, 
               roughness={0.55}
             />
           </mesh>
-          <mesh position={[0, 0.6, 0.03]}>
-            <boxGeometry args={[0.06, 0.1, 0.012]} />
-            <meshStandardMaterial color="#3a464e" metalness={0.8} roughness={0.4} />
-          </mesh>
+          {/* 两端卡扣 */}
+          {[0.69, -0.69].map((y, k) => (
+            <mesh key={`clip-${k}`} position={[0, y, 0.045]} castShadow>
+              <boxGeometry args={[0.072, 0.11, 0.052]} />
+              <meshStandardMaterial
+                color={k === 0 ? '#333f47' : '#29333a'}
+                metalness={0.45}
+                roughness={0.62}
+              />
+            </mesh>
+          ))}
         </group>
       ))}
 
@@ -516,6 +721,30 @@ export function Motherboard({ position = [0, 0, 0], glowing = true, offset = 0, 
         </mesh>
       ))}
 
+      {/* CMOS 纽扣电池（平躺在板上） */}
+      <group position={[1.42, 0.66, 0]}>
+        <mesh position={[0, 0, 0.03]} rotation={[Math.PI / 2, 0, 0]} castShadow>
+          <cylinderGeometry args={[0.175, 0.175, 0.024, 24]} />
+          <meshStandardMaterial color="#14191d" metalness={0.2} roughness={0.8} />
+        </mesh>
+        <mesh position={[0, 0, 0.045]} rotation={[Math.PI / 2, 0, 0]}>
+          <cylinderGeometry args={[0.148, 0.148, 0.016, 24]} />
+          <meshStandardMaterial color="#b9bfc4" metalness={1} roughness={0.26} />
+        </mesh>
+      </group>
+
+      {/* Q-CODE 故障码显示 */}
+      <group position={[1.36, -0.9, 0.03]}>
+        <mesh>
+          <boxGeometry args={[0.22, 0.13, 0.022]} />
+          <meshStandardMaterial color="#0a0d10" metalness={0.3} roughness={0.72} />
+        </mesh>
+        <mesh position={[0, 0, 0.012]}>
+          <planeGeometry args={[0.11, 0.042]} />
+          <meshBasicMaterial color="#ff5a3c" toneMapped={false} />
+        </mesh>
+      </group>
+
       {/* 主板螺丝 */}
       {[
         [-1.4, 1.1],
@@ -544,19 +773,64 @@ export function Motherboard({ position = [0, 0, 0], glowing = true, offset = 0, 
  * CPU
  * ------------------------------------------------------------------ */
 export function Cpu({ position = [0, 0, 0] }) {
+  /*
+   * 真实 CPU 是三层结构：
+   * 绿色基板（比顶盖大一圈）→ 一圈密封胶 → 不锈钢 IHS 顶盖（镀镍，有台阶）
+   * 顶盖中央是激光刻蚀区，基板边缘还有一圈贴片电容。
+   * 这些层次在斜视角下决定「这是一颗芯片」还是「一块铁片」。
+   */
+  const ihsW = 0.368
+  const ihsH = 0.3
   return (
     <group position={position}>
-      <mesh castShadow>
-        <boxGeometry args={[0.4, 0.4, 0.032]} />
-        <meshStandardMaterial color="#48525a" metalness={0.95} roughness={0.28} />
+      {/* 基板 */}
+      <mesh position={[0, 0, 0.006]} castShadow receiveShadow>
+        <boxGeometry args={[0.452, 0.378, 0.012]} />
+        <meshStandardMaterial color="#0e2a1d" metalness={0.1} roughness={0.74} />
       </mesh>
-      <mesh position={[0, 0, 0.019]}>
-        <planeGeometry args={[0.3, 0.26]} />
-        <meshStandardMaterial color="#9aa8b2" metalness={1} roughness={0.16} />
+
+      {/* 基板边缘贴片电容 */}
+      {Array.from({ length: 10 }).map((_, index) => (
+        <mesh key={`smd-${index}`} position={[-0.19 + index * 0.042, -0.172, 0.0135]}>
+          <boxGeometry args={[0.017, 0.013, 0.005]} />
+          <meshStandardMaterial color="#6b5a3a" metalness={0.72} roughness={0.48} />
+        </mesh>
+      ))}
+
+      {/* 密封胶（IHS 与基板之间的黑色缝隙） */}
+      <mesh position={[0, 0, 0.0148]}>
+        <boxGeometry args={[ihsW + 0.012, ihsH + 0.012, 0.006]} />
+        <meshStandardMaterial color="#080a0b" metalness={0.05} roughness={0.92} />
       </mesh>
-      <mesh position={[0, 0, 0.021]}>
-        <planeGeometry args={[0.22, 0.035]} />
-        <meshStandardMaterial color="#2a3339" metalness={0.7} roughness={0.5} />
+
+      {/* IHS 顶盖：镀镍不锈钢，边缘有轻微倒角的台阶 */}
+      <mesh position={[0, 0, 0.0265]} castShadow>
+        <boxGeometry args={[ihsW, ihsH, 0.018]} />
+        <meshStandardMaterial {...MAT.nickel} />
+      </mesh>
+      <mesh position={[0, 0, 0.0358]}>
+        <boxGeometry args={[ihsW - 0.028, ihsH - 0.026, 0.002]} />
+        <meshStandardMaterial color="#d2d7db" metalness={1} roughness={0.14} />
+      </mesh>
+
+      {/* 顶盖中央激光刻蚀区 */}
+      <mesh position={[0, 0.012, 0.0372]}>
+        <planeGeometry args={[0.21, 0.075]} />
+        <meshStandardMaterial color="#8d9499" metalness={0.92} roughness={0.44} />
+      </mesh>
+      <mesh position={[0, 0.012, 0.0375]}>
+        <planeGeometry args={[0.15, 0.011]} />
+        <meshBasicMaterial color="#5b6368" toneMapped={false} transparent opacity={0.78} />
+      </mesh>
+      <mesh position={[0, -0.008, 0.0375]}>
+        <planeGeometry args={[0.11, 0.008]} />
+        <meshBasicMaterial color="#666e73" toneMapped={false} transparent opacity={0.6} />
+      </mesh>
+
+      {/* 三角防呆标记（对应插座缺角） */}
+      <mesh position={[-0.163, -0.132, 0.0132]} rotation={[0, 0, Math.PI / 4]}>
+        <boxGeometry args={[0.028, 0.028, 0.0016]} />
+        <meshStandardMaterial color="#b09a4a" metalness={0.9} roughness={0.38} />
       </mesh>
     </group>
   )
@@ -619,8 +893,8 @@ export function AirCooler({ position = [0, 0, 0], heatPipes = 6, offset = 0 }) {
         <meshBasicMaterial color={topColor} toneMapped={false} />
       </mesh>
 
-      {/* 风扇 */}
-      <Fan position={[0, 0.02, 0.78]} size={1.16} offset={offset + 0.02} spin={3.4} />
+      {/* 风扇：比塔体略小，紧贴在塔体前侧 */}
+      <Fan position={[0, 0.02, 0.86]} size={1.1} offset={offset + 0.02} spin={3.4} />
     </group>
   )
 }
@@ -720,100 +994,243 @@ export function AioCooler({ radiatorWidth = 2.9, offset = 0 }) {
 /* ------------------------------------------------------------------ *
  * 显卡
  * ------------------------------------------------------------------ */
+/** 长圆孔路径（显卡背板开孔、机箱走线孔都用这个） */
+function slotPath(cx, cy, w, h, r) {
+  const p = new THREE.Path()
+  const hw = w / 2
+  const hh = h / 2
+  p.moveTo(cx - hw + r, cy - hh)
+  p.lineTo(cx + hw - r, cy - hh)
+  p.absarc(cx + hw - r, cy, r, -Math.PI / 2, Math.PI / 2, false)
+  p.lineTo(cx - hw + r, cy + hh)
+  p.absarc(cx - hw + r, cy, r, Math.PI / 2, (Math.PI * 3) / 2, false)
+  p.closePath()
+  return p
+}
+
 export function Gpu({ length = 2.95, offset = 0, image = null }) {
   const sideColor = useRgbColor(offset + 0.15, 0.9, 0.55)
   const product = useProductTexture(image)
   const fanCount = length > 2.6 ? 3 : 2
-  const thickness = 0.56
+  // 厚度按卡长分档：短卡双槽、长卡三槽，跟真实产品一致
+  const thickness = length > 3.2 ? 0.66 : length > 2.6 ? 0.56 : 0.46
   const depth = 1.15
+  const fanSize = length / fanCount - 0.015
+  const pcbY = thickness * 0.3
 
+  // 背板真实开孔：用挤出几何挖出 5 条长圆槽，能透见内部鳍片
+  const backplateGeo = useMemo(() => {
+    const W = length
+    const D = depth
+    const shape = new THREE.Shape()
+    shape.moveTo(-W / 2, -D / 2)
+    shape.lineTo(W / 2, -D / 2)
+    shape.lineTo(W / 2, D / 2)
+    shape.lineTo(-W / 2, D / 2)
+    shape.closePath()
+    for (let g = 0; g < 3; g += 1) {
+      const cx0 = -W * 0.27 + g * (W * 0.27)
+      for (let i = 0; i < 6; i += 1) {
+        const hole = new THREE.Path()
+        hole.absarc(cx0, -D * 0.28 + i * (D * 0.112), 0.038, 0, TAU, true)
+        shape.holes.push(hole)
+      }
+    }
+    const geo = new THREE.ExtrudeGeometry(shape, {
+      depth: 0.014,
+      bevelEnabled: false,
+      curveSegments: 8,
+    })
+    geo.translate(0, 0, -0.007)
+    return geo
+  }, [length, depth])
+
+  /*
+   * 真实显卡是「三明治」结构，不是一块黑砖：
+   *   顶部：阳极氧化铝背板（带开槽）
+   *   中间：绿色 PCB 夹层，侧缝里能看到板边
+   *   底部：散热罩 + 三把风扇
+   *   侧面：散热鳍片端面 + 灯条 + 供电口 + 型号铭牌
+   * 之前把风扇正面图贴在背板位置上，所以怎么调都「贴图感」。
+   */
   return (
     <group position={[-0.6, 2.16, -0.42]}>
-      {/* 散热罩 */}
-      <mesh castShadow>
-        <boxGeometry args={[length, thickness, depth]} />
-        <meshStandardMaterial color="#0a0e11" metalness={0.26} roughness={0.5} />
+      {/* PCB 夹层 */}
+      <mesh position={[0, pcbY, 0]} castShadow>
+        <boxGeometry args={[length * 0.96, 0.014, depth * 0.95]} />
+        <meshStandardMaterial color="#10301f" metalness={0.1} roughness={0.72} />
       </mesh>
 
-      {/* 背板 */}
-      <mesh position={[0, thickness / 2 + 0.012, 0]}>
-        <boxGeometry args={[length, 0.024, depth]} />
-        <meshStandardMaterial color="#121820" metalness={0.42} roughness={0.34} />
-      </mesh>
-      <mesh position={[0, thickness / 2 + 0.026, 0]}>
-        <planeGeometry args={[length * 0.72, 0.014]} />
-        <meshBasicMaterial color={sideColor} toneMapped={false} transparent opacity={0.5} />
+      {/* 背板下方的暗腔：让开孔看起来是真的穿透，而不是贴上去的条 */}
+      <mesh position={[0, thickness / 2 - 0.055, 0]}>
+        <boxGeometry args={[length * 0.94, 0.05, depth * 0.9]} />
+        <meshStandardMaterial color="#0a0d10" metalness={0.15} roughness={0.9} />
       </mesh>
 
-      {/* 官方产品图：顶面 + 侧面，让玻璃侧也能认出型号 */}
-      {product && (
-        <>
-          <mesh position={[0, thickness / 2 + 0.03, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-            <planeGeometry args={fitPlane(product, length * 0.97, depth * 0.94)} />
-            <meshStandardMaterial
-              map={product.texture}
-              transparent
-              alphaTest={0.05}
-              metalness={0.4}
-              roughness={0.5}
-            />
-          </mesh>
-          <mesh position={[0, 0.02, depth / 2 + 0.012]}>
-            <planeGeometry args={fitPlane(product, length * 0.94, thickness * 0.86)} />
-            <meshStandardMaterial
-              map={product.texture}
-              transparent
-              alphaTest={0.05}
-              metalness={0.35}
-              roughness={0.48}
-            />
-          </mesh>
-        </>
-      )}
+      {/* 背板：带真实镂空开孔的铝板 */}
+      <mesh
+        geometry={backplateGeo}
+        position={[0, thickness / 2 - 0.008, 0]}
+        rotation={[-Math.PI / 2, 0, 0]}
+        castShadow
+        receiveShadow
+      >
+        <meshStandardMaterial color="#444d54" metalness={0.68} roughness={0.5} />
+      </mesh>
 
-      {/* 底部风扇 */}
-      {!product && Array.from({ length: fanCount }).map((_, index) => (
+      {/* 背板四边折弯（钣金的立边） */}
+      {[
+        [[0, thickness / 2 - 0.012, depth / 2 - 0.008], [length, 0.022, 0.016]],
+        [[0, thickness / 2 - 0.012, -depth / 2 + 0.008], [length, 0.022, 0.016]],
+      ].map(([pos, size], index) => (
+        <mesh key={`bp-edge-${index}`} position={pos}>
+          <boxGeometry args={size} />
+          <meshStandardMaterial color="#5b656c" metalness={0.8} roughness={0.4} />
+        </mesh>
+      ))}
+      {/* 背板螺丝 */}
+      {[
+        [-length / 2 + 0.1, -depth / 2 + 0.1],
+        [length / 2 - 0.1, -depth / 2 + 0.1],
+        [-length / 2 + 0.1, depth / 2 - 0.1],
+        [length / 2 - 0.1, depth / 2 - 0.1],
+      ].map(([x, z], index) => (
+        <Screw
+          key={`bp-screw-${index}`}
+          position={[x, thickness / 2 + 0.002, z]}
+          radius={0.022}
+          height={0.008}
+          color="#79838b"
+        />
+      ))}
+
+      {/* 散热罩：后侧板 + 两端封板 */}
+      {[
+        [[0, -0.03, -depth / 2 + 0.032], [length, thickness * 0.9, 0.064]],
+        [[-length / 2 + 0.032, -0.03, 0], [0.064, thickness * 0.9, depth]],
+        [[length / 2 - 0.032, -0.03, 0], [0.064, thickness * 0.9, depth]],
+      ].map(([pos, size], index) => (
+        <mesh key={`shroud-${index}`} position={pos} castShadow>
+          <boxGeometry args={size} />
+          <meshStandardMaterial color="#161c20" metalness={0.34} roughness={0.54} />
+        </mesh>
+      ))}
+
+      {/*
+       * 朝玻璃那侧的装饰面板：特意比罩体窄一圈，上下留缝。
+       * 之前这里是一整块到边的板，把里面的鳍片、灯条、铭牌全埋住了，
+       * 结果显卡侧面就是一块纯黑——看着就像一个盒子。
+       */}
+      <mesh position={[0, -0.03, depth / 2 - 0.052]} castShadow>
+        <boxGeometry args={[length * 0.97, thickness * 0.62, 0.05]} />
+        <meshStandardMaterial color="#1a2126" metalness={0.44} roughness={0.5} />
+      </mesh>
+      {/* 装饰面板上的横向凹槽 */}
+      {[-0.11, 0.05].map((y, index) => (
+        <mesh key={`groove-${index}`} position={[0, y, depth / 2 - 0.0255]}>
+          <boxGeometry args={[length * 0.9, 0.011, 0.005]} />
+          <meshStandardMaterial color="#0a0e11" metalness={0.25} roughness={0.74} />
+        </mesh>
+      ))}
+
+      {/* 面板后的散热鳍片端面（从上下缝隙里能看见） */}
+      {Array.from({ length: 26 }).map((_, index) => (
+        <mesh
+          key={`gpufin-${index}`}
+          position={[
+            -length / 2 + 0.16 + index * ((length - 0.32) / 25),
+            -0.015,
+            depth / 2 - 0.075,
+          ]}
+        >
+          <boxGeometry args={[0.011, thickness * 0.8, 0.03]} />
+          <meshStandardMaterial color="#4c545b" metalness={0.92} roughness={0.4} />
+        </mesh>
+      ))}
+
+      {/* 三把风扇：嵌在散热罩开口里，朝下，始终渲染 */}
+      {Array.from({ length: fanCount }).map((_, index) => (
         <Fan
           key={`gpufan-${index}`}
           position={[
             (index - (fanCount - 1) / 2) * (length / fanCount),
-            -thickness / 2 - 0.005,
-            0.02,
+            -thickness / 2 + fanSize * 0.125,
+            0.01,
           ]}
           rotation={[Math.PI / 2, 0, 0]}
-          size={length / fanCount - 0.14}
+          size={fanSize}
           offset={offset + 0.15 + index * 0.03}
           spin={4.2}
         />
       ))}
 
-      {/* 侧面灯条 + 铭牌 */}
-      <mesh position={[0, product ? -thickness / 2 + 0.03 : 0.06, depth / 2 + 0.016]}>
-        <planeGeometry args={[length * 0.82, 0.032]} />
+      {/* 侧面灯条（贴在装饰面板上部，不再被埋住） */}
+      <mesh position={[0, thickness * 0.31 - 0.075, depth / 2 - 0.024]}>
+        <planeGeometry args={[length * 0.84, 0.026]} />
         <meshBasicMaterial color={sideColor} toneMapped={false} />
       </mesh>
-      <mesh position={[0, -0.14, depth / 2 + 0.014]}>
-        <planeGeometry args={[length * 0.5, 0.02]} />
-        <meshBasicMaterial color={sideColor} toneMapped={false} transparent opacity={0.45} />
+      <mesh position={[0, thickness * 0.31 - 0.075, depth / 2 - 0.023]}>
+        <planeGeometry args={[length * 0.84, 0.07]} />
+        <meshBasicMaterial
+          color={sideColor}
+          toneMapped={false}
+          transparent
+          opacity={0.15}
+          blending={THREE.AdditiveBlending}
+          depthWrite={false}
+        />
       </mesh>
 
-      {/* 供电接口 */}
-      <mesh position={[length * 0.26, thickness / 2 + 0.05, -0.1]}>
-        <boxGeometry args={[0.36, 0.08, 0.14]} />
-        <meshStandardMaterial color="#0b0f12" metalness={0.3} roughness={0.6} />
-      </mesh>
+      {/* 侧面型号铭牌：贴图只占这一小块，贴在装饰面板上 */}
+      <group position={[length * 0.16, -0.035, depth / 2 - 0.0245]}>
+        <mesh>
+          <planeGeometry args={[length * 0.34, thickness * 0.42]} />
+          <meshStandardMaterial color="#0c1114" metalness={0.36} roughness={0.56} />
+        </mesh>
+        <Sticker
+          product={product}
+          width={length * 0.32}
+          height={thickness * 0.38}
+          position={[0, 0, 0.001]}
+        />
+      </group>
 
-      {/* 金手指 */}
-      <mesh position={[-length / 2 + 0.34, -thickness / 2 + 0.04, -depth / 2 + 0.02]}>
-        <boxGeometry args={[0.62, 0.02, 0.06]} />
+      {/* 12VHPWR 供电接口 */}
+      <group position={[length * 0.3, thickness / 2 + 0.028, -0.1]}>
+        <mesh castShadow>
+          <boxGeometry args={[0.32, 0.055, 0.12]} />
+          <meshStandardMaterial color="#0a0d10" metalness={0.35} roughness={0.62} />
+        </mesh>
+        {Array.from({ length: 6 }).map((_, index) => (
+          <mesh key={`pin-${index}`} position={[-0.12 + index * 0.048, 0.03, 0]}>
+            <boxGeometry args={[0.012, 0.012, 0.09]} />
+            <meshStandardMaterial {...MAT.gold} />
+          </mesh>
+        ))}
+      </group>
+
+      {/* 金手指（插入 PCIe 槽的一段） */}
+      <mesh position={[-length / 2 + 0.44, pcbY - 0.008, -depth / 2 + 0.03]}>
+        <boxGeometry args={[0.74, 0.016, 0.075]} />
         <meshStandardMaterial {...MAT.gold} />
       </mesh>
 
-      {/* 输出接口 */}
-      <mesh position={[-length / 2 - 0.005, 0.08, 0.1]}>
-        <boxGeometry args={[0.02, 0.36, 0.62]} />
-        <meshStandardMaterial color="#0d1114" metalness={0.4} roughness={0.55} />
+      {/* IO 挡板 + 输出接口 */}
+      <mesh position={[-length / 2 - 0.006, 0.02, 0.05]}>
+        <boxGeometry args={[0.014, 0.36, 0.68]} />
+        <meshStandardMaterial {...MAT.steelLight} />
       </mesh>
+      {[
+        [0.14, 0.2],
+        [0.14, -0.04],
+        [-0.02, 0.2],
+        [-0.02, -0.04],
+      ].map(([y, z], index) => (
+        <mesh key={`io-${index}`} position={[-length / 2 - 0.014, y, z]}>
+          <boxGeometry args={[0.014, 0.1, 0.16]} />
+          <meshStandardMaterial color="#080b0d" metalness={0.5} roughness={0.6} />
+        </mesh>
+      ))}
     </group>
   )
 }
@@ -825,41 +1242,57 @@ export function Ram({ sticks = 4, offset = 0, image = null }) {
   const glowColor = useRgbColor(offset + 0.22, 0.92, 0.56)
   const product = useProductTexture(image)
 
+  /*
+   * 真实内存条是「三明治」：一片薄 PCB 夹在两片铝马甲之间，
+   * 马甲上缘向内折边、折边中间嵌一条导光条，底部金手指有个防呆缺口。
+   * 之前是一整块实心金属砖 + 一张产品图，所以怎么调都像贴图。
+   */
   return (
     <group>
       {Array.from({ length: sticks }).map((_, index) => {
         const x = 0.06 + index * 0.135
         return (
           <group key={`ram-${index}`} position={[x, 3.12, -0.82]}>
-            {/* 官方产品图面 */}
-            {product && index === 0 && (
-              <mesh position={[0.05, 0, 0]} rotation={[0, Math.PI / 2, Math.PI / 2]}>
-                <planeGeometry args={fitPlane(product, 1.26, 0.3)} />
-                <meshStandardMaterial
-                  map={product.texture}
-                  transparent
-                  alphaTest={0.05}
-                  metalness={0.4}
-                  roughness={0.5}
-                />
-              </mesh>
-            )}
-            {/* 马甲 */}
+            {/* PCB 本体（从马甲开窗和底部露出来） */}
             <mesh castShadow>
-              <boxGeometry args={[0.085, 1.3, 0.34]} />
-              <meshStandardMaterial
-                color={index % 2 === 0 ? '#1b232a' : '#232c34'}
-                metalness={0.82}
-                roughness={0.34}
-              />
+              <boxGeometry args={[0.014, 1.2, 0.318]} />
+              <meshStandardMaterial color="#0d2a1c" metalness={0.1} roughness={0.72} />
             </mesh>
-            {/* 顶部导光条 */}
-            <mesh position={[0, 0.66, 0]}>
-              <boxGeometry args={[0.088, 0.05, 0.32]} />
+
+            {/* 双面铝马甲 */}
+            {[1, -1].map((side) => (
+              <group key={`hs-${side}`} position={[side * 0.023, 0, 0]}>
+                <mesh castShadow receiveShadow>
+                  <boxGeometry args={[0.01, 1.16, 0.332]} />
+                  <meshStandardMaterial
+                    color={index % 2 === 0 ? '#39434c' : '#434e58'}
+                    metalness={0.9}
+                    roughness={0.32}
+                  />
+                </mesh>
+                {/* 开窗：露出 PCB 与颗粒，是马甲的真实特征 */}
+                {[0.36, 0.08, -0.2].map((y) => (
+                  <mesh key={`win-${y}`} position={[side * 0.006, y, 0]}>
+                    <boxGeometry args={[0.004, 0.11, 0.22]} />
+                    <meshStandardMaterial color="#080b0d" metalness={0.28} roughness={0.8} />
+                  </mesh>
+                ))}
+              </group>
+            ))}
+
+            {/* 顶部折边 */}
+            <mesh position={[0, 0.6, 0]} castShadow>
+              <boxGeometry args={[0.056, 0.05, 0.332]} />
+              <meshStandardMaterial color="#1f272e" metalness={0.84} roughness={0.4} />
+            </mesh>
+
+            {/* 导光条：嵌在折边里，只露出很窄一条 */}
+            <mesh position={[0, 0.629, 0]}>
+              <boxGeometry args={[0.04, 0.014, 0.3]} />
               <meshBasicMaterial color={glowColor} toneMapped={false} />
             </mesh>
-            <mesh position={[0, 0.68, 0]}>
-              <boxGeometry args={[0.11, 0.11, 0.36]} />
+            <mesh position={[0, 0.634, 0]}>
+              <boxGeometry args={[0.078, 0.052, 0.328]} />
               <meshBasicMaterial
                 color={glowColor}
                 toneMapped={false}
@@ -869,18 +1302,26 @@ export function Ram({ sticks = 4, offset = 0, image = null }) {
                 depthWrite={false}
               />
             </mesh>
-            {/* 侧面齿状散热 */}
-            {Array.from({ length: 7 }).map((__, t) => (
-              <mesh key={t} position={[0.048, 0.3 + t * 0.1, 0]}>
-                <boxGeometry args={[0.012, 0.06, 0.3]} />
-                <meshStandardMaterial color="#39454e" metalness={0.9} roughness={0.3} />
-              </mesh>
-            ))}
-            {/* 金手指 */}
-            <mesh position={[0, -0.66, 0]}>
-              <boxGeometry args={[0.082, 0.05, 0.32]} />
+
+            {/* 金手指：分成两段，中间留出防呆缺口 */}
+            <mesh position={[0, -0.622, -0.026]}>
+              <boxGeometry args={[0.016, 0.052, 0.188]} />
               <meshStandardMaterial {...MAT.gold} />
             </mesh>
+            <mesh position={[0, -0.622, 0.104]}>
+              <boxGeometry args={[0.016, 0.052, 0.072]} />
+              <meshStandardMaterial {...MAT.gold} />
+            </mesh>
+
+            {/* 型号贴纸只贴第一条，且是很小一块 */}
+            {product && index === 0 && (
+              <Sticker
+                product={product}
+                width={0.56}
+                height={0.28}
+                position={[0, -0.24, 0.17]}
+              />
+            )}
           </group>
         )
       })}
@@ -927,24 +1368,33 @@ export function Hdd({ offset = 0, image = null }) {
   const product = useProductTexture(image)
   return (
     <group position={[1.35, 0.44, 0]}>
+      {/* 铝壳体 */}
       <mesh castShadow>
         <boxGeometry args={[1.42, 0.26, 1.0]} />
-        <meshStandardMaterial color="#2a323a" metalness={0.88} roughness={0.36} />
+        <meshStandardMaterial color="#8b939a" metalness={0.85} roughness={0.42} />
       </mesh>
-      <mesh position={[0, 0.135, 0]}>
-        <boxGeometry args={[1.36, 0.01, 0.94]} />
-        <meshStandardMaterial color="#1b2228" metalness={0.7} roughness={0.45} />
+      {/* 顶盖（略凹，真实硬盘顶盖是冲压件） */}
+      <mesh position={[0, 0.132, 0]}>
+        <boxGeometry args={[1.38, 0.012, 0.96]} />
+        <meshStandardMaterial color="#5f676e" metalness={0.88} roughness={0.38} />
       </mesh>
-      {/* 标签 / 官方产品图 */}
+      {/* 中央标签：只占中间一块，不是铺满整个顶面 */}
       {product ? (
-        <mesh position={[0, 0.138, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <planeGeometry args={fitPlane(product, 1.34, 0.94)} />
-          <meshStandardMaterial map={product.texture} transparent alphaTest={0.05} metalness={0.35} roughness={0.6} />
+        <mesh position={[0, 0.1405, 0.02]} rotation={[-Math.PI / 2, 0, 0]}>
+          <planeGeometry args={fitPlane(product, 0.92, 0.56)} />
+          <meshStandardMaterial
+            map={product.texture}
+            transparent
+            alphaTest={0.05}
+            metalness={0.06}
+            roughness={0.78}
+            opacity={0.95}
+          />
         </mesh>
       ) : (
-        <mesh position={[0, 0.132, -0.12]}>
-          <planeGeometry args={[0.95, 0.5]} />
-          <meshStandardMaterial color="#c9cfd4" metalness={0.1} roughness={0.8} />
+        <mesh position={[0, 0.1395, 0.02]} rotation={[-Math.PI / 2, 0, 0]}>
+          <planeGeometry args={[0.9, 0.54]} />
+          <meshStandardMaterial color="#c9cfd4" metalness={0.05} roughness={0.84} />
         </mesh>
       )}
       <mesh position={[0, 0.14, -0.12]}>
@@ -976,79 +1426,154 @@ export function Hdd({ offset = 0, image = null }) {
  * ------------------------------------------------------------------ */
 export function Psu({ offset = 0, image = null }) {
   const ledColor = useRgbColor(offset + 0.4, 0.8, 0.5)
-  const meshMap = useMeshTexture(4)
   const product = useProductTexture(image)
+
+  // 模组接口布局：24pin 最大，PCIe/SATA 依次变小，跟真实电源一致
+  const modulePorts = [
+    { x: -0.52, y: 0.12, w: 0.3, h: 0.22 },
+    { x: -0.62, y: -0.16, w: 0.14, h: 0.1 },
+    { x: -0.4, y: -0.16, w: 0.14, h: 0.1 },
+    { x: 0.02, y: 0.16, w: 0.17, h: 0.12 },
+    { x: 0.02, y: 0.0, w: 0.17, h: 0.12 },
+    { x: 0.24, y: 0.16, w: 0.17, h: 0.12 },
+    { x: 0.24, y: 0.0, w: 0.17, h: 0.12 },
+    { x: 0.5, y: 0.17, w: 0.12, h: 0.1 },
+    { x: 0.5, y: 0.03, w: 0.12, h: 0.1 },
+    { x: 0.5, y: -0.11, w: 0.12, h: 0.1 },
+  ]
 
   return (
     <group position={[-1.28, 0.5, 0]}>
-      <mesh castShadow>
+      {/* 钣金外壳 */}
+      <mesh castShadow receiveShadow>
         <boxGeometry args={[1.72, 0.86, 1.66]} />
-        <meshStandardMaterial color="#12181d" metalness={0.86} roughness={0.38} />
+        <meshStandardMaterial color="#1b2228" metalness={0.44} roughness={0.46} />
       </mesh>
 
-      {/* 风扇面（朝下） */}
-      <mesh position={[0, -0.435, 0]} rotation={[Math.PI / 2, 0, 0]}>
-        <planeGeometry args={[1.5, 1.46]} />
-        <meshStandardMaterial
-          alphaMap={meshMap}
-          transparent
-          alphaTest={0.4}
-          color="#0a0e11"
-          metalness={0.5}
-          roughness={0.6}
-          side={THREE.DoubleSide}
-        />
-      </mesh>
-
-      {/* 官方产品图（侧面铭牌位） */}
-      {product ? (
-        <mesh position={[0, 0, 0.838]}>
-          <planeGeometry args={fitPlane(product, 1.62, 0.8)} />
-          <meshStandardMaterial
-            map={product.texture}
-            transparent
-            alphaTest={0.05}
-            metalness={0.4}
-            roughness={0.55}
-          />
+      {/* 顶面折边（钣金冲压件才有的高光边线） */}
+      {[
+        [[0, 0.433, 0.822], [1.72, 0.014, 0.022]],
+        [[0, 0.433, -0.822], [1.72, 0.014, 0.022]],
+        [[0.852, 0.433, 0], [0.022, 0.014, 1.66]],
+        [[-0.852, 0.433, 0], [0.022, 0.014, 1.66]],
+      ].map(([pos, size], index) => (
+        <mesh key={`fold-${index}`} position={pos}>
+          <boxGeometry args={size} />
+          <meshStandardMaterial {...MAT.steelLight} />
         </mesh>
-      ) : (
-        <mesh position={[0, 0, 0.835]}>
-          <planeGeometry args={[1.52, 0.68]} />
-          <meshStandardMaterial color="#1b232a" metalness={0.4} roughness={0.62} />
-        </mesh>
-      )}
-      <mesh position={[-0.32, 0.14, 0.842]}>
-        <planeGeometry args={[0.62, 0.06]} />
-        <meshBasicMaterial color="#8f9ba3" toneMapped={false} />
-      </mesh>
-      <mesh position={[0.42, 0.14, 0.842]}>
-        <planeGeometry args={[0.3, 0.05]} />
-        <meshBasicMaterial color="#3f4a52" toneMapped={false} />
-      </mesh>
+      ))}
 
-      {/* 模组接口 */}
-      {[0, 1, 2].map((row) =>
-        [0, 1, 2].map((col) => (
-          <mesh
-            key={`mod-${row}-${col}`}
-            position={[-0.42 + col * 0.3, -0.18 + row * 0.16, 0.845]}
-          >
-            <boxGeometry args={[0.16, 0.1, 0.02]} />
-            <meshStandardMaterial color="#0a0e11" metalness={0.2} roughness={0.7} />
+      {/* 顶面散热格栅 */}
+      {Array.from({ length: 5 }).map((_, index) => (
+        <mesh
+          key={`vent-${index}`}
+          position={[-0.4 + index * 0.2, 0.4335, -0.28]}
+          rotation={[-Math.PI / 2, 0, 0]}
+        >
+          <planeGeometry args={[0.13, 0.62]} />
+          <meshStandardMaterial color="#06090b" metalness={0.2} roughness={0.86} />
+        </mesh>
+      ))}
+
+      {/* 底部风扇（朝下进风） */}
+      <Fan
+        position={[0, -0.34, 0]}
+        rotation={[Math.PI / 2, 0, 0]}
+        size={0.74}
+        offset={offset + 0.42}
+        spin={1.4}
+        glowing={false}
+      />
+
+      {/* 风扇网罩：真实的同心环 + 放射栅条，不是一张 alpha 贴图 */}
+      <group position={[0, -0.432, 0]} rotation={[Math.PI / 2, 0, 0]}>
+        {[0.28, 0.42, 0.56].map((rr, index) => (
+          <mesh key={`ring-${index}`}>
+            <ringGeometry args={[rr, rr + 0.012, 56]} />
+            <meshStandardMaterial
+              color="#5d666d"
+              metalness={1}
+              roughness={0.34}
+              side={THREE.DoubleSide}
+            />
           </mesh>
-        )),
+        ))}
+        {Array.from({ length: 10 }).map((_, index) => (
+          <group key={`spoke-${index}`} rotation={[0, 0, (index / 10) * TAU]}>
+            <mesh position={[0, 0.35, 0]}>
+              <planeGeometry args={[0.011, 0.7]} />
+              <meshStandardMaterial
+                color="#5d666d"
+                metalness={1}
+                roughness={0.34}
+                side={THREE.DoubleSide}
+              />
+            </mesh>
+          </group>
+        ))}
+        {/* 外圈压环 */}
+        <mesh>
+          <ringGeometry args={[0.6, 0.63, 56]} />
+          <meshStandardMaterial color="#7a848b" metalness={1} roughness={0.28} side={THREE.DoubleSide} />
+        </mesh>
+      </group>
+
+      {/* 模组接口面板 */}
+      <group position={[0, -0.02, 0.834]}>
+        <mesh>
+          <boxGeometry args={[1.54, 0.68, 0.02]} />
+          <meshStandardMaterial color="#141a1f" metalness={0.5} roughness={0.56} />
+        </mesh>
+        {modulePorts.map((port, index) => (
+          <group key={`port-${index}`} position={[port.x, port.y, 0.014]}>
+            <mesh castShadow>
+              <boxGeometry args={[port.w, port.h, 0.024]} />
+              <meshStandardMaterial color="#0a0d10" metalness={0.16} roughness={0.74} />
+            </mesh>
+            {/* 内部针脚 */}
+            <mesh position={[0, 0, 0.013]}>
+              <boxGeometry args={[port.w * 0.84, port.h * 0.78, 0.004]} />
+              <meshStandardMaterial {...MAT.solder} />
+            </mesh>
+          </group>
+        ))}
+      </group>
+
+      {/* 规格铭牌（真实电源侧面的贴纸，只占一块） */}
+      <Sticker
+        product={product}
+        width={0.86}
+        height={0.46}
+        position={[-0.36, 0.08, 0.836]}
+      />
+      {!product && (
+        <mesh position={[-0.36, 0.08, 0.835]}>
+          <planeGeometry args={[0.8, 0.42]} />
+          <meshStandardMaterial color="#c3c8cc" metalness={0.05} roughness={0.82} />
+        </mesh>
       )}
+
+      {/* 电源插座与开关（背面） */}
+      <group position={[0.3, 0, -0.835]} rotation={[0, Math.PI, 0]}>
+        <mesh position={[-0.2, 0, 0]} castShadow>
+          <boxGeometry args={[0.24, 0.2, 0.03]} />
+          <meshStandardMaterial color="#0a0d10" metalness={0.3} roughness={0.66} />
+        </mesh>
+        <mesh position={[0.16, 0, 0]} castShadow>
+          <boxGeometry args={[0.11, 0.13, 0.026]} />
+          <meshStandardMaterial color="#151b20" metalness={0.4} roughness={0.6} />
+        </mesh>
+      </group>
 
       {/* 电源线束 */}
-      <mesh position={[0.1, 0.5, 0.5]} rotation={[0, 0, 0.3]}>
-        <torusGeometry args={[0.34, 0.05, 8, 20, Math.PI]} />
-        <meshStandardMaterial color="#0d1114" metalness={0.1} roughness={0.85} />
+      <mesh position={[0.1, 0.5, 0.42]} rotation={[0, 0, 0.3]}>
+        <torusGeometry args={[0.32, 0.045, 8, 20, Math.PI]} />
+        <meshStandardMaterial color="#0d1114" metalness={0.08} roughness={0.88} />
       </mesh>
 
       {/* 电源指示灯 */}
-      <mesh position={[0.74, 0.3, 0.845]}>
-        <planeGeometry args={[0.04, 0.04]} />
+      <mesh position={[0.7, 0.28, 0.845]}>
+        <planeGeometry args={[0.035, 0.035]} />
         <meshBasicMaterial color={ledColor} toneMapped={false} />
       </mesh>
     </group>

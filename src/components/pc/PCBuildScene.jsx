@@ -34,7 +34,8 @@ function StudioEnvironment() {
     const room = new RoomEnvironment()
     const target = pmrem.fromScene(room, 0.03)
     scene.environment = target.texture
-    scene.environmentIntensity = 0.16
+    // 环境反射要够强才能看出金属材质，但金属 metalness 已压到 0.2 左右，不会整片反白
+    scene.environmentIntensity = 0.55
     return () => {
       target.dispose()
       pmrem.dispose()
@@ -57,9 +58,10 @@ function RgbDriver({ simulating }) {
     rgbState.brightness += ((simulating ? 1.2 : 1) - rgbState.brightness) * 0.06
 
     if (innerLight.current) {
-      color.setHSL(rgbState.hue, 0.85, 0.5)
+      // 氛围灯只做「补色」，不能盖过材质本色：饱和度和强度都要压下来
+      color.setHSL(rgbState.hue, 0.62, 0.52)
       innerLight.current.color.copy(color)
-      innerLight.current.intensity = simulating ? 26 : 18
+      innerLight.current.intensity = simulating ? 9 : 6
     }
   })
 
@@ -72,8 +74,12 @@ function RgbDriver({ simulating }) {
         distance={7}
         decay={2}
       />
-      <pointLight position={[-1.3, 1.5, 0.5]} intensity={2.2} distance={4} color="#63d7cf" />
-      <pointLight position={[1.2, 3.6, 0.6]} intensity={1.8} distance={4} color="#ffd9b0" />
+      {/* 机箱内部的中性补光：让硬件的真实颜色和结构能被看清，而不是一片黑或一片紫 */}
+      <pointLight position={[0.05, 3.5, 0.55]} intensity={7.2} distance={6} decay={2} color="#ffffff" />
+      <pointLight position={[0, 1.5, 0.7]} intensity={5.2} distance={4.8} decay={2} color="#e6f2ff" />
+      <pointLight position={[-0.9, 2.2, 0.5]} intensity={3.8} distance={3.8} decay={2} color="#fff2e0" />
+      <pointLight position={[-1.3, 1.5, 0.5]} intensity={1.6} distance={4} color="#63d7cf" />
+      <pointLight position={[1.2, 3.6, 0.6]} intensity={1.4} distance={4} color="#ffd9b0" />
     </>
   )
 }
@@ -82,8 +88,8 @@ function RgbDriver({ simulating }) {
 function StudioLights({ simulating }) {
   return (
     <>
-      <ambientLight intensity={0.1} />
-      <hemisphereLight color="#cfe6ee" groundColor="#04070a" intensity={0.16} />
+      <ambientLight intensity={0.46} />
+      <hemisphereLight color="#cfe6ee" groundColor="#0a1015" intensity={0.5} />
       <directionalLight
         castShadow
         position={[7.5, 10.5, 8]}
