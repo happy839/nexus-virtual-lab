@@ -13,6 +13,7 @@ import {
   Cpu,
   Database,
   Download,
+  ExternalLink,
   Eye,
   Fan,
   Gauge,
@@ -68,6 +69,15 @@ import {
   PC_TASKS,
 } from './data/simulationConfig'
 import { PC_FAULT_CASES, PC_GUIDE_STEPS } from './data/teachingContent'
+import {
+  VIDEO_TUTORIALS,
+  formatVideoDuration,
+  formatVideoViews,
+  videoEmbedUrl,
+  videoForStep,
+  videoPageUrl,
+  videoTotalHours,
+} from './data/videoTutorials'
 import { simulateCluster } from './simulation/clusterSimulator'
 import { simulatePC } from './simulation/pcSimulator'
 
@@ -1322,11 +1332,11 @@ function ModalShell({ title, description, onClose, children, wide = false }) {
   )
 }
 
-function TeachingModal({ onClose, onStartGuide, onStartChallenge }) {
+function TeachingModal({ onClose, onStartGuide, onStartChallenge, onOpenVideos }) {
   return (
     <ModalShell
       title="教学模式"
-      description="面向零基础同学的两大玩法：先学会装，再学会修。"
+      description="面向零基础同学的三种玩法：先看懂、再学会装、最后学会修。"
       onClose={onClose}
       wide
     >
@@ -1375,6 +1385,174 @@ function TeachingModal({ onClose, onStartGuide, onStartChallenge }) {
             ))}
           </div>
         </article>
+        <article className="teaching-card">
+          <span className="demo-index">VIDEO / 03</span>
+          <div className="teaching-card-icon is-video">
+            <Play size={22} fill="currentColor" />
+          </div>
+          <h3>视频教程 · 真机装机实录</h3>
+          <p>
+            {VIDEO_TUTORIALS.length} 段 B
+            站精选视频：三维动画全流程、双平台实拍、水冷与走线专题、装系统。卡在哪一步就看哪一段。
+          </p>
+          <div className="teaching-card-meta">
+            <span>{VIDEO_TUTORIALS.length} 段视频</span>
+            <span>共约 {videoTotalHours()} 小时</span>
+          </div>
+          <div className="teaching-video-tags">
+            {['全流程', '分步精讲', '散热', '电源', '装系统'].map((tag) => (
+              <span key={tag}>{tag}</span>
+            ))}
+          </div>
+          <button type="button" className="teaching-start" onClick={onOpenVideos}>
+            看视频教程
+            <Play size={13} fill="currentColor" />
+          </button>
+        </article>
+      </div>
+    </ModalShell>
+  )
+}
+
+function VideoTutorialModal({ initialStepId, onClose }) {
+  const [activeId, setActiveId] = useState(
+    () => (videoForStep(initialStepId) ?? VIDEO_TUTORIALS[0]).id,
+  )
+  const [playing, setPlaying] = useState(false)
+  const active =
+    VIDEO_TUTORIALS.find((video) => video.id === activeId) ?? VIDEO_TUTORIALS[0]
+  const focusStep =
+    initialStepId !== null && initialStepId !== undefined
+      ? PC_GUIDE_STEPS.find((step) => step.id === initialStepId)
+      : null
+
+  const selectVideo = (id) => {
+    setActiveId(id)
+    setPlaying(false)
+  }
+
+  return (
+    <ModalShell
+      title="装机视频教程"
+      description={
+        focusStep
+          ? `已定位到「${focusStep.title}」对应的视频，也可以切换成其他 ${VIDEO_TUTORIALS.length} 段。`
+          : `${VIDEO_TUTORIALS.length} 段精选视频，共约 ${videoTotalHours()} 小时。视频来自 B 站，版权归原作者所有。`
+      }
+      onClose={onClose}
+      wide
+    >
+      <div className="video-layout">
+        <aside className="video-list">
+          {[
+            { id: 'full', label: '全流程', hint: '第一次装机，从头看一遍' },
+            { id: 'topic', label: '分步专题', hint: '卡在哪一步，就看哪一段' },
+          ].map((group) => {
+            const videos = VIDEO_TUTORIALS.filter(
+              (video) => video.group === group.id,
+            )
+            if (!videos.length) return null
+            return (
+              <section key={group.id}>
+                <header>
+                  <strong>{group.label}</strong>
+                  <small>{group.hint}</small>
+                </header>
+                {videos.map((video) => (
+                  <button
+                    type="button"
+                    key={video.id}
+                    className={`video-list-item ${
+                      video.id === active.id ? 'is-active' : ''
+                    }`}
+                    onClick={() => selectVideo(video.id)}
+                  >
+                    <span className="video-list-thumb">
+                      <img src={video.cover} alt="" loading="lazy" />
+                      <i>
+                        <Play size={10} fill="currentColor" />
+                      </i>
+                      {(video.page ?? 1) > 1 && (
+                        <b>P{video.page}</b>
+                      )}
+                    </span>
+                    <span className="video-list-copy">
+                      <strong>{video.title}</strong>
+                      <small>
+                        {video.up} · {formatVideoDuration(video.duration)}
+                      </small>
+                    </span>
+                  </button>
+                ))}
+              </section>
+            )
+          })}
+        </aside>
+
+        <div className="video-stage">
+          <div className="video-player">
+            {playing ? (
+              <iframe
+                key={active.bvid}
+                src={videoEmbedUrl(active)}
+                title={active.title}
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowFullScreen
+                frameBorder="0"
+                scrolling="no"
+              />
+            ) : (
+              <button
+                type="button"
+                className="video-cover"
+                onClick={() => setPlaying(true)}
+                aria-label={`播放：${active.title}`}
+              >
+                <img src={active.cover} alt={active.title} />
+                <span className="video-cover-play">
+                  <Play size={24} fill="currentColor" />
+                </span>
+                <span className="video-cover-time">
+                  {(active.page ?? 1) > 1 && `P${active.page} · `}
+                  {formatVideoDuration(active.duration)}
+                </span>
+              </button>
+            )}
+          </div>
+
+          <div className="video-meta">
+            <h3>{active.title}</h3>
+            <div className="video-chips">
+              <span>{active.up}</span>
+              <span>{formatVideoDuration(active.duration)}</span>
+              <span>{formatVideoViews(active.views)} 播放</span>
+              {(active.page ?? 1) > 1 && <span>第 {active.page} 分P</span>}
+              {active.parts > 1 && <span>共 {active.parts} 分P</span>}
+              <span className="is-tag">{active.tag}</span>
+              {active.level && <span className="is-level">{active.level}</span>}
+            </div>
+            <p>{active.summary}</p>
+            <ul>
+              {active.keyPoints.map((point) => (
+                <li key={point}>
+                  <Check size={11} />
+                  {point}
+                </li>
+              ))}
+            </ul>
+            <div className="video-actions">
+              <a href={videoPageUrl(active)} target="_blank" rel="noreferrer">
+                在 B 站打开原视频
+                <ExternalLink size={12} />
+              </a>
+              <small>
+                {playing
+                  ? '播放器加载不出来时（校园网 / 离线环境常见），用左边的链接去 B 站看'
+                  : '点击封面开始播放'}
+              </small>
+            </div>
+          </div>
+        </div>
       </div>
     </ModalShell>
   )
@@ -2140,11 +2318,17 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
   const [compareIds, setCompareIds] = useState([])
   const [guideStepIndex, setGuideStepIndex] = useState(null)
   const [challenge, setChallenge] = useState(null)
+  const [videoStep, setVideoStep] = useState(null)
   const feedbackTimerRef = useRef(null)
 
   const isTeaching = guideStepIndex !== null || challenge !== null
   const guideStep =
     guideStepIndex !== null ? PC_GUIDE_STEPS[guideStepIndex] : null
+  const guideVideo = guideStep ? videoForStep(guideStep.id) : null
+  const openVideo = (stepId = null) => {
+    setVideoStep(stepId)
+    setModal('video')
+  }
   const challengeCase = challenge ? PC_FAULT_CASES[challenge.caseIndex] : null
 
   const selection = mode === 'pc' ? pcSelection : clusterSelection
@@ -2841,6 +3025,24 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
                 <Lightbulb size={12} />
                 {guideStep.tip}
               </p>
+              {guideVideo && (
+                <button
+                  type="button"
+                  className="guide-video"
+                  onClick={() => openVideo(guideStep.id)}
+                >
+                  <span className="guide-video-icon">
+                    <Play size={9} fill="currentColor" />
+                  </span>
+                  <span className="guide-video-copy">
+                    <strong>看视频：{guideVideo.tag}</strong>
+                    <small>
+                      {guideVideo.up} · {formatVideoDuration(guideVideo.duration)}
+                    </small>
+                  </span>
+                  <ChevronRight size={12} />
+                </button>
+              )}
               {guideStep.id === 'power-on' ? (
                 <button type="button" className="guide-cta" onClick={finishGuide}>
                   开机自检
@@ -3113,6 +3315,13 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
           onClose={() => setModal(null)}
           onStartGuide={startGuide}
           onStartChallenge={startChallenge}
+          onOpenVideos={() => openVideo(null)}
+        />
+      )}
+      {modal === 'video' && (
+        <VideoTutorialModal
+          initialStepId={videoStep}
+          onClose={() => setModal(null)}
         />
       )}
       {modal === 'demo' && (
