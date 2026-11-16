@@ -1,0 +1,7 @@
+node_modules
+dist
+.npm-cache
+.codex-qa
+.DS_Store
+*.local
+*.log

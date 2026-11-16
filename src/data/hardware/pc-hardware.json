@@ -1,0 +1,2542 @@
+{
+  "schemaVersion": "1.0.0",
+  "library": "pc",
+  "name": "NEXUS PC 八件套与外围设备硬件库",
+  "items": [
+    {
+      "id": "cpu-i5-14400f",
+      "name": "Intel Core i5-14400F",
+      "type": "CPU",
+      "spec": "10 核 16 线程 · 4.7GHz · LGA1700",
+      "power": 65,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 10,
+        "threads": 16,
+        "igpu": false
+      },
+      "benchmark": [
+        72,
+        68,
+        70
+      ],
+      "desc": "主流六加四混合架构，适合办公、轻度游戏与入门内容创作。"
+    },
+    {
+      "id": "cpu-i5-14600kf",
+      "name": "Intel Core i5-14600KF",
+      "type": "CPU",
+      "spec": "14 核 20 线程 · 5.3GHz · LGA1700",
+      "power": 125,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 14,
+        "threads": 20,
+        "igpu": false
+      },
+      "benchmark": [
+        82,
+        86,
+        83
+      ],
+      "desc": "高频中端处理器，游戏和多线程负载较均衡，需要独立显卡。"
+    },
+    {
+      "id": "cpu-i7-14700k",
+      "name": "Intel Core i7-14700K",
+      "type": "CPU",
+      "spec": "20 核 28 线程 · 5.6GHz · LGA1700",
+      "power": 125,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 20,
+        "threads": 28,
+        "igpu": true
+      },
+      "benchmark": [
+        90,
+        93,
+        95
+      ],
+      "desc": "面向高帧率游戏、视频剪辑和多任务处理的高性能处理器。"
+    },
+    {
+      "id": "cpu-i9-14900k",
+      "name": "Intel Core i9-14900K",
+      "type": "CPU",
+      "spec": "24 核 32 线程 · 6.0GHz · LGA1700",
+      "power": 125,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 24,
+        "threads": 32,
+        "igpu": true
+      },
+      "benchmark": [
+        94,
+        96,
+        100
+      ],
+      "desc": "旗舰级桌面处理器，渲染与编译性能强，对散热和供电要求较高。"
+    },
+    {
+      "id": "cpu-r5-7600",
+      "name": "AMD Ryzen 5 7600",
+      "type": "CPU",
+      "spec": "6 核 12 线程 · 5.1GHz · AM5",
+      "power": 65,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": [
+          "DDR5"
+        ],
+        "cores": 6,
+        "threads": 12,
+        "igpu": true
+      },
+      "benchmark": [
+        76,
+        72,
+        75
+      ],
+      "desc": "能效出色的小型 AM5 处理器，适合办公、网游和轻量渲染。"
+    },
+    {
+      "id": "cpu-r7-7800x3d",
+      "name": "AMD Ryzen 7 7800X3D",
+      "type": "CPU",
+      "spec": "8 核 16 线程 · 5.0GHz · 96MB 3D V-Cache",
+      "power": 120,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": [
+          "DDR5"
+        ],
+        "cores": 8,
+        "threads": 16,
+        "igpu": true
+      },
+      "benchmark": [
+        82,
+        100,
+        84
+      ],
+      "desc": "大缓存游戏处理器，适合高帧率游戏，重度渲染能力中等。"
+    },
+    {
+      "id": "cpu-r9-7950x",
+      "name": "AMD Ryzen 9 7950X",
+      "type": "CPU",
+      "spec": "16 核 32 线程 · 5.7GHz · AM5",
+      "power": 170,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": [
+          "DDR5"
+        ],
+        "cores": 16,
+        "threads": 32,
+        "igpu": true
+      },
+      "benchmark": [
+        98,
+        91,
+        99
+      ],
+      "desc": "全核吞吐能力突出，适合编译、仿真、渲染和科学计算。"
+    },
+    {
+      "id": "cpu-r5-5600",
+      "name": "AMD Ryzen 5 5600",
+      "type": "CPU",
+      "spec": "6 核 12 线程 · 4.4GHz · AM4",
+      "power": 65,
+      "compatible": {
+        "socket": "AM4",
+        "memoryType": [
+          "DDR4"
+        ],
+        "cores": 6,
+        "threads": 12,
+        "igpu": false
+      },
+      "benchmark": [
+        64,
+        61,
+        60
+      ],
+      "desc": "成熟入门平台处理器，适合预算办公主机和基础游戏配置。"
+    },
+    {
+      "id": "mb-b760m-a-ddr5",
+      "name": "MSI PRO B760M-A DDR5",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · B760 · DDR5 · 4 DIMM",
+      "power": 28,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        10,
+        10,
+        10
+      ],
+      "desc": "接口齐全的主流 B760 主板，支持 DDR5 和高频内存。"
+    },
+    {
+      "id": "mb-z790-tuf-ddr5",
+      "name": "ASUS TUF Z790-PLUS WIFI",
+      "type": "Motherboard",
+      "spec": "ATX · Z790 · DDR5 · Wi-Fi 6E",
+      "power": 38,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        13,
+        13,
+        13
+      ],
+      "desc": "供电与扩展能力较强的 Z790 平台，适合高性能游戏和渲染。"
+    },
+    {
+      "id": "mb-b760m-ds3h-ddr4",
+      "name": "GIGABYTE B760M DS3H DDR4",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · B760 · DDR4 · 4 DIMM",
+      "power": 25,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR4",
+        "memorySlots": 4,
+        "maxMemory": 128,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        8,
+        8,
+        8
+      ],
+      "desc": "DDR4 成本导向主板，可用于理解内存代数兼容性约束。"
+    },
+    {
+      "id": "mb-b650m-riptide",
+      "name": "ASRock B650M PG Riptide",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · B650 · DDR5 · PCIe 5.0",
+      "power": 30,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        11,
+        11,
+        11
+      ],
+      "desc": "AM5 主流平台，支持 PCIe 5.0 显卡和高速 M.2 存储。"
+    },
+    {
+      "id": "mb-x670e-strix",
+      "name": "ASUS ROG STRIX X670E-A",
+      "type": "Motherboard",
+      "spec": "ATX · X670E · DDR5 · 双 PCIe 5.0",
+      "power": 42,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        14,
+        14,
+        14
+      ],
+      "desc": "高端 AM5 扩展平台，适合旗舰处理器、多存储和高端显卡。"
+    },
+    {
+      "id": "mb-b550m-vdh",
+      "name": "MSI B550M PRO-VDH",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · B550 · DDR4 · 4 DIMM",
+      "power": 24,
+      "compatible": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "memorySlots": 4,
+        "maxMemory": 128,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        7,
+        7,
+        7
+      ],
+      "desc": "成熟 AM4 入门平台，适合基础办公和网游装机。"
+    },
+    {
+      "id": "mb-x670e-prime",
+      "name": "ASUS PRIME X670E-PRO WIFI",
+      "type": "Motherboard",
+      "spec": "ATX · X670E · DDR5 · 4 DIMM",
+      "power": 39,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        12,
+        12,
+        12
+      ],
+      "desc": "面向创作者和扩展型主机的 AM5 主板，接口丰富。"
+    },
+    {
+      "id": "ram-16-ddr5-5600",
+      "name": "Crucial 16GB DDR5-5600",
+      "type": "Memory",
+      "spec": "16GB · DDR5-5600 · CL46 · 1 条",
+      "power": 5,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 16,
+        "modules": 1,
+        "speed": 5600
+      },
+      "benchmark": [
+        42,
+        32,
+        34
+      ],
+      "desc": "单条 DDR5 基础内存，满足办公与日常多任务。"
+    },
+    {
+      "id": "ram-32-ddr5-6000",
+      "name": "Kingston Fury 32GB DDR5-6000",
+      "type": "Memory",
+      "spec": "32GB 套条 · DDR5-6000 · CL36 · 2 条",
+      "power": 8,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "modules": 2,
+        "speed": 6000
+      },
+      "benchmark": [
+        64,
+        58,
+        62
+      ],
+      "desc": "主流双通道高频内存，适合游戏、开发和内容创作。"
+    },
+    {
+      "id": "ram-64-ddr5-5600",
+      "name": "Corsair Vengeance 64GB DDR5-5600",
+      "type": "Memory",
+      "spec": "64GB 套条 · DDR5-5600 · CL40 · 2 条",
+      "power": 10,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 64,
+        "modules": 2,
+        "speed": 5600
+      },
+      "benchmark": [
+        82,
+        67,
+        82
+      ],
+      "desc": "大容量 DDR5 套件，适合虚拟机、大型工程和渲染缓存。"
+    },
+    {
+      "id": "ram-32-ddr5-6400",
+      "name": "G.SKILL Trident 32GB DDR5-6400",
+      "type": "Memory",
+      "spec": "32GB 套条 · DDR5-6400 · CL32 · 2 条",
+      "power": 9,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "modules": 2,
+        "speed": 6400
+      },
+      "benchmark": [
+        70,
+        71,
+        69
+      ],
+      "desc": "高频低时序内存，偏重游戏帧率和处理器响应速度。"
+    },
+    {
+      "id": "ram-16-ddr4-3200",
+      "name": "Kingston 16GB DDR4-3200",
+      "type": "Memory",
+      "spec": "16GB · DDR4-3200 · CL22 · 1 条",
+      "power": 4,
+      "compatible": {
+        "memoryType": "DDR4",
+        "capacity": 16,
+        "modules": 1,
+        "speed": 3200
+      },
+      "benchmark": [
+        34,
+        26,
+        27
+      ],
+      "desc": "经济型 DDR4 内存，适合基础办公和教学演示。"
+    },
+    {
+      "id": "ram-32-ddr4-3600",
+      "name": "Corsair LPX 32GB DDR4-3600",
+      "type": "Memory",
+      "spec": "32GB 套条 · DDR4-3600 · CL18 · 2 条",
+      "power": 7,
+      "compatible": {
+        "memoryType": "DDR4",
+        "capacity": 32,
+        "modules": 2,
+        "speed": 3600
+      },
+      "benchmark": [
+        57,
+        55,
+        54
+      ],
+      "desc": "成熟的 DDR4 双通道套件，兼容 AM4 与 DDR4 B760 平台。"
+    },
+    {
+      "id": "ram-64-ddr4-3200",
+      "name": "Crucial 64GB DDR4-3200",
+      "type": "Memory",
+      "spec": "64GB 套条 · DDR4-3200 · CL22 · 2 条",
+      "power": 9,
+      "compatible": {
+        "memoryType": "DDR4",
+        "capacity": 64,
+        "modules": 2,
+        "speed": 3200
+      },
+      "benchmark": [
+        73,
+        54,
+        68
+      ],
+      "desc": "大容量 DDR4 方案，可作为低成本内存容量对照实验。"
+    },
+    {
+      "id": "ssd-p3p-1t",
+      "name": "Crucial P3 Plus 1TB",
+      "type": "SSD",
+      "spec": "1TB · PCIe 4.0 NVMe · 5000MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 1000,
+        "read": 5000
+      },
+      "benchmark": [
+        58,
+        53,
+        56
+      ],
+      "desc": "高性价比 PCIe 4.0 固态硬盘，适合系统盘和常用软件。"
+    },
+    {
+      "id": "ssd-990evo-2t",
+      "name": "Samsung 990 EVO 2TB",
+      "type": "SSD",
+      "spec": "2TB · PCIe 5.0 x2 · 7250MB/s",
+      "power": 7,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 2000,
+        "read": 7250
+      },
+      "benchmark": [
+        71,
+        65,
+        70
+      ],
+      "desc": "高能效大容量固态硬盘，适合游戏库和工程文件。"
+    },
+    {
+      "id": "ssd-sn850x-2t",
+      "name": "WD Black SN850X 2TB",
+      "type": "SSD",
+      "spec": "2TB · PCIe 4.0 NVMe · 7300MB/s",
+      "power": 8,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 2000,
+        "read": 7300
+      },
+      "benchmark": [
+        78,
+        76,
+        78
+      ],
+      "desc": "高性能游戏固态硬盘，随机读写和持续写入表现较好。"
+    },
+    {
+      "id": "ssd-nv2-500g",
+      "name": "Kingston NV2 500GB",
+      "type": "SSD",
+      "spec": "500GB · PCIe 4.0 NVMe · 3500MB/s",
+      "power": 4,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 500,
+        "read": 3500
+      },
+      "benchmark": [
+        40,
+        36,
+        38
+      ],
+      "desc": "入门级 NVMe 系统盘，容量和持续写入能力有限。"
+    },
+    {
+      "id": "ssd-t705-4t",
+      "name": "Crucial T705 4TB",
+      "type": "SSD",
+      "spec": "4TB · PCIe 5.0 NVMe · 14500MB/s",
+      "power": 11,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 4000,
+        "read": 14500
+      },
+      "benchmark": [
+        96,
+        91,
+        95
+      ],
+      "desc": "旗舰 PCIe 5.0 固态硬盘，适合大型素材库和高吞吐工作流。"
+    },
+    {
+      "id": "hdd-barracuda-2t",
+      "name": "Seagate BarraCuda 2TB",
+      "type": "HDD",
+      "spec": "2TB · 7200RPM · SATA · 256MB 缓存",
+      "power": 8,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 2000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        23,
+        17,
+        20
+      ],
+      "desc": "常见机械硬盘，适合作为低成本冷数据和备份盘。"
+    },
+    {
+      "id": "hdd-wd-blue-4t",
+      "name": "WD Blue 4TB",
+      "type": "HDD",
+      "spec": "4TB · 5400RPM · SATA · 256MB 缓存",
+      "power": 7,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 4000,
+        "rpm": 5400
+      },
+      "benchmark": [
+        29,
+        19,
+        24
+      ],
+      "desc": "低转速大容量机械盘，适合归档与媒体存储。"
+    },
+    {
+      "id": "hdd-toshiba-6t",
+      "name": "Toshiba N300 6TB",
+      "type": "HDD",
+      "spec": "6TB · 7200RPM · SATA · NAS 级",
+      "power": 9,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 6000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        35,
+        23,
+        30
+      ],
+      "desc": "面向持续读写的大容量机械盘，可用于备份与素材库。"
+    },
+    {
+      "id": "hdd-wd-red-8t",
+      "name": "WD Red Plus 8TB",
+      "type": "HDD",
+      "spec": "8TB · 7200RPM · SATA · CMR",
+      "power": 10,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 8000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        40,
+        25,
+        34
+      ],
+      "desc": "NAS 级大容量机械硬盘，强调持续可靠性和写入稳定性。"
+    },
+    {
+      "id": "gpu-rtx3050-6g",
+      "name": "NVIDIA GeForce RTX 3050 6GB",
+      "type": "GPU",
+      "spec": "6GB GDDR6 · PCIe 4.0 · 70W",
+      "power": 70,
+      "compatible": {
+        "length": 200,
+        "pcieGen": 4,
+        "pcieLanes": 8,
+        "powerConnectors": "无"
+      },
+      "benchmark": [
+        24,
+        55,
+        42
+      ],
+      "desc": "入门级独立显卡，支持基础游戏、视频解码和轻量 GPU 加速。"
+    },
+    {
+      "id": "gpu-rtx4060-8g",
+      "name": "NVIDIA GeForce RTX 4060 8GB",
+      "type": "GPU",
+      "spec": "8GB GDDR6 · PCIe 4.0 · 115W",
+      "power": 115,
+      "compatible": {
+        "length": 245,
+        "pcieGen": 4,
+        "pcieLanes": 8,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        35,
+        76,
+        62
+      ],
+      "desc": "主流 1080p 游戏显卡，能耗比高，也适合基础图形渲染。"
+    },
+    {
+      "id": "gpu-rtx4070s-12g",
+      "name": "NVIDIA GeForce RTX 4070 SUPER 12GB",
+      "type": "GPU",
+      "spec": "12GB GDDR6X · PCIe 4.0 · 220W",
+      "power": 220,
+      "compatible": {
+        "length": 305,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "2x8pin"
+      },
+      "benchmark": [
+        44,
+        91,
+        82
+      ],
+      "desc": "2K 游戏与中高负载创作显卡，具备较大的显存余量。"
+    },
+    {
+      "id": "gpu-rtx4080s-16g",
+      "name": "NVIDIA GeForce RTX 4080 SUPER 16GB",
+      "type": "GPU",
+      "spec": "16GB GDDR6X · PCIe 4.0 · 320W",
+      "power": 320,
+      "compatible": {
+        "length": 336,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "16pin"
+      },
+      "benchmark": [
+        52,
+        98,
+        92
+      ],
+      "desc": "高端游戏与渲染显卡，适合 4K 游戏和 Blender 场景。"
+    },
+    {
+      "id": "gpu-rtx4090-24g",
+      "name": "NVIDIA GeForce RTX 4090 24GB",
+      "type": "GPU",
+      "spec": "24GB GDDR6X · PCIe 4.0 · 450W",
+      "power": 450,
+      "compatible": {
+        "length": 356,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "16pin"
+      },
+      "benchmark": [
+        60,
+        100,
+        100
+      ],
+      "desc": "旗舰桌面显卡，提供高帧率游戏和强光追渲染能力。"
+    },
+    {
+      "id": "gpu-rx7600-8g",
+      "name": "AMD Radeon RX 7600 8GB",
+      "type": "GPU",
+      "spec": "8GB GDDR6 · PCIe 4.0 · 165W",
+      "power": 165,
+      "compatible": {
+        "length": 267,
+        "pcieGen": 4,
+        "pcieLanes": 8,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        31,
+        72,
+        58
+      ],
+      "desc": "主流 1080p 游戏显卡，光栅性能均衡，功耗控制良好。"
+    },
+    {
+      "id": "gpu-rx7900xtx-24g",
+      "name": "AMD Radeon RX 7900 XTX 24GB",
+      "type": "GPU",
+      "spec": "24GB GDDR6 · PCIe 4.0 · 355W",
+      "power": 355,
+      "compatible": {
+        "length": 340,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "2x8pin"
+      },
+      "benchmark": [
+        48,
+        95,
+        88
+      ],
+      "desc": "大显存高性能游戏显卡，适合高分辨率游戏和部分 GPU 渲染。"
+    },
+    {
+      "id": "gpu-a4000-16g",
+      "name": "NVIDIA RTX A4000 16GB",
+      "type": "GPU",
+      "spec": "16GB ECC GDDR6 · PCIe 4.0 · 140W",
+      "power": 140,
+      "compatible": {
+        "length": 241,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        46,
+        62,
+        76
+      ],
+      "desc": "单槽工作站显卡，面向 CAD、三维建模和稳定图形计算。"
+    },
+    {
+      "id": "psu-550-bronze",
+      "name": "酷冷至尊 MWE 550 Bronze",
+      "type": "PSU",
+      "spec": "550W · 80 PLUS Bronze · 非模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 550,
+        "efficiency": "Bronze",
+        "standard": "ATX 2.4",
+        "pcie8pin": 2
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "基础 550W 电源，适合低功耗办公和入门游戏平台。"
+    },
+    {
+      "id": "psu-650-gold",
+      "name": "振华冰山金蝶 650 Gold",
+      "type": "PSU",
+      "spec": "650W · 80 PLUS Gold · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 650,
+        "efficiency": "Gold",
+        "standard": "ATX 3.0",
+        "pcie8pin": 3
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "主流 650W 全模组电源，适合中端处理器和独立显卡。"
+    },
+    {
+      "id": "psu-750-gold",
+      "name": "海韵 Focus GX-750",
+      "type": "PSU",
+      "spec": "750W · 80 PLUS Gold · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 750,
+        "efficiency": "Gold",
+        "standard": "ATX 3.0",
+        "pcie8pin": 4
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "成熟稳定的 750W 电源，适合高性能游戏主机。"
+    },
+    {
+      "id": "psu-850-gold",
+      "name": "九州风神 PQ850G",
+      "type": "PSU",
+      "spec": "850W · 80 PLUS Gold · ATX 3.1",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 850,
+        "efficiency": "Gold",
+        "standard": "ATX 3.1",
+        "pcie8pin": 4
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高功率主流电源，支持高端显卡瞬时功耗。"
+    },
+    {
+      "id": "psu-1000-platinum",
+      "name": "海韵 Vertex GX-1000",
+      "type": "PSU",
+      "spec": "1000W · 80 PLUS Platinum · ATX 3.0",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 1000,
+        "efficiency": "Platinum",
+        "standard": "ATX 3.0",
+        "pcie8pin": 6
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高端 1000W 电源，适合旗舰处理器与高功耗显卡。"
+    },
+    {
+      "id": "psu-1200-platinum",
+      "name": "ROG Thor 1200P Platinum",
+      "type": "PSU",
+      "spec": "1200W · 80 PLUS Platinum · ATX 3.0",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 1200,
+        "efficiency": "Platinum",
+        "standard": "ATX 3.0",
+        "pcie8pin": 6
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高冗余旗舰电源，为极限超频和多显卡实验预留余量。"
+    },
+    {
+      "id": "cool-stock-95",
+      "name": "原厂下压式散热器",
+      "type": "Cooler",
+      "spec": "95W 散热上限 · 下压式 · 4pin PWM",
+      "power": 2,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 95,
+        "height": 52
+      },
+      "benchmark": [
+        18,
+        12,
+        10
+      ],
+      "desc": "低成本基础散热器，可直观触发高功耗 CPU 的温度撞墙。"
+    },
+    {
+      "id": "cool-lp-150",
+      "name": "利民 AXP90-X47",
+      "type": "Cooler",
+      "spec": "150W 散热上限 · 低高度 · 下压式",
+      "power": 3,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 150,
+        "height": 47
+      },
+      "benchmark": [
+        34,
+        25,
+        22
+      ],
+      "desc": "小型下压式散热器，适合紧凑机箱和中等功耗处理器。"
+    },
+    {
+      "id": "cool-ak400",
+      "name": "九州风神 AK400",
+      "type": "Cooler",
+      "spec": "220W 散热上限 · 单塔单风扇",
+      "power": 4,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 220,
+        "height": 155
+      },
+      "benchmark": [
+        58,
+        44,
+        40
+      ],
+      "desc": "主流单塔风冷，能覆盖大多数六核至八核处理器。"
+    },
+    {
+      "id": "cool-pa120",
+      "name": "利民 Peerless Assassin 120",
+      "type": "Cooler",
+      "spec": "260W 散热上限 · 双塔双风扇",
+      "power": 6,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 260,
+        "height": 157
+      },
+      "benchmark": [
+        78,
+        62,
+        58
+      ],
+      "desc": "高性价比双塔风冷，适合高性能游戏与渲染配置。"
+    },
+    {
+      "id": "cool-nhd15",
+      "name": "Noctua NH-D15",
+      "type": "Cooler",
+      "spec": "265W 散热上限 · 双塔双风扇",
+      "power": 7,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 265,
+        "height": 165
+      },
+      "benchmark": [
+        84,
+        68,
+        64
+      ],
+      "desc": "高可靠性双塔风冷，低噪音且持续散热能力稳定。"
+    },
+    {
+      "id": "cool-aio240",
+      "name": "利民 Frozen Prism 240",
+      "type": "Cooler",
+      "spec": "280W 散热上限 · 240mm 一体水冷",
+      "power": 10,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 280,
+        "height": 55
+      },
+      "benchmark": [
+        86,
+        70,
+        67
+      ],
+      "desc": "240mm 一体式水冷，兼顾机箱空间和持续负载散热。"
+    },
+    {
+      "id": "cool-aio360",
+      "name": "NZXT Kraken 360",
+      "type": "Cooler",
+      "spec": "320W 散热上限 · 360mm 一体水冷",
+      "power": 12,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 320,
+        "height": 60
+      },
+      "benchmark": [
+        97,
+        80,
+        78
+      ],
+      "desc": "高规格 360mm 水冷，为旗舰处理器长时间渲染提供余量。"
+    },
+    {
+      "id": "mon-24-1080",
+      "name": "Dell S2425H 24英寸",
+      "type": "Monitor",
+      "spec": "23.8英寸 · 1920×1080 · 100Hz · IPS",
+      "power": 18,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "1920x1080",
+        "refresh": 100
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "基础办公显示器，仅作外观展示，不参与性能仿真。"
+    },
+    {
+      "id": "mon-27-1440",
+      "name": "AOC Q27G3XMN 27英寸",
+      "type": "Monitor",
+      "spec": "27英寸 · 2560×1440 · 180Hz · Mini-LED",
+      "power": 36,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "2560x1440",
+        "refresh": 180
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高刷新率 2K 游戏显示器，仅作外观展示。"
+    },
+    {
+      "id": "mon-27-4k",
+      "name": "LG 27UP850N 27英寸",
+      "type": "Monitor",
+      "spec": "27英寸 · 3840×2160 · 60Hz · IPS",
+      "power": 40,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "3840x2160",
+        "refresh": 60
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高分辨率创作显示器，仅作外观展示。"
+    },
+    {
+      "id": "mon-34-uw",
+      "name": "Samsung ViewFinity S65UA",
+      "type": "Monitor",
+      "spec": "34英寸 · 3440×1440 · 100Hz · 曲面",
+      "power": 42,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "3440x1440",
+        "refresh": 100
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "宽屏生产力显示器，仅作外观展示。"
+    },
+    {
+      "id": "kb-k120",
+      "name": "Logitech K120 键盘",
+      "type": "Keyboard",
+      "spec": "薄膜 · USB 有线 · 全尺寸",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "基础办公键盘，仅作外设外观展示。"
+    },
+    {
+      "id": "kb-k845",
+      "name": "Logitech K845 键盘",
+      "type": "Keyboard",
+      "spec": "机械轴 · USB 有线 · 背光",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "入门机械键盘，仅作外设外观展示。"
+    },
+    {
+      "id": "kb-mech-75",
+      "name": "Keychron Q1 Pro",
+      "type": "Keyboard",
+      "spec": "75% 机械键盘 · 蓝牙/有线 · 铝壳",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "Bluetooth / USB-C"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑机械键盘，仅作外设外观展示。"
+    },
+    {
+      "id": "kb-wireless-low",
+      "name": "罗技 MK235 套装键盘",
+      "type": "Keyboard",
+      "spec": "薄膜 · 2.4GHz 无线 · 全尺寸",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "2.4GHz"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "低功耗无线键盘，仅作外设外观展示。"
+    },
+    {
+      "id": "mouse-m100",
+      "name": "Logitech M100 鼠标",
+      "type": "Mouse",
+      "spec": "1000DPI · USB 有线",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "基础有线鼠标，仅作外设外观展示。"
+    },
+    {
+      "id": "mouse-g502",
+      "name": "Logitech G502 Hero",
+      "type": "Mouse",
+      "spec": "25600DPI · USB 有线 · 可调配重",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "游戏鼠标，仅作外设外观展示。"
+    },
+    {
+      "id": "mouse-mxmaster",
+      "name": "Logitech MX Master 3S",
+      "type": "Mouse",
+      "spec": "8000DPI · 蓝牙/Logi Bolt · 静音按键",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "Bluetooth / USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "生产力无线鼠标，仅作外设外观展示。"
+    },
+    {
+      "id": "mouse-wireless-basic",
+      "name": "小米无线鼠标 Lite",
+      "type": "Mouse",
+      "spec": "1000DPI · 2.4GHz 无线",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "2.4GHz"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "基础无线鼠标，仅作外设外观展示。"
+    },
+    {
+      "id": "spk-r1280",
+      "name": "漫步者 R1280T 音箱",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 42W · 3.5mm/RCA",
+      "power": 12,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "桌面双声道音箱，仅作外设外观展示。"
+    },
+    {
+      "id": "spk-mr4",
+      "name": "漫步者 MR4 监听音箱",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 42W · 监听风格",
+      "power": 12,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "近场监听音箱，仅作外设外观展示。"
+    },
+    {
+      "id": "spk-monitor",
+      "name": "Dell 显示器内置扬声器",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 显示器集成",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "显示器集成扬声器，仅作外设外观展示。"
+    },
+    {
+      "id": "spk-soundbar",
+      "name": "Creative Stage Air V2",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 蓝牙/USB · 条形音箱",
+      "power": 8,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑条形音箱，仅作外设外观展示。"
+    },
+    {
+      "id": "cpu-i3-12100f",
+      "name": "Intel Core i3-12100F",
+      "type": "CPU",
+      "spec": "4 核 8 线程 · 4.3GHz · LGA1700",
+      "power": 58,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 4,
+        "threads": 8,
+        "igpu": false
+      },
+      "benchmark": [
+        50,
+        46,
+        48
+      ],
+      "desc": "入门级酷睿处理器，满足基础办公、网课与日常娱乐，预算装机的常客。"
+    },
+    {
+      "id": "cpu-i5-12400f",
+      "name": "Intel Core i5-12400F",
+      "type": "CPU",
+      "spec": "6 核 12 线程 · 4.4GHz · LGA1700",
+      "power": 65,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 6,
+        "threads": 12,
+        "igpu": false
+      },
+      "benchmark": [
+        62,
+        58,
+        60
+      ],
+      "desc": "上代性价比之王，游戏办公两相宜，二手市场保有量大。"
+    },
+    {
+      "id": "cpu-i5-13400f",
+      "name": "Intel Core i5-13400F",
+      "type": "CPU",
+      "spec": "10 核 16 线程 · 4.6GHz · LGA1700",
+      "power": 65,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 10,
+        "threads": 16,
+        "igpu": false
+      },
+      "benchmark": [
+        68,
+        64,
+        66
+      ],
+      "desc": "大小核设计的主流选择，多核性能较上代明显提升。"
+    },
+    {
+      "id": "cpu-i7-12700f",
+      "name": "Intel Core i7-12700F",
+      "type": "CPU",
+      "spec": "12 核 20 线程 · 4.9GHz · LGA1700",
+      "power": 65,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": [
+          "DDR5",
+          "DDR4"
+        ],
+        "cores": 12,
+        "threads": 20,
+        "igpu": false
+      },
+      "benchmark": [
+        78,
+        76,
+        80
+      ],
+      "desc": "上代 i7，渲染和多线程生产力仍然够用，散热压力小。"
+    },
+    {
+      "id": "cpu-r5-5500",
+      "name": "AMD Ryzen 5 5500",
+      "type": "CPU",
+      "spec": "6 核 12 线程 · 4.2GHz · AM4",
+      "power": 65,
+      "compatible": {
+        "socket": "AM4",
+        "memoryType": [
+          "DDR4"
+        ],
+        "cores": 6,
+        "threads": 12,
+        "igpu": false
+      },
+      "benchmark": [
+        54,
+        50,
+        48
+      ],
+      "desc": "AM4 平台入门款，搭配 B550 主板是经典的预算装机组合。"
+    },
+    {
+      "id": "cpu-r7-5700x",
+      "name": "AMD Ryzen 7 5700X",
+      "type": "CPU",
+      "spec": "8 核 16 线程 · 4.6GHz · AM4",
+      "power": 65,
+      "compatible": {
+        "socket": "AM4",
+        "memoryType": [
+          "DDR4"
+        ],
+        "cores": 8,
+        "threads": 16,
+        "igpu": false
+      },
+      "benchmark": [
+        70,
+        66,
+        68
+      ],
+      "desc": "65W 的 8 核处理器，多核生产力与功耗平衡出色，老平台升级首选。"
+    },
+    {
+      "id": "cpu-r7-9700x",
+      "name": "AMD Ryzen 7 9700X",
+      "type": "CPU",
+      "spec": "8 核 16 线程 · 5.5GHz · AM5",
+      "power": 65,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": [
+          "DDR5"
+        ],
+        "cores": 8,
+        "threads": 16,
+        "igpu": true
+      },
+      "benchmark": [
+        88,
+        82,
+        86
+      ],
+      "desc": "Zen 5 主力游戏处理器，能效比优秀，自带核显可应急亮机。"
+    },
+    {
+      "id": "cpu-r9-9950x",
+      "name": "AMD Ryzen 9 9950X",
+      "type": "CPU",
+      "spec": "16 核 32 线程 · 5.7GHz · AM5",
+      "power": 170,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": [
+          "DDR5"
+        ],
+        "cores": 16,
+        "threads": 32,
+        "igpu": true
+      },
+      "benchmark": [
+        100,
+        92,
+        98
+      ],
+      "desc": "Zen 5 旗舰，重度渲染与编译的终极选择，需要强力散热。"
+    },
+    {
+      "id": "mb-h610m-ddr4",
+      "name": "GIGABYTE H610M K DDR4",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · H610 · DDR4 · 2 DIMM",
+      "power": 20,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR4",
+        "memorySlots": 2,
+        "maxMemory": 64,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        10,
+        10,
+        10
+      ],
+      "desc": "入门 H610 主板，仅两条内存插槽，适合预算优先的办公装机。"
+    },
+    {
+      "id": "mb-h610m-ddr5",
+      "name": "ASUS PRIME H610M-K DDR5",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · H610 · DDR5 · 2 DIMM",
+      "power": 20,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "memorySlots": 2,
+        "maxMemory": 64,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        10,
+        10,
+        10
+      ],
+      "desc": "H610 中的 DDR5 版本，用新平台低预算体验 DDR5。"
+    },
+    {
+      "id": "mb-b760-tomahawk",
+      "name": "MSI MAG B760 TOMAHAWK DDR5",
+      "type": "Motherboard",
+      "spec": "ATX · B760 · DDR5 · Wi-Fi 6E",
+      "power": 33,
+      "compatible": {
+        "socket": "LGA1700",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        12,
+        12,
+        12
+      ],
+      "desc": "军规级主流 ATX 大板，供电扎实，扩展能力强。"
+    },
+    {
+      "id": "mb-a620m-k",
+      "name": "ASUS PRIME A620M-K",
+      "type": "Motherboard",
+      "spec": "Micro-ATX · A620 · DDR5 · 2 DIMM",
+      "power": 22,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 2,
+        "maxMemory": 96,
+        "formFactor": "Micro-ATX",
+        "pcieSlots": 1
+      },
+      "benchmark": [
+        10,
+        10,
+        10
+      ],
+      "desc": "AM5 入门主板，不可超频但价格亲民，性价比装机起点。"
+    },
+    {
+      "id": "mb-b550-aorus",
+      "name": "GIGABYTE B550 AORUS ELITE",
+      "type": "Motherboard",
+      "spec": "ATX · B550 · DDR4 · 4 DIMM",
+      "power": 26,
+      "compatible": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "memorySlots": 4,
+        "maxMemory": 128,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        11,
+        11,
+        11
+      ],
+      "desc": "AM4 平台热门 ATX 大板，搭 5700X 组高性价比生产力主机。"
+    },
+    {
+      "id": "mb-b650e-master",
+      "name": "GIGABYTE B650E AORUS MASTER",
+      "type": "Motherboard",
+      "spec": "ATX · B650E · DDR5 · PCIe 5.0",
+      "power": 36,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 192,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        12,
+        12,
+        12
+      ],
+      "desc": "B650E 旗舰大板，显卡与固态都走 PCIe 5.0 通道。"
+    },
+    {
+      "id": "mb-x870-tomahawk",
+      "name": "MSI MAG X870 TOMAHAWK WIFI",
+      "type": "Motherboard",
+      "spec": "ATX · X870 · DDR5 · USB4",
+      "power": 40,
+      "compatible": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "memorySlots": 4,
+        "maxMemory": 256,
+        "formFactor": "ATX",
+        "pcieSlots": 2
+      },
+      "benchmark": [
+        13,
+        13,
+        13
+      ],
+      "desc": "X870 新平台主力板，原生 USB4 与 Wi-Fi 7，扩展拉满。"
+    },
+    {
+      "id": "ram-8-ddr4-2666",
+      "name": "Kingston 8GB DDR4-2666",
+      "type": "Memory",
+      "spec": "8GB · DDR4-2666 · CL19 · 1 条",
+      "power": 3,
+      "compatible": {
+        "memoryType": "DDR4",
+        "capacity": 8,
+        "modules": 1,
+        "speed": 2666
+      },
+      "benchmark": [
+        30,
+        22,
+        24
+      ],
+      "desc": "最低预算的内存选择，会明显限制多任务与大型软件。"
+    },
+    {
+      "id": "ram-16-ddr4-3600",
+      "name": "G.SKILL Ripjaws 16GB DDR4-3600",
+      "type": "Memory",
+      "spec": "16GB · DDR4-3600 · CL18 · 1 条",
+      "power": 4,
+      "compatible": {
+        "memoryType": "DDR4",
+        "capacity": 16,
+        "modules": 1,
+        "speed": 3600
+      },
+      "benchmark": [
+        40,
+        32,
+        33
+      ],
+      "desc": "AMD 平台甜点频率，留一个插槽方便日后扩容。"
+    },
+    {
+      "id": "ram-32-ddr5-7200",
+      "name": "G.SKILL Trident Z5 32GB DDR5-7200",
+      "type": "Memory",
+      "spec": "32GB 套条 · DDR5-7200 · CL34 · 2 条",
+      "power": 10,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "modules": 2,
+        "speed": 7200
+      },
+      "benchmark": [
+        52,
+        40,
+        42
+      ],
+      "desc": "高频电竞内存，对游戏帧数有可见提升，需要主板支持。"
+    },
+    {
+      "id": "ram-48-ddr5-5600",
+      "name": "G.SKILL Ripjaws M5 48GB DDR5-5600",
+      "type": "Memory",
+      "spec": "48GB 套条 · DDR5-5600 · CL40 · 2 条",
+      "power": 9,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 48,
+        "modules": 2,
+        "speed": 5600
+      },
+      "benchmark": [
+        50,
+        40,
+        42
+      ],
+      "desc": "非二进制容量新规格，游戏与大内存需求之间的折中选择。"
+    },
+    {
+      "id": "ram-64-ddr5-6400",
+      "name": "Kingston Fury Renegade 64GB DDR5-6400",
+      "type": "Memory",
+      "spec": "64GB 套条 · DDR5-6400 · CL32 · 2 条",
+      "power": 11,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 64,
+        "modules": 2,
+        "speed": 6400
+      },
+      "benchmark": [
+        56,
+        46,
+        48
+      ],
+      "desc": "大容量高频套条，虚拟机、大型工程和多开场景的底气。"
+    },
+    {
+      "id": "ram-96-ddr5-5600",
+      "name": "Corsair Vengeance 96GB DDR5-5600",
+      "type": "Memory",
+      "spec": "96GB 套条 · DDR5-5600 · CL40 · 2 条",
+      "power": 13,
+      "compatible": {
+        "memoryType": "DDR5",
+        "capacity": 96,
+        "modules": 2,
+        "speed": 5600
+      },
+      "benchmark": [
+        58,
+        48,
+        50
+      ],
+      "desc": "工作站级内存容量，跑本地大模型和专业渲染不再捉襟见肘。"
+    },
+    {
+      "id": "ssd-a400-480g",
+      "name": "Kingston A400 480GB",
+      "type": "SSD",
+      "spec": "480GB · SATA · 550MB/s",
+      "power": 3,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 480,
+        "read": 550
+      },
+      "benchmark": [
+        34,
+        30,
+        32
+      ],
+      "desc": "SATA 接口入门固态，老电脑焕新的最低成本方案。"
+    },
+    {
+      "id": "ssd-mx500-1t",
+      "name": "Crucial MX500 1TB",
+      "type": "SSD",
+      "spec": "1TB · SATA · 560MB/s",
+      "power": 4,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 1000,
+        "read": 560
+      },
+      "benchmark": [
+        38,
+        33,
+        35
+      ],
+      "desc": "SATA 固态的口碑标杆，稳定耐用，适合仓库盘。"
+    },
+    {
+      "id": "ssd-970evo-1t",
+      "name": "Samsung 970 EVO Plus 1TB",
+      "type": "SSD",
+      "spec": "1TB · PCIe 3.0 NVMe · 3500MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 1000,
+        "read": 3500
+      },
+      "benchmark": [
+        46,
+        42,
+        44
+      ],
+      "desc": "上代 NVMe 名盘，老主板也能跑满 PCIe 3.0 速度。"
+    },
+    {
+      "id": "ssd-sn770-2t",
+      "name": "WD Black SN770 2TB",
+      "type": "SSD",
+      "spec": "2TB · PCIe 4.0 NVMe · 5150MB/s",
+      "power": 7,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 2000,
+        "read": 5150
+      },
+      "benchmark": [
+        56,
+        50,
+        52
+      ],
+      "desc": "无缓存设计的高性价比 PCIe 4.0 固态，游戏仓盘热门之选。"
+    },
+    {
+      "id": "ssd-9100pro-4t",
+      "name": "Samsung 9100 PRO 4TB",
+      "type": "SSD",
+      "spec": "4TB · PCIe 5.0 NVMe · 14800MB/s",
+      "power": 11,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 4000,
+        "read": 14800
+      },
+      "benchmark": [
+        68,
+        60,
+        62
+      ],
+      "desc": "PCIe 5.0 旗舰固态，顺序读取接近 15GB/s，需要主板支持。"
+    },
+    {
+      "id": "hdd-blue-1t",
+      "name": "WD Blue 1TB",
+      "type": "HDD",
+      "spec": "1TB · 7200RPM · SATA · 64MB 缓存",
+      "power": 6,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 1000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        20,
+        15,
+        18
+      ],
+      "desc": "经典蓝盘，预算装机里最常见的容量盘。"
+    },
+    {
+      "id": "hdd-ironwolf-4t",
+      "name": "Seagate IronWolf 4TB",
+      "type": "HDD",
+      "spec": "4TB · 5400RPM · SATA · NAS 级 · 256MB",
+      "power": 8,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 4000,
+        "rpm": 5400
+      },
+      "benchmark": [
+        22,
+        16,
+        19
+      ],
+      "desc": "NAS 专用盘，7×24 小时设计，适合家用存储服务器。"
+    },
+    {
+      "id": "hdd-purple-10t",
+      "name": "WD Purple 10TB",
+      "type": "HDD",
+      "spec": "10TB · 7200RPM · SATA · 监控级",
+      "power": 11,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 10000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        26,
+        19,
+        22
+      ],
+      "desc": "监控系统专用盘，针对连续写入优化，适合录像机扩容。"
+    },
+    {
+      "id": "hdd-exos-16t",
+      "name": "Seagate Exos X16 16TB",
+      "type": "HDD",
+      "spec": "16TB · 7200RPM · SATA · 企业级",
+      "power": 12,
+      "compatible": {
+        "interface": "SATA",
+        "capacity": 16000,
+        "rpm": 7200
+      },
+      "benchmark": [
+        28,
+        20,
+        24
+      ],
+      "desc": "数据中心级大容量盘，单位 TB 成本最低的冷数据方案。"
+    },
+    {
+      "id": "gpu-gt1030-2g",
+      "name": "NVIDIA GeForce GT 1030 2GB",
+      "type": "GPU",
+      "spec": "2GB GDDR5 · PCIe 3.0 · 30W",
+      "power": 30,
+      "compatible": {
+        "length": 150,
+        "pcieGen": 3,
+        "pcieLanes": 4,
+        "powerConnectors": "无"
+      },
+      "benchmark": [
+        8,
+        26,
+        16
+      ],
+      "desc": "亮机卡代表作，免供电即插即用，办公与多屏输出的低成本方案。"
+    },
+    {
+      "id": "gpu-rx6500xt-4g",
+      "name": "AMD Radeon RX 6500 XT 4GB",
+      "type": "GPU",
+      "spec": "4GB GDDR6 · PCIe 4.0 · 107W",
+      "power": 107,
+      "compatible": {
+        "length": 200,
+        "pcieGen": 4,
+        "pcieLanes": 4,
+        "powerConnectors": "6pin"
+      },
+      "benchmark": [
+        20,
+        50,
+        38
+      ],
+      "desc": "入门游戏卡，1080p 网游畅玩，显存偏小是它的软肋。"
+    },
+    {
+      "id": "gpu-rtx3060-12g",
+      "name": "NVIDIA GeForce RTX 3060 12GB",
+      "type": "GPU",
+      "spec": "12GB GDDR6 · PCIe 4.0 · 170W",
+      "power": 170,
+      "compatible": {
+        "length": 242,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        32,
+        70,
+        58
+      ],
+      "desc": "甜品级常青树，12GB 大显存让它至今仍是入门 AI 的热门选择。"
+    },
+    {
+      "id": "gpu-rtx4060ti-16g",
+      "name": "NVIDIA GeForce RTX 4060 Ti 16GB",
+      "type": "GPU",
+      "spec": "16GB GDDR6 · PCIe 4.0 · 165W",
+      "power": 165,
+      "compatible": {
+        "length": 240,
+        "pcieGen": 4,
+        "pcieLanes": 8,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        38,
+        80,
+        68
+      ],
+      "desc": "大显存版 4060 Ti，游戏表现与 8GB 版接近，但跑 AI 推理余量更足。"
+    },
+    {
+      "id": "gpu-arc-a750-8g",
+      "name": "Intel Arc A750 8GB",
+      "type": "GPU",
+      "spec": "8GB GDDR6 · PCIe 4.0 · 225W",
+      "power": 225,
+      "compatible": {
+        "length": 267,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "8pin"
+      },
+      "benchmark": [
+        30,
+        64,
+        56
+      ],
+      "desc": "英特尔独显主力，AV1 编码和驱动优化后性价比出色。"
+    },
+    {
+      "id": "gpu-rx7800xt-16g",
+      "name": "AMD Radeon RX 7800 XT 16GB",
+      "type": "GPU",
+      "spec": "16GB GDDR6 · PCIe 4.0 · 263W",
+      "power": 263,
+      "compatible": {
+        "length": 287,
+        "pcieGen": 4,
+        "pcieLanes": 16,
+        "powerConnectors": "2x8pin"
+      },
+      "benchmark": [
+        46,
+        90,
+        80
+      ],
+      "desc": "2K 高刷游戏主力卡，性价比路线的甜点之选。"
+    },
+    {
+      "id": "psu-450-bronze",
+      "name": "酷冷至尊 MWE 450 Bronze",
+      "type": "PSU",
+      "spec": "450W · 80 PLUS Bronze · 非模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 450,
+        "efficiency": "Bronze",
+        "standard": "ATX 2.4",
+        "pcie8pin": 2
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "450W 入门电源，仅适合核显平台或亮机卡配置。"
+    },
+    {
+      "id": "psu-750-platinum",
+      "name": "海韵 PRIME PX-750",
+      "type": "PSU",
+      "spec": "750W · 80 PLUS Platinum · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 750,
+        "efficiency": "Platinum",
+        "standard": "ATX 3.0",
+        "pcie8pin": 4
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "白金效能全模组电源，高端单卡平台的稳妥之选。"
+    },
+    {
+      "id": "psu-850-platinum",
+      "name": "振华 Leadex III HG 850W",
+      "type": "PSU",
+      "spec": "850W · 80 PLUS Platinum · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 850,
+        "efficiency": "Platinum",
+        "standard": "ATX 3.1",
+        "pcie8pin": 4
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "850W 白金电源，次旗舰显卡的黄金搭配。"
+    },
+    {
+      "id": "psu-1000-gold",
+      "name": "酷冷至尊 MWE GOLD 1000",
+      "type": "PSU",
+      "spec": "1000W · 80 PLUS Gold · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 1000,
+        "efficiency": "Gold",
+        "standard": "ATX 3.0",
+        "pcie8pin": 6
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "千瓦级金牌电源，高功耗双卡平台的入门门票。"
+    },
+    {
+      "id": "psu-1300-platinum",
+      "name": "振华 Leadex VII XG 1300W",
+      "type": "PSU",
+      "spec": "1300W · 80 PLUS Platinum · ATX 3.1",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 1300,
+        "efficiency": "Platinum",
+        "standard": "ATX 3.1",
+        "pcie8pin": 6
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "1300W 白金电源，旗舰卡 + 高功耗 CPU 的满血保障。"
+    },
+    {
+      "id": "psu-1600-titanium",
+      "name": "海韵 PRIME TX-1600",
+      "type": "PSU",
+      "spec": "1600W · 80 PLUS Titanium · 全模组",
+      "power": 0,
+      "compatible": {
+        "ratedPower": 1600,
+        "efficiency": "Titanium",
+        "standard": "ATX 3.0",
+        "pcie8pin": 6
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "钛金旗舰电源，1600W 余量足以应对任何单卡旗舰平台。"
+    },
+    {
+      "id": "cool-se9-xt",
+      "name": "ID-COOLING SE-9-XT",
+      "type": "Cooler",
+      "spec": "130W 散热上限 · 下压式 · 92mm",
+      "power": 2,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 130,
+        "height": 73
+      },
+      "benchmark": [
+        20,
+        12,
+        11
+      ],
+      "desc": "百元内下压风冷，小机箱和 ITX 平台的常客。"
+    },
+    {
+      "id": "cool-nhu12s",
+      "name": "Noctua NH-U12S",
+      "type": "Cooler",
+      "spec": "180W 散热上限 · 单塔 · 120mm",
+      "power": 5,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 180,
+        "height": 158
+      },
+      "benchmark": [
+        26,
+        15,
+        13
+      ],
+      "desc": "猫头鹰经典单塔，静音与兼容性的代名词。"
+    },
+    {
+      "id": "cool-r4000",
+      "name": "超频三 东海 R4000",
+      "type": "Cooler",
+      "spec": "245W 散热上限 · 单塔 ARGB · 120mm",
+      "power": 5,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 245,
+        "height": 156
+      },
+      "benchmark": [
+        30,
+        17,
+        15
+      ],
+      "desc": "国产高性价比单塔，240W 级散热能力压制大多数 CPU。"
+    },
+    {
+      "id": "cool-aio420",
+      "name": "华硕 TUF Gaming LC 420",
+      "type": "Cooler",
+      "spec": "350W 散热上限 · 420mm 一体水冷",
+      "power": 14,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 350,
+        "height": 60
+      },
+      "benchmark": [
+        34,
+        19,
+        17
+      ],
+      "desc": "420mm 巨型一体水冷，需要机箱支持，散热余量拉满。"
+    },
+    {
+      "id": "cool-passive-tower",
+      "name": "无风扇被动散热塔",
+      "type": "Cooler",
+      "spec": "65W 散热上限 · 纯被动 · 0 噪音",
+      "power": 0,
+      "compatible": {
+        "socket": [
+          "LGA1700",
+          "AM4",
+          "AM5"
+        ],
+        "heatCapacity": 65,
+        "height": 165
+      },
+      "benchmark": [
+        8,
+        6,
+        6
+      ],
+      "desc": "完全无风扇的被动散热塔，零噪音但仅够压制 65W 级处理器——教学演示散热匹配的好素材。"
+    },
+    {
+      "id": "mon-22-office",
+      "name": "AOC 22B2HM 22英寸",
+      "type": "Monitor",
+      "spec": "21.5英寸 · 1920×1080 · 75Hz · VA",
+      "power": 15,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "1920x1080",
+        "refresh": 75
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "最入门的办公显示器，学生宿舍和机房常见型号。"
+    },
+    {
+      "id": "mon-24-esports",
+      "name": "小米 Redmi G Pro 24",
+      "type": "Monitor",
+      "spec": "23.8英寸 · 1920×1080 · 220Hz · Fast IPS",
+      "power": 30,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "1920x1080",
+        "refresh": 220
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "高刷电竞入门屏，FPS 玩家的性价比之选。"
+    },
+    {
+      "id": "mon-27-4k144",
+      "name": "LG 27GR93U 27英寸",
+      "type": "Monitor",
+      "spec": "27英寸 · 3840×2160 · 144Hz · IPS",
+      "power": 48,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "3840x2160",
+        "refresh": 144
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "4K 高刷全能屏，游戏与创作兼顾的甜点规格。"
+    },
+    {
+      "id": "mon-32-curved",
+      "name": "AOC CU32G3XE 32英寸",
+      "type": "Monitor",
+      "spec": "31.5英寸 · 2560×1440 · 165Hz · 1000R 曲面",
+      "power": 45,
+      "compatible": {
+        "displayOnly": true,
+        "resolution": "2560x1440",
+        "refresh": 165
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "大尺寸曲面电竞屏，沉浸感出众，适合单屏党。"
+    },
+    {
+      "id": "kb-87-tkl",
+      "name": "达尔优 EK87 机械键盘",
+      "type": "Keyboard",
+      "spec": "87 键 TKL · USB 有线 · 红轴",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "无小键盘区的紧凑布局，给鼠标腾出更多操作空间。"
+    },
+    {
+      "id": "kb-61-tri",
+      "name": "RK 61 键三模机械键盘",
+      "type": "Keyboard",
+      "spec": "61 键 · 蓝牙/2.4G/有线 · 热插拔",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "Bluetooth / 2.4GHz / USB-C"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "超紧凑三模小键盘，桌面极简主义与外携玩家的选择。"
+    },
+    {
+      "id": "kb-k380",
+      "name": "罗技 K380 蓝牙键盘",
+      "type": "Keyboard",
+      "spec": "薄膜 · 蓝牙 · 多设备切换",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "Bluetooth"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "多设备切换的紧凑蓝牙键盘，办公与平板通用。"
+    },
+    {
+      "id": "kb-v500",
+      "name": "雷柏 V500 机械键盘",
+      "type": "Keyboard",
+      "spec": "104 键 · USB 有线 · 混光背光",
+      "power": 2,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "百元级全尺寸机械键盘，宿舍装机的经典选择。"
+    },
+    {
+      "id": "mouse-g304",
+      "name": "罗技 G304 无线鼠标",
+      "type": "Mouse",
+      "spec": "12000DPI · 2.4GHz · 99g",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "2.4GHz"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "无线电竞入门标杆，轻量耐用，学生党人气最高。"
+    },
+    {
+      "id": "mouse-lift",
+      "name": "罗技 Lift 竖握鼠标",
+      "type": "Mouse",
+      "spec": "4000DPI · 无线 · 57° 竖握人体工学",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "2.4GHz / Bluetooth"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "垂直握姿人体工学鼠标，缓解长期使用带来的手腕压力。"
+    },
+    {
+      "id": "mouse-naga-x",
+      "name": "雷蛇 Naga X",
+      "type": "Mouse",
+      "spec": "12 侧键 · 18000DPI · 有线",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "USB"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "12 侧键 MMO 鼠标， MMO 玩家与生产力快捷键党的利器。"
+    },
+    {
+      "id": "mouse-ergo-trackball",
+      "name": "罗技 MX ERGO",
+      "type": "Mouse",
+      "spec": "轨迹球 · 蓝牙 · 20° 可调倾角",
+      "power": 1,
+      "compatible": {
+        "displayOnly": true,
+        "connection": "Bluetooth / 2.4GHz"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "轨迹球鼠标，手不离桌即可操作，桌面空间紧张者的救星。"
+    },
+    {
+      "id": "spk-r101v",
+      "name": "漫步者 R101V 2.1 音箱",
+      "type": "Speaker",
+      "spec": "2.1 声道 · 24W · 3.5mm · 独立低音炮",
+      "power": 14,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.1"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "带独立低音炮的入门 2.1 音箱，百元级影音体验。"
+    },
+    {
+      "id": "spk-mini-usb",
+      "name": "绿联 USB 迷你音箱",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 3W · USB 供电",
+      "power": 3,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "USB 供电的迷你音箱，零桌面占用，能响就行方案。"
+    },
+    {
+      "id": "spk-m120-bt",
+      "name": "漫步者 M120 蓝牙音箱",
+      "type": "Speaker",
+      "spec": "2.0 声道 · 蓝牙 5.3 · 便携",
+      "power": 5,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "2.0"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "便携蓝牙音箱，可从电脑挪到宿舍随处使用。"
+    },
+    {
+      "id": "spk-r501bt",
+      "name": "漫步者 R501BT 5.1 影音",
+      "type": "Speaker",
+      "spec": "5.1 声道 · 72W · 蓝牙 · 卫星箱套装",
+      "power": 30,
+      "compatible": {
+        "displayOnly": true,
+        "channels": "5.1"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "入门 5.1 环绕声家庭影院套装，看片氛围感直接拉满。"
+    }
+  ]
+}

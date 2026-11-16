@@ -1,0 +1,95 @@
+{
+  "pc": [
+    {
+      "id": "demo-pc-office",
+      "name": "办公主机示例",
+      "description": "低功耗、16GB DDR5、核显档独立显卡，演示日常办公任务。",
+      "taskKey": "office",
+      "selection": {
+        "CPU": "cpu-i5-14400f",
+        "Motherboard": "mb-b760m-a-ddr5",
+        "Memory": "ram-16-ddr5-5600",
+        "SSD": "ssd-p3p-1t",
+        "HDD": "hdd-wd-blue-4t",
+        "GPU": "gpu-rtx3050-6g",
+        "PSU": "psu-550-bronze",
+        "Cooler": "cool-ak400",
+        "Monitor": "mon-24-1080",
+        "Keyboard": "kb-k120",
+        "Mouse": "mouse-m100",
+        "Speaker": "spk-r1280"
+      }
+    },
+    {
+      "id": "demo-pc-gaming",
+      "name": "游戏主机示例",
+      "description": "高频中端 CPU 与 2K 级显卡，演示游戏任务与功耗余量。",
+      "taskKey": "game",
+      "selection": {
+        "CPU": "cpu-i5-14600kf",
+        "Motherboard": "mb-b760m-a-ddr5",
+        "Memory": "ram-32-ddr5-6400",
+        "SSD": "ssd-sn850x-2t",
+        "HDD": "hdd-wd-blue-4t",
+        "GPU": "gpu-rtx4070s-12g",
+        "PSU": "psu-750-gold",
+        "Cooler": "cool-pa120",
+        "Monitor": "mon-27-1440",
+        "Keyboard": "kb-k845",
+        "Mouse": "mouse-g502",
+        "Speaker": "spk-mr4"
+      }
+    },
+    {
+      "id": "demo-pc-render",
+      "name": "渲染主机示例",
+      "description": "高核心 CPU、64GB 内存和旗舰显卡，演示 Blender 渲染负载。",
+      "taskKey": "render",
+      "selection": {
+        "CPU": "cpu-i9-14900k",
+        "Motherboard": "mb-z790-tuf-ddr5",
+        "Memory": "ram-64-ddr5-5600",
+        "SSD": "ssd-t705-4t",
+        "HDD": "hdd-wd-red-8t",
+        "GPU": "gpu-rtx4090-24g",
+        "PSU": "psu-1000-platinum",
+        "Cooler": "cool-aio360",
+        "Monitor": "mon-27-4k",
+        "Keyboard": "kb-mech-75",
+        "Mouse": "mouse-mxmaster",
+        "Speaker": "spk-soundbar"
+      }
+    }
+  ],
+  "cluster": [
+    {
+      "id": "demo-cluster-gpu",
+      "name": "纯 GPU 训练集群",
+      "description": "4 节点 H100 + NDR400 互联，用于观察训练任务中的 PCIe、显存和互联平衡。",
+      "taskKey": "cnn",
+      "nodes": 4,
+      "selection": {
+        "scpu-epyc-9755": 2,
+        "gpu-h100-sxm": 8,
+        "ib-connectx7-400": 4,
+        "mem-hbm3-80": 8,
+        "psu-rack-2400": 4
+      }
+    },
+    {
+      "id": "demo-cluster-hybrid",
+      "name": "FPGA + NPU 混合异构集群",
+      "description": "使用 Alveo U55C 与 Ascend 910B 混合部署，演示任务适配和带宽差异。",
+      "taskKey": "fft",
+      "nodes": 4,
+      "selection": {
+        "scpu-epyc-9654": 2,
+        "fpga-u55c": 4,
+        "npu-ascend-910b": 4,
+        "ib-connectx6-200": 4,
+        "mem-hbm2e-64": 8,
+        "psu-rack-2400": 4
+      }
+    }
+  ]
+}
