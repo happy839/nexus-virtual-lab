@@ -8366,6 +8366,1292 @@
       ],
       "desc": "音箱外设，1.0 声道 · 10W · 蓝牙，仅作外观展示。",
       "price": 339
+    },
+    {
+      "id": "case-zol-1948359",
+      "name": "SAMA（先马）光之神mini 机箱",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 124
+    },
+    {
+      "id": "case-zol-1999765",
+      "name": "航嘉S900沙尘暴",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 129
+    },
+    {
+      "id": "case-zol-1389602",
+      "name": "先马平头哥M2",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 129
+    },
+    {
+      "id": "case-zol-1935586",
+      "name": "爱国者YOGO T21",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 139
+    },
+    {
+      "id": "case-zol-1948010",
+      "name": "先马平头哥M8",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 154
+    },
+    {
+      "id": "case-zol-1949786",
+      "name": "ICE（玩嘉）绝尘玩家",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 154
+    },
+    {
+      "id": "case-zol-1980881",
+      "name": "动力火车未知玩家X100 USB3.0版",
+      "type": "Case",
+      "spec": "迷你 · M-ATX/ITX · 显卡限长 320mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 320,
+        "maxCoolerHeight": 145,
+        "psuStandard": [
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "迷你"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "迷你机箱，支持 M-ATX/ITX 主板，显卡限长 320mm、CPU 散热器限高 145mm，电源仓支持 SFX。",
+      "price": 162
+    },
+    {
+      "id": "case-zol-1235067",
+      "name": "航嘉GS500C",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 169
+    },
+    {
+      "id": "case-zol-1268457",
+      "name": "爱国者YOGO M2",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 169
+    },
+    {
+      "id": "case-zol-1389598",
+      "name": "先马朱雀air",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 179
+    },
+    {
+      "id": "case-zol-2109051",
+      "name": "航嘉G63战戟",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 184
+    },
+    {
+      "id": "case-zol-1950085",
+      "name": "玩嘉孤勇者MINI",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 184
+    },
+    {
+      "id": "case-zol-2125241",
+      "name": "微星PAG PANO M110L 水晶塔",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 5,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 184
+    },
+    {
+      "id": "case-zol-1999756",
+      "name": "航嘉GX750A掠夺者",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 189
+    },
+    {
+      "id": "case-zol-2125072",
+      "name": "动力火车未知玩家P40",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 204
+    },
+    {
+      "id": "case-zol-2166582",
+      "name": "微星PAG PANO M120L 碉堡",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 209
+    },
+    {
+      "id": "case-zol-2161177",
+      "name": "爱国者炫影 G10",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 5,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 214
+    },
+    {
+      "id": "case-zol-2136119",
+      "name": "爱国者御风W20",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 214
+    },
+    {
+      "id": "case-zol-1841482",
+      "name": "航嘉S960暴风雪X 全景版 黑色",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 219
+    },
+    {
+      "id": "case-zol-1490098",
+      "name": "玩嘉孤勇者",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 249
+    },
+    {
+      "id": "case-zol-1435136",
+      "name": "航嘉S960暴风雪 X（黑）",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 279
+    },
+    {
+      "id": "case-zol-1277799",
+      "name": "酷冷至尊MB520",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 279
+    },
+    {
+      "id": "case-zol-1935497",
+      "name": "爱国者星璨 小岚",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 299
+    },
+    {
+      "id": "case-zol-1099796",
+      "name": "先马黑洞",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 299
+    },
+    {
+      "id": "case-zol-2180707",
+      "name": "微星MAG FORGE 320R AIRFLOW",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 319
+    },
+    {
+      "id": "case-zol-2115692",
+      "name": "瓦尔基里VK03-M",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 5,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 339
+    },
+    {
+      "id": "case-zol-1947816",
+      "name": "爱国者星璨 岚",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 5,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 359
+    },
+    {
+      "id": "case-zol-377901",
+      "name": "乔思伯U3",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 359
+    },
+    {
+      "id": "case-zol-1948017",
+      "name": "先马趣造2",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 364
+    },
+    {
+      "id": "case-zol-1373371",
+      "name": "先马黑洞X",
+      "type": "Case",
+      "spec": "全塔 · E-ATX/ATX/M-ATX/ITX · 显卡限长 420mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 420,
+        "maxCoolerHeight": 180,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "全塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "全塔机箱，支持 E-ATX/ATX/M-ATX/ITX 主板，显卡限长 420mm、CPU 散热器限高 180mm，电源仓支持 ATX / SFX。",
+      "price": 388
+    },
+    {
+      "id": "case-zol-2118284",
+      "name": "华硕海王星 标准",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 399
+    },
+    {
+      "id": "case-zol-2166289",
+      "name": "乔思伯D33",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 3,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 399
+    },
+    {
+      "id": "case-zol-1981741",
+      "name": "乔思伯D300",
+      "type": "Case",
+      "spec": "紧凑型 · M-ATX/ITX · 显卡限长 340mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 340,
+        "maxCoolerHeight": 165,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "紧凑型机箱，支持 M-ATX/ITX 主板，显卡限长 340mm、CPU 散热器限高 165mm，电源仓支持 ATX / SFX。",
+      "price": 404
+    },
+    {
+      "id": "case-zol-2090335",
+      "name": "瓦尔基里VK03",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 439
+    },
+    {
+      "id": "case-zol-1955915",
+      "name": "骨伽乘风MX600",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 524
+    },
+    {
+      "id": "case-zol-1955966",
+      "name": "联力L216",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 589
+    },
+    {
+      "id": "case-zol-2150533",
+      "name": "乔思伯X400",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 599
+    },
+    {
+      "id": "case-zol-2180704",
+      "name": "微星MPG VIXTA 300R AIRFLOW PZ",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 599
+    },
+    {
+      "id": "case-zol-2180705",
+      "name": "微星MPG VIXTA 300R AIRFLOW PZ W",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 629
+    },
+    {
+      "id": "case-zol-2172438",
+      "name": "微星MPG VIXTA 300R PZ",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 629
+    },
+    {
+      "id": "case-zol-1313096",
+      "name": "联力鬼斧",
+      "type": "Case",
+      "spec": "中塔 · E-ATX/ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 E-ATX/ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 659
+    },
+    {
+      "id": "case-zol-2131234",
+      "name": "联力L217",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 699
+    },
+    {
+      "id": "case-zol-1432961",
+      "name": "华硕TUF GAMING GT502",
+      "type": "Case",
+      "spec": "中塔 · ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 11,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 1049
+    },
+    {
+      "id": "case-zol-2173465",
+      "name": "酷冷至尊HAF II 500",
+      "type": "Case",
+      "spec": "全塔 · E-ATX/ATX/M-ATX/ITX · 显卡限长 420mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 420,
+        "maxCoolerHeight": 180,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 8,
+        "caseSize": "全塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "全塔机箱，支持 E-ATX/ATX/M-ATX/ITX 主板，显卡限长 420mm、CPU 散热器限高 180mm，电源仓支持 ATX / SFX。",
+      "price": 1099
+    },
+    {
+      "id": "case-zol-2170761",
+      "name": "华硕ROG GR801幻世神 曲面豪华版",
+      "type": "Case",
+      "spec": "中塔 · E-ATX/ATX/M-ATX/ITX · 显卡限长 380mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 380,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX",
+          "SFX"
+        ],
+        "pcieSlots": 8,
+        "caseSize": "中塔"
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "中塔机箱，支持 E-ATX/ATX/M-ATX/ITX 主板，显卡限长 380mm、CPU 散热器限高 170mm，电源仓支持 ATX / SFX。",
+      "price": 2349
     }
   ]
 }

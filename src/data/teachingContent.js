@@ -3,6 +3,14 @@
 
 export const PC_GUIDE_STEPS = [
   {
+    id: 'chassis',
+    category: 'Case',
+    title: '选一个机箱',
+    why: '机箱是整台电脑的"房子"，主板、显卡、电源最后都要住进去，所以它决定了你能装多大的件。',
+    tip: '先看两个数字：支持的板型（ATX 机箱能装大板和小板，M-ATX 机箱装不下 ATX 大板）、显卡限长。',
+    check: (selection) => Boolean(selection.Case),
+  },
+  {
     id: 'motherboard',
     category: 'Motherboard',
     title: '选一块主板',
@@ -94,6 +102,7 @@ export const PC_FAULT_CASES = [
       HDD: 'hdd-barracuda-2t',
       GPU: 'gpu-rtx4060-8g',
       PSU: 'psu-650-gold',
+      Case: 'case-zol-1948359',
       Cooler: 'cool-ak400',
       Monitor: 'mon-24-1080',
       Keyboard: 'kb-k120',
@@ -125,6 +134,7 @@ export const PC_FAULT_CASES = [
       HDD: 'hdd-wd-blue-4t',
       GPU: 'gpu-rtx4090-24g',
       PSU: 'psu-550-bronze',
+      Case: 'case-zol-1373371',
       Cooler: 'cool-aio360',
       Monitor: 'mon-27-1440',
       Keyboard: 'kb-k845',
@@ -156,6 +166,7 @@ export const PC_FAULT_CASES = [
       HDD: 'hdd-wd-red-8t',
       GPU: 'gpu-rtx4070s-12g',
       PSU: 'psu-850-gold',
+      Case: 'case-zol-1935586',
       Cooler: 'cool-stock-95',
       Monitor: 'mon-27-4k',
       Keyboard: 'kb-mech-75',
@@ -185,6 +196,7 @@ export const PC_FAULT_CASES = [
       Memory: 'ram-32-ddr5-6000',
       GPU: 'gpu-rx7600-8g',
       PSU: 'psu-650-gold',
+      Case: 'case-zol-1948359',
       Cooler: 'cool-ak400',
       Monitor: 'mon-24-1080',
       Keyboard: 'kb-k120',
@@ -216,6 +228,7 @@ export const PC_FAULT_CASES = [
       HDD: 'hdd-barracuda-2t',
       GPU: 'gpu-rtx4060-8g',
       PSU: 'psu-750-gold',
+      Case: 'case-zol-1935586',
       Cooler: 'cool-ak400',
       Monitor: 'mon-24-1080',
       Keyboard: 'kb-k120',
@@ -230,5 +243,37 @@ export const PC_FAULT_CASES = [
     answer: 1,
     explanation:
       'AMD Ryzen 7 7800X3D 是 AM5 平台（主板上一圈针脚在插座里），而 ASUS TUF Z790 是 Intel LGA1700 平台（触点在主板上、CPU 无针脚）——两种平台物理结构完全不同，绝不可能装进去。这正是"防呆设计"的意义：装不进去就说明买错了。解决办法：CPU 和主板必须同平台搭配更换。',
+  },
+  {
+    id: 'fault-case-clearance',
+    title: '盖不上的侧板',
+    difficulty: 1,
+    taskKey: 'game',
+    symptom:
+      '配件全装完了，最后扣侧板的时候死活扣不上——显卡尾部已经顶住前面板的风扇架，差了差不多一个指甲盖。用力压又怕把显卡压弯。',
+    hint: '点开"机箱"分类，看它的规格里写着"显卡限长"多少，再对比你选的显卡长度。',
+    selection: {
+      CPU: 'cpu-i9-14900k',
+      Motherboard: 'mb-b760m-a-ddr5',
+      Memory: 'ram-32-ddr5-6000',
+      SSD: 'ssd-sn850x-2t',
+      HDD: 'hdd-wd-blue-4t',
+      GPU: 'gpu-rtx4090-24g',
+      PSU: 'psu-1000-platinum',
+      Case: 'case-zol-1389602',
+      Cooler: 'cool-pa120',
+      Monitor: 'mon-27-1440',
+      Keyboard: 'kb-k845',
+      Mouse: 'mouse-g502',
+    },
+    options: [
+      '显卡长度超出机箱限长',
+      '显卡供电线没接，所以插不到底',
+      '主板板型与机箱不兼容',
+      '散热器太高顶住了侧板',
+    ],
+    answer: 0,
+    explanation:
+      '先马平头哥 M2 是紧凑型机箱，显卡限长 340mm，而 RTX 4090 长 356mm——超出 16mm。显卡不是"用力就能进去"的件，硬压会顶弯 PCB 和金手指。主板是 Micro-ATX、散热器 157mm 都在机箱限值内，所以问题只出在显卡长度。解决办法：换显卡限长 ≥ 360mm 的中塔/全塔机箱，或者换短卡版本的显卡。',
   },
 ]

@@ -277,6 +277,8 @@ function PcCase({
   const keyboardSelected = has('Keyboard')
   const mouseSelected = has('Mouse')
   const speakerSelected = has('Speaker')
+  const caseSelected = has('Case')
+  const caseHighlighted = highlight(['Case'])
 
   return (
     <group position={[0, 0, 0]}>
@@ -295,7 +297,9 @@ function PcCase({
           <mesh key={position.join('-')} position={position} castShadow>
             <boxGeometry args={[0.08, 4.4, 0.08]} />
             <meshStandardMaterial
-              color="#2c3a42"
+              color={caseSelected ? '#3c6f79' : caseHighlighted ? '#33565f' : '#2c3a42'}
+              emissive={caseSelected ? '#0d333a' : '#000000'}
+              emissiveIntensity={caseSelected ? 0.85 : 0}
               roughness={0.34}
               metalness={0.78}
             />
@@ -312,7 +316,13 @@ function PcCase({
           <mesh key={index} position={position} castShadow>
             <boxGeometry args={size} />
             <meshStandardMaterial
-              color={index === 4 ? '#24323a' : '#35454e'}
+              color={
+                index === 4
+                  ? caseSelected ? '#2c4f57' : '#24323a'
+                  : caseSelected ? '#457d88' : '#35454e'
+              }
+              emissive={caseSelected ? '#0a2b31' : '#000000'}
+              emissiveIntensity={caseSelected ? 0.6 : 0}
               roughness={0.38}
               metalness={0.76}
             />

@@ -110,6 +110,7 @@ export const PC_REQUIRED_TYPES = [
   'HDD',
   'GPU',
   'PSU',
+  'Case',
   'Cooler',
 ]
 

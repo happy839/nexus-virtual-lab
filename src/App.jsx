@@ -10,6 +10,7 @@ import {
   ChevronRight,
   CircuitBoard,
   Clock3,
+  Box,
   Cpu,
   Database,
   Download,
@@ -93,6 +94,7 @@ const iconMap = {
   SSD: HardDrive,
   HDD: Database,
   PSU: Zap,
+  Case: Box,
   Cooler: Fan,
   Monitor,
   Keyboard,
@@ -157,6 +159,9 @@ const errorTypeMap = {
   MEMORY_GEN: ['Memory', 'Motherboard'],
   MEMORY_SLOTS: ['Memory', 'Motherboard'],
   COOLER_SOCKET: ['Cooler', 'CPU'],
+  CASE_BOARD: ['Motherboard', 'Case'],
+  CASE_GPU_LENGTH: ['GPU', 'Case'],
+  CASE_COOLER_HEIGHT: ['Cooler', 'Case'],
 }
 
 function readSavedConfigs() {
@@ -353,8 +358,8 @@ function HardwareCard({
         <span className="hardware-card-name">{item.name}</span>
         <span className="hardware-card-spec">{item.spec}</span>
         <span className="hardware-card-meta">
-          <span>{formatPower(item.power)}</span>
-          {mode === 'pc' && benchmark !== null && (
+          <span>{item.power > 0 ? formatPower(item.power) : '不耗电'}</span>
+          {mode === 'pc' && benchmark > 0 && (
             <span>
               <i style={{ width: `${clamp(benchmark, 0, 100)}%` }} />
               {benchmark} PTS
@@ -645,7 +650,7 @@ function SelectionRow({
   onDecrement,
   onBrowse,
 }) {
-  const Icon = category ? iconMap[category.type] : Layers3
+  const Icon = (category && iconMap[category.type]) || Layers3
   const tone = toneMap[category?.type] ?? '#55d6c2'
 
   if (!item) {

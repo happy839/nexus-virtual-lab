@@ -27,6 +27,8 @@ function validateCompatibility(selection) {
   const motherboard = hardwareById.get(selection.Motherboard)
   const memory = hardwareById.get(selection.Memory)
   const cooler = hardwareById.get(selection.Cooler)
+  const chassis = hardwareById.get(selection.Case)
+  const gpu = hardwareById.get(selection.GPU)
 
   if (cpu && motherboard && cpu.compatible.socket !== motherboard.compatible.socket) {
     errors.push({
@@ -82,6 +84,43 @@ function validateCompatibility(selection) {
       title: '散热器扣具不兼容',
       message: `${cooler.name} 不支持 ${cpu.compatible.socket} 插槽。`,
     })
+  }
+
+  // ---- 机箱尺寸约束：装得下才叫装机 ----
+  if (chassis && motherboard) {
+    const boardForm = motherboard.compatible.formFactor
+    const supported = chassis.compatible.formFactor ?? []
+    if (supported.length && !supported.includes(boardForm)) {
+      errors.push({
+        code: 'CASE_BOARD',
+        title: '主板装不进机箱',
+        message: `${motherboard.name} 是 ${boardForm} 板型，而 ${chassis.name} 只支持 ${supported.join(' / ')}。`,
+      })
+    }
+  }
+
+  if (chassis && gpu) {
+    const length = gpu.compatible.length ?? 0
+    const limit = chassis.compatible.maxGpuLength ?? 0
+    if (limit && length > limit) {
+      errors.push({
+        code: 'CASE_GPU_LENGTH',
+        title: '显卡长度超出机箱限长',
+        message: `${gpu.name} 长 ${length}mm，${chassis.name} 显卡限长 ${limit}mm，超出 ${length - limit}mm。`,
+      })
+    }
+  }
+
+  if (chassis && cooler) {
+    const height = cooler.compatible.height ?? 0
+    const limit = chassis.compatible.maxCoolerHeight ?? 0
+    if (limit && height > limit) {
+      errors.push({
+        code: 'CASE_COOLER_HEIGHT',
+        title: '散热器高于机箱限高',
+        message: `${cooler.name} 高 ${height}mm，${chassis.name} 散热器限高 ${limit}mm。换矮塔风冷或改一体式水冷。`,
+      })
+    }
   }
 
   if (
@@ -173,6 +212,17 @@ function createUtilization(hardware, task, context) {
       utilization: null,
       participates: false,
       role: '外设可视化，不参与仿真',
+    }
+  }
+
+  if (hardware.type === 'Case') {
+    return {
+      id: hardware.id,
+      name: hardware.name,
+      type: hardware.type,
+      utilization: null,
+      participates: false,
+      role: '结构件，只做尺寸校验，不参与性能评分',
     }
   }
 

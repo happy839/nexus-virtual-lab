@@ -1,7 +1,9 @@
 import pcLibrary from './hardware/pc-hardware.json'
+import { PC_FAULT_CASES, PC_GUIDE_STEPS } from './teachingContent'
 
 // 配件数量随硬件库自动变化，避免手写数字过期
 const PC_PART_COUNT = pcLibrary.items.length
+const pad2 = (value) => String(value).padStart(2, '0')
 
 export const overview = {
   id: 'overview',
@@ -31,8 +33,8 @@ export const zones = [
     },
     statistics: [
       { label: '硬件配件', value: `${PC_PART_COUNT} 件` },
-      { label: '装机步骤', value: '09 步' },
-      { label: '故障案例', value: '05 关' },
+      { label: '装机步骤', value: `${pad2(PC_GUIDE_STEPS.length)} 步` },
+      { label: '故障案例', value: `${pad2(PC_FAULT_CASES.length)} 关` },
     ],
     station: {
       id: 'compute-cluster',
