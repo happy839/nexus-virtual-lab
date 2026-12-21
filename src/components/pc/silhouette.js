@@ -225,13 +225,13 @@ export function resolveSsd(item) {
 export function resolveMotherboard(item) {
   const seed = hashSeed(item?.id ?? 'mb-default')
   const form = item?.compatible?.formFactor ?? 'ATX'
-  const boardW = form === 'Mini-ITX' ? 2.44 : form === 'Micro-ATX' ? 2.44 : 3.02
+  const boardW = form === 'Mini-ITX' ? 1.7 : 2.44
   return {
     formFactor: form,
     boardW,
-    boardH: form === 'Mini-ITX' ? 1.78 : 2.42,
+    boardH: form === 'Mini-ITX' ? 1.7 : form === 'Micro-ATX' ? 2.44 : 3.05,
     // 板型决定内存槽数与扩展槽数
-    dimmSlots: form === 'Mini-ITX' ? 2 : 4,
+    dimmSlots: form === 'Mini-ITX' ? 2 : (item?.compatible?.memorySlots ?? 4),
     pcieSlots: item?.compatible?.pcieSlots ?? 1,
     // 供电散热装甲的存在形式：一体式 / 分段 / 素散热片
     vrmStyle: pick(['monoblock', 'split', 'bare'], seed),

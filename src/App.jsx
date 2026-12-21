@@ -1,3 +1,6 @@
+import Workbench from './studio/Workbench'
+import CourseHome from './studio/CourseHome'
+import {acceptsDrop,needsTarget} from './components/pc/ProjectMount'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   Activity,
@@ -137,7 +140,7 @@ const modeMeta = {
     name: '台式机组装',
     short: 'PC ASSEMBLY',
     code: 'TAB / 01',
-    description: 'ATX 八大件与外设自由选配',
+    description: 'ATX 核心硬件与外设自由选配',
   },
   cluster: {
     name: '异构算力集群',
@@ -557,7 +560,7 @@ function HardwareDescription({ item, dragType }) {
       <strong>{dragType ?? item.name}</strong>
       <p>
         {dragType
-          ? '释放到 3D 视口中，硬件会吸附到对应槽位。'
+          ? needsTarget(dragType)?'把零件拖到对应的高亮框内再松开。':'拖入视口即可添加。'
           : item.desc}
       </p>
       {!dragType && formatPrice(item.price) && (
@@ -777,7 +780,7 @@ function SelectionPanel({
             <span>必选硬件</span>
             <strong>
               {internalCount}
-              <small> / 8</small>
+              <small> / {internalCategories.length}</small>
             </strong>
           </div>
           <div>
@@ -795,7 +798,7 @@ function SelectionPanel({
         <section className="selection-section">
           <div className="section-title">
             <h3>核心硬件</h3>
-            <span>8 COMPONENTS</span>
+            <span>{internalCategories.length} COMPONENTS</span>
           </div>
           <div className="selection-list">
             {internalCategories.map((category) => (
@@ -2327,6 +2330,8 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
   const [isSimulating, setIsSimulating] = useState(false)
   const [simulationProgress, setSimulationProgress] = useState(0)
   const [hoveredHardware, setHoveredHardware] = useState(null)
+  const mountMarker=useRef(null)
+  const draggedItem=useRef(null)
   const [dragType, setDragType] = useState(null)
   const [invalidType, setInvalidType] = useState(null)
   const [notice, setNotice] = useState('')
@@ -2674,6 +2679,7 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
   const handleDragStart = (event, item) => {
     event.dataTransfer.effectAllowed = 'copy'
     event.dataTransfer.setData('application/x-nexus-hardware', item.id)
+    draggedItem.current=item
     setDragType(item.type)
     setHoveredHardware(item)
   }
@@ -2688,7 +2694,12 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
     const id = event.dataTransfer.getData('application/x-nexus-hardware')
     const item = hardwareIndex[mode].get(id)
     setDragType(null)
-    if (item) addHardware(item)
+    if (!item)return
+    if(mode==="pc"&&!acceptsDrop(mountMarker.current,item.type,event.clientX,event.clientY)){
+      showNotice("未对准安装位，请拖到高亮框内。")
+      return
+    }
+    addHardware(item)
   }
 
   const loadConfig = (config, configMode = mode) => {
@@ -3001,6 +3012,8 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
           onDrop={handleDrop}
         >
           <HardwareLabScene
+            targetItem={mode==="pc" && needsTarget(dragType)?draggedItem.current:null}
+            marker={mountMarker}
             key={`${mode}-${sceneResetKey}`}
             mode={mode}
             pcSelection={pcSelection}
@@ -3206,14 +3219,14 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
             </div>
           )}
 
-          {dragType && (
+          {mode==="pc"&&needsTarget(dragType)?<div className="mount-marker" ref={mountMarker}/>:dragType && (
             <div className="drop-indicator">
               <Plus size={16} />
               释放以安装 {dragType}
             </div>
           )}
 
-          {!currentCount && (
+          {!currentCount && !dragType && (
             <div className="scene-empty-hint">
               <span>
                 <PanelRight size={17} />
@@ -3325,7 +3338,7 @@ function HardwareWorkbench({ onExitWorkbench, initialConfig, onSharedBuildConsum
             </span>
             <span>
               <Info size={12} />
-              {mode === 'pc' ? '8 REQUIRED' : `${clusterNodes} NODES`}
+              {mode === 'pc' ? PC_REQUIRED_TYPES.length + ' REQUIRED' : `${clusterNodes} NODES`}
             </span>
           </div>
           <button
@@ -3658,14 +3671,27 @@ function LabView({ onEnterCompute }) {
 
 export default function App() {
   const [sharedBuild, setSharedBuild] = useState(readSharedBuildFromUrl)
-  const [view, setView] = useState(() => (sharedBuild ? 'workbench' : 'lab'))
+  const params = new URLSearchParams(location.search)
+  const [view, setView] = useState(() => {
+    if (sharedBuild) return 'workbench'
+    return params.has('studio') ? 'studio' : params.has('legacy') ? 'lab' : 'home'
+  })
+  function leaveStudio() {
+    const url = new URL(location.href)
+    for (const key of ['studio', 'kit', 'module', 'classroom', 'legacy']) url.searchParams.delete(key)
+    url.searchParams.set('section', 'compute')
+    window.history.replaceState(window.history.state, '', url)
+    setView('home')
+  }
 
+  if (view === 'home') return <CourseHome section={params.get('section')} />
+  if (view === 'studio') return <Workbench mode={params.get('module')} leaveLabel="返回模块" leave={leaveStudio} />
   if (view === 'workbench') {
     return (
       <HardwareWorkbench
         initialConfig={sharedBuild ?? undefined}
         onSharedBuildConsumed={() => setSharedBuild(null)}
-        onExitWorkbench={() => setView('lab')}
+        onExitWorkbench={() => setView(params.has('legacy') ? 'lab' : 'home')}
       />
     )
   }

@@ -845,9 +845,11 @@ button:disabled {
 
 /* 写实渲染：拆解滑块 + 灯效开关 */
 .hw-real-controls {
+  max-width:calc(100% - 32px);
+  flex-wrap:wrap;
   position: absolute;
   left: 16px;
-  bottom: 16px;
+  bottom: 104px;
   z-index: 4;
   display: flex;
   align-items: center;
@@ -921,7 +923,7 @@ button:disabled {
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.04);
-  color: rgba(214, 235, 240, 0.58);
+  color: rgba(229, 239, 241, .91);
   font-size: 11px;
   letter-spacing: 0.06em;
   cursor: pointer;
@@ -939,7 +941,7 @@ button:disabled {
   .hw-real-controls {
     left: 10px;
     right: 10px;
-    bottom: 10px;
+    bottom: 104px;
     justify-content: space-between;
   }
 
@@ -1060,7 +1062,7 @@ button:disabled {
 
 .scene-empty-hint {
   position: absolute;
-  top: 44%;
+  top: 17%;
   left: 50%;
   z-index: 4;
   display: flex;
@@ -4815,4 +4817,16 @@ body.is-pointing-station {
   color: var(--teal);
   background: var(--teal-soft);
   border-color: rgba(85, 214, 194, 0.34);
+}
+.mount-marker {
+  position:absolute;pointer-events:none;z-index:11;display:grid;place-items:center;
+  border:2px solid #8affdd;border-radius:6px;background:#216e625e;
+  box-shadow:0 0 0 2px #1028268c,0 0 24px #21c6a147;
+  color:white;font-size:12px;font-weight:650;text-shadow:0 1px 4px black;text-align:center;
+}
+.hw-viewport.is-dragging .hw-real-controls,.hw-viewport.is-dragging .viewport-bottom {visibility:hidden}
+@media(max-width:900px){
+  .hw-real-controls{gap:5px;padding:6px;border-radius:12px}
+  .hw-real-slider{width:68px}
+  .hw-real-rgb{padding:5px 7px}
 }

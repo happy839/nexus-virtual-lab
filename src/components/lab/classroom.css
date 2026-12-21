@@ -1,0 +1,222 @@
+.classroom {
+  position: relative;
+  height: 100%;
+  background: #e7e4df;
+  color: #192939;
+  user-select: none;
+}
+.classroom canvas {
+  cursor: grab;
+  touch-action: none;
+}
+.classroom canvas:active {
+  cursor: grabbing;
+}
+.classroom header,
+.classroom footer,
+.classroom section,
+.classroom aside {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #fffef9ed;
+  box-shadow: 0 3px 25px #19281e26;
+  border-radius: 16px;
+  padding: 7px;
+  backdrop-filter: blur(14px);
+  font-size: 14px;
+}
+.classroom header {
+  top: 20px;
+  left: 20px;
+  padding-right: 22px;
+}
+.classroom button {
+  border: 0;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: #e4e8eb;
+  padding: 12px 15px;
+  font-weight: 600;
+  touch-action: none;
+}
+.classroom button:hover:enabled {
+  filter: brightness(0.93);
+}
+.classroom footer {
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+.classroom footer span {
+  color: #465666;
+  padding: 0 6px;
+  font-size: 13px;
+}
+.classroom .start,
+.classroom header button {
+  background: #164578;
+  color: white;
+}
+.classroom section {
+  top: 94px;
+  left: 20px;
+  width: min(350px, 92vw);
+  display: block;
+  padding: 20px;
+  z-index: 3;
+}
+.classroom section h2 {
+  margin: 4px 0 22px;
+  font-size: 19px;
+}
+.classroom section button:first-child {
+  float: right;
+  padding: 8px;
+}
+.classroom section button:not(:first-child) {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  text-align: left;
+  margin-top: 8px;
+  background: #e2edf8;
+}
+.classroom section button:disabled {
+  opacity: 0.8;
+  background: #eeefef;
+}
+.classroom section small {
+  grid-column: 1/3;
+  font-weight: 400;
+}
+.classroom section span {
+  font-size: 12px;
+}
+.classroom aside {
+  display: none;
+  bottom: 88px;
+  left: 14px;
+  gap: 3px;
+}
+.classroom aside button {
+  padding: 8px;
+}
+@media (pointer: coarse), (max-width: 680px) {
+  .classroom aside {
+    display: flex;
+  }
+  .classroom footer span {
+    display: none;
+  }
+  .classroom header {
+    top: 10px;
+    left: 10px;
+    gap: 8px;
+    font-size: 12px;
+    padding-right: 10px;
+  }
+  .classroom footer {
+    bottom: 12px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  .classroom button {
+    padding: 12px 10px;
+  }
+}
+@media (max-height: 550px) {
+  .classroom section {
+    top: 8px;
+    max-height: 95vh;
+    overflow: auto;
+  }
+}
+@media (max-width: 680px) {
+  .classroom footer {
+    max-width: 96vw;
+    gap: 4px;
+  }
+  .classroom footer button {
+    padding: 10px 6px;
+    font-size: 12px;
+    gap: 3px;
+  }
+  .classroom footer[aria-live] {
+    width: 94vw;
+    flex-wrap: wrap;
+    justify-content: center;
+    white-space: normal;
+  }
+  .classroom footer div {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 800px) {
+  .classroom footer span {
+    display: none;
+  }
+  .classroom footer:not([aria-live]) {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: max-content;
+    max-width: 96vw;
+  }
+  .classroom footer:not([aria-live]) svg {
+    display: none;
+  }
+  .classroom aside {
+    bottom: 112px;
+  }
+}
+.classroom .memory-controls {
+  max-width: 96vw;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.classroom .memory-controls div {
+  white-space: normal;
+  line-height: 1.5;
+  padding: 0 8px;
+}
+.classroom .memory-controls nav {
+  display: none;
+}
+@media (pointer: coarse), (max-width: 680px) {
+  .classroom .memory-controls nav {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+    width: 100%;
+  }
+  .classroom .memory-controls nav button {
+    width: 54px;
+    min-height: 44px;
+    font-size: 15px;
+  }
+}
+@media (max-height: 520px) {
+  .classroom .memory-controls {
+    bottom: 4px;
+    gap: 4px;
+    width: 96vw;
+    padding: 4px;
+  }
+  .classroom .memory-controls nav {
+    width: auto;
+  }
+  .classroom .memory-controls div {
+    font-size: 12px;
+  }
+  .classroom .memory-controls nav button {
+    min-height: 32px;
+    width: 38px;
+    padding: 6px;
+  }
+}

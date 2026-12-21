@@ -1,0 +1,1431 @@
+{
+  "generated_for_batch": 46,
+  "items": [
+    {
+      "key": "popXL",
+      "sku": "case-fd-pop-xl-air",
+      "style": "fractal-pop",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        522.0,
+        230.0,
+        520.0
+      ],
+      "bbox_min_mm": [
+        -218.02,
+        0.0,
+        -115.0
+      ],
+      "bbox_max_mm": [
+        304.08,
+        520.0,
+        115.0
+      ],
+      "deviation_mm": [
+        -0.02,
+        0.0,
+        0.0,
+        0.08,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1948359",
+      "sku": "case-zol-1948359",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        200.0,
+        435.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -100.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        435.0,
+        100.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1999765",
+      "sku": "case-zol-1999765",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        410.0,
+        205.0,
+        440.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -102.5
+      ],
+      "bbox_max_mm": [
+        192.0,
+        440.0,
+        102.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1389602",
+      "sku": "case-zol-1389602",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        400.0,
+        196.0,
+        430.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -98.0
+      ],
+      "bbox_max_mm": [
+        182.0,
+        430.0,
+        98.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1935586",
+      "sku": "case-zol-1935586",
+      "style": "glass",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        450.0,
+        210.0,
+        465.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        232.0,
+        465.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1948010",
+      "sku": "case-zol-1948010",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "mesh_round",
+      "dimensions_mm": [
+        452.0,
+        210.0,
+        468.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        234.0,
+        468.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1949786",
+      "sku": "case-zol-1949786",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        410.0,
+        202.0,
+        438.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -101.0
+      ],
+      "bbox_max_mm": [
+        192.0,
+        438.0,
+        101.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1980881",
+      "sku": "case-zol-1980881",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        375.0,
+        185.0,
+        390.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -95.4
+      ],
+      "bbox_max_mm": [
+        157.0,
+        390.0,
+        92.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        -2.9,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1235067",
+      "sku": "case-zol-1235067",
+      "style": "solid",
+      "color": "black",
+      "front_kind": "solid_flat",
+      "dimensions_mm": [
+        448.0,
+        206.0,
+        462.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -103.0
+      ],
+      "bbox_max_mm": [
+        230.0,
+        462.0,
+        103.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1268457",
+      "sku": "case-zol-1268457",
+      "style": "glass",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        200.0,
+        435.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -100.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        435.0,
+        100.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1389598",
+      "sku": "case-zol-1389598",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        452.0,
+        210.0,
+        468.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        234.0,
+        468.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2109051",
+      "sku": "case-zol-2109051",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        408.0,
+        202.0,
+        438.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -101.0
+      ],
+      "bbox_max_mm": [
+        190.0,
+        438.0,
+        101.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1950085",
+      "sku": "case-zol-1950085",
+      "style": "aquarium",
+      "color": "pink",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        200.0,
+        440.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -100.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        440.0,
+        100.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2125241",
+      "sku": "case-zol-2125241",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        415.0,
+        210.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        197.0,
+        445.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1999756",
+      "sku": "case-zol-1999756",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        468.0,
+        215.0,
+        490.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -107.5
+      ],
+      "bbox_max_mm": [
+        250.0,
+        490.0,
+        107.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2125072",
+      "sku": "case-zol-2125072",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        202.0,
+        438.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -101.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        438.0,
+        101.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2166582",
+      "sku": "case-zol-2166582",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        420.0,
+        212.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -106.0
+      ],
+      "bbox_max_mm": [
+        202.0,
+        445.0,
+        106.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2161177",
+      "sku": "case-zol-2161177",
+      "style": "glass",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        450.0,
+        212.0,
+        470.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -106.0
+      ],
+      "bbox_max_mm": [
+        232.0,
+        470.0,
+        106.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2136119",
+      "sku": "case-zol-2136119",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        200.0,
+        435.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -100.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        435.0,
+        100.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1841482",
+      "sku": "case-zol-1841482",
+      "style": "aquarium",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        410.0,
+        210.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        192.0,
+        445.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1490098",
+      "sku": "case-zol-1490098",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        200.0,
+        438.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -100.0
+      ],
+      "bbox_max_mm": [
+        187.0,
+        438.0,
+        100.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1435136",
+      "sku": "case-zol-1435136",
+      "style": "glass",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        410.0,
+        210.0,
+        442.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        192.0,
+        442.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1277799",
+      "sku": "case-zol-1277799",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        468.0,
+        212.0,
+        486.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -106.0
+      ],
+      "bbox_max_mm": [
+        250.0,
+        486.0,
+        106.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1935497",
+      "sku": "case-zol-1935497",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        405.0,
+        205.0,
+        442.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -102.5
+      ],
+      "bbox_max_mm": [
+        187.0,
+        442.0,
+        102.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1099796",
+      "sku": "case-zol-1099796",
+      "style": "solid",
+      "color": "black",
+      "front_kind": "solid_acoustic",
+      "dimensions_mm": [
+        462.0,
+        210.0,
+        480.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        244.0,
+        480.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2180707",
+      "sku": "case-zol-2180707",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        472.0,
+        216.0,
+        488.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -108.0
+      ],
+      "bbox_max_mm": [
+        254.0,
+        488.0,
+        108.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2115692",
+      "sku": "case-zol-2115692",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        415.0,
+        210.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        197.0,
+        445.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1947816",
+      "sku": "case-zol-1947816",
+      "style": "aquarium",
+      "color": "panda",
+      "front_kind": "",
+      "dimensions_mm": [
+        410.0,
+        210.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -105.0
+      ],
+      "bbox_max_mm": [
+        192.0,
+        445.0,
+        105.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z377901",
+      "sku": "case-zol-377901",
+      "style": "aluminum",
+      "color": "silver",
+      "front_kind": "",
+      "dimensions_mm": [
+        398.0,
+        205.0,
+        430.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -102.5
+      ],
+      "bbox_max_mm": [
+        180.0,
+        430.0,
+        102.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1948017",
+      "sku": "case-zol-1948017",
+      "style": "solid",
+      "color": "white",
+      "front_kind": "solid_flat",
+      "dimensions_mm": [
+        405.0,
+        205.0,
+        438.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -102.5
+      ],
+      "bbox_max_mm": [
+        187.0,
+        438.0,
+        102.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1373371",
+      "sku": "case-zol-1373371",
+      "style": "solid",
+      "color": "black",
+      "front_kind": "solid_acoustic",
+      "dimensions_mm": [
+        500.0,
+        225.0,
+        540.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -112.5
+      ],
+      "bbox_max_mm": [
+        282.0,
+        540.0,
+        112.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2118284",
+      "sku": "case-zol-2118284",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        455.0,
+        215.0,
+        485.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -107.5
+      ],
+      "bbox_max_mm": [
+        237.0,
+        485.0,
+        107.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2166289",
+      "sku": "case-zol-2166289",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        415.0,
+        205.0,
+        440.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -102.5
+      ],
+      "bbox_max_mm": [
+        197.0,
+        440.0,
+        102.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1981741",
+      "sku": "case-zol-1981741",
+      "style": "curved",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        420.0,
+        212.0,
+        445.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -106.0
+      ],
+      "bbox_max_mm": [
+        202.0,
+        445.0,
+        106.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2090335",
+      "sku": "case-zol-2090335",
+      "style": "aquarium",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        465.0,
+        215.0,
+        486.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -107.5
+      ],
+      "bbox_max_mm": [
+        247.0,
+        486.0,
+        107.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1955915",
+      "sku": "case-zol-1955915",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        468.0,
+        220.0,
+        490.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        250.0,
+        490.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1955966",
+      "sku": "case-zol-1955966",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "mesh_round",
+      "dimensions_mm": [
+        480.0,
+        220.0,
+        495.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        262.0,
+        495.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2150533",
+      "sku": "case-zol-2150533",
+      "style": "aquarium",
+      "color": "gray",
+      "front_kind": "",
+      "dimensions_mm": [
+        460.0,
+        230.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -115.0
+      ],
+      "bbox_max_mm": [
+        242.0,
+        500.0,
+        115.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2180704",
+      "sku": "case-zol-2180704",
+      "style": "curved",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        485.0,
+        220.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        267.0,
+        500.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2180705",
+      "sku": "case-zol-2180705",
+      "style": "curved",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        485.0,
+        220.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        267.0,
+        500.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2172438",
+      "sku": "case-zol-2172438",
+      "style": "glass",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        485.0,
+        220.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        267.0,
+        500.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1313096",
+      "sku": "case-zol-1313096",
+      "style": "mesh",
+      "color": "black",
+      "front_kind": "",
+      "dimensions_mm": [
+        466.0,
+        216.0,
+        484.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -108.0
+      ],
+      "bbox_max_mm": [
+        248.0,
+        484.0,
+        108.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2131234",
+      "sku": "case-zol-2131234",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "mesh_woodframe",
+      "dimensions_mm": [
+        482.0,
+        220.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -110.0
+      ],
+      "bbox_max_mm": [
+        264.0,
+        500.0,
+        110.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z1432961",
+      "sku": "case-zol-1432961",
+      "style": "aquarium",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        476.0,
+        232.0,
+        492.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -116.0
+      ],
+      "bbox_max_mm": [
+        258.0,
+        492.0,
+        116.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2173465",
+      "sku": "case-zol-2173465",
+      "style": "mesh",
+      "color": "white",
+      "front_kind": "mesh_round",
+      "dimensions_mm": [
+        520.0,
+        235.0,
+        560.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -117.5
+      ],
+      "bbox_max_mm": [
+        302.0,
+        560.0,
+        117.5
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    },
+    {
+      "key": "z2170761",
+      "sku": "case-zol-2170761",
+      "style": "curved",
+      "color": "white",
+      "front_kind": "",
+      "dimensions_mm": [
+        478.0,
+        230.0,
+        500.0
+      ],
+      "bbox_min_mm": [
+        -218.18,
+        0.0,
+        -115.0
+      ],
+      "bbox_max_mm": [
+        260.0,
+        500.0,
+        115.0
+      ],
+      "deviation_mm": [
+        -0.18,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bbox_ok_within_5mm": true
+    }
+  ]
+}

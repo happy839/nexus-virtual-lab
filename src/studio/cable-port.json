@@ -1,0 +1,28 @@
+{
+  "centerMm": [-34, 58],
+  "halfOpeningMm": [22, 13],
+  "defaultHeightMm": 124,
+  "boardTray": {
+    "centerMm": 57,
+    "northXlCenterMm": 54,
+    "halfWidthMm": 12,
+    "roofMarginsMm": [189, 109],
+    "surfaceMm": -93,
+    "minSurfaceInsetMm": 10.8,
+    "northXlSurfaceMm": -101.5
+  },
+  "caseHeightsMm": {
+    "case-fd-north-xl": 119,
+    "case-zol-1999756": 108,
+    "case-zol-2180707": 106,
+    "case-zol-2090335": 104,
+    "case-zol-1955915": 108,
+    "case-zol-2150533": 118,
+    "case-zol-2180704": 118,
+    "case-zol-2180705": 118,
+    "case-zol-2172438": 118,
+    "case-zol-1313096": 102,
+    "case-zol-1432961": 110,
+    "case-zol-2170761": 118
+  }
+}

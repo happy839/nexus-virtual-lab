@@ -1,22 +1,22 @@
+import {boardLayout} from './boardLayout'
+import InstalledBoard from './InstalledBoard'
 import { useEffect, useMemo, useRef } from 'react'
 import { useFrame, useThree } from '@react-three/fiber'
 import * as THREE from 'three'
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
 import { hardwareIndex } from '../../data/hardwareCatalog'
-import { imageFor } from '../../data/hardwareImages'
+import {Harness} from './Detail'
 import {
   AirCooler,
   AioCooler,
   CaseShell,
   Cpu,
-  EmptySlot,
   FrontFans,
   GlassPanel,
   Gpu,
   Hdd,
   InvalidHalo,
   M2Ssd,
-  Motherboard,
   Psu,
   Ram,
   RearFan,
@@ -27,7 +27,7 @@ import {
 import { buildRig } from './silhouette'
 
 /* 环境反射：让玻璃和金属有真实高光 */
-function StudioEnvironment() {
+export function StudioEnvironment({strength=.55}) {
   const gl = useThree((state) => state.gl)
   const scene = useThree((state) => state.scene)
 
@@ -37,13 +37,14 @@ function StudioEnvironment() {
     const target = pmrem.fromScene(room, 0.03)
     scene.environment = target.texture
     // 环境反射要够强才能看出金属材质，但金属 metalness 已压到 0.2 左右，不会整片反白
-    scene.environmentIntensity = 0.55
+    scene.environmentIntensity = strength
+    room.dispose()
     return () => {
       target.dispose()
       pmrem.dispose()
       scene.environment = null
     }
-  }, [gl, scene])
+  }, [gl, scene,strength])
 
   return null
 }
@@ -63,7 +64,7 @@ function RgbDriver({ simulating }) {
       // 氛围灯只做「补色」，不能盖过材质本色：饱和度和强度都要压下来
       color.setHSL(rgbState.hue, 0.62, 0.52)
       innerLight.current.color.copy(color)
-      innerLight.current.intensity = simulating ? 9 : 6
+      innerLight.current.intensity = rgbState.enabled ? (simulating ? 2.2 : 1) : 0
     }
   })
 
@@ -77,11 +78,9 @@ function RgbDriver({ simulating }) {
         decay={2}
       />
       {/* 机箱内部的中性补光：让硬件的真实颜色和结构能被看清，而不是一片黑或一片紫 */}
-      <pointLight position={[0.05, 3.5, 0.55]} intensity={4.6} distance={5.6} decay={2} color="#ffffff" />
-      <pointLight position={[0, 1.5, 0.7]} intensity={3.0} distance={4.6} decay={2} color="#e6f2ff" />
-      <pointLight position={[-0.9, 2.2, 0.5]} intensity={2.2} distance={3.8} decay={2} color="#fff2e0" />
-      <pointLight position={[-1.3, 1.5, 0.5]} intensity={1.6} distance={4} color="#63d7cf" />
-      <pointLight position={[1.2, 3.6, 0.6]} intensity={1.4} distance={4} color="#ffd9b0" />
+      <pointLight position={[0.05, 3.5, 0.55]} intensity={1.48} distance={5.6} decay={2} color="#ffffff" />
+      <pointLight position={[0, 1.5, 0.7]} intensity={1.2} distance={4.6} decay={2} color="#e6f2ff" />
+      <pointLight position={[-0.9, 2.2, 0.5]} intensity={1.1} distance={3.8} decay={2} color="#cdd9ee" />
     </>
   )
 }
@@ -90,22 +89,23 @@ function RgbDriver({ simulating }) {
 function StudioLights({ simulating }) {
   return (
     <>
-      <ambientLight intensity={0.34} />
+      <pointLight position={[1.54,3.78,.13]} color="#a5ddff" intensity={2.8} distance={4.1} />
+      <ambientLight intensity={0.19} />
       <hemisphereLight color="#cfe6ee" groundColor="#0a1015" intensity={0.38} />
       <directionalLight
         castShadow
-        position={[7.5, 10.5, 8]}
-        intensity={1.7}
-        color="#fff3e0"
+        position={[-3, 5, 9]}
+        intensity={2.65}
+        color="#edf5ff"
         shadow-mapSize-width={2048}
         shadow-mapSize-height={2048}
         shadow-camera-left={-8}
         shadow-camera-right={8}
         shadow-camera-top={8}
         shadow-camera-bottom={-8}
-        shadow-bias={-0.0008}
+        shadow-bias={-0.00015} shadow-normalBias={.006}
       />
-      <directionalLight position={[-9, 6, -7]} intensity={1.25} color="#86dcff" />
+      <directionalLight position={[-9, 6, -7]} intensity={1.25} color="#d8e8ff" />
       <directionalLight position={[2, 3, -9]} intensity={0.9} color="#ffd9a8" />
       <spotLight
         position={[1, 9.5, 5]}
@@ -115,8 +115,6 @@ function StudioLights({ simulating }) {
         distance={30}
         color="#ffffff"
       />
-      <pointLight position={[-4.5, 1.6, 3.4]} intensity={10} distance={12} color="#4fd7d0" />
-      <pointLight position={[4.5, 3.4, -2.6]} intensity={7} distance={11} color="#f2b45d" />
     </>
   )
 }
@@ -278,20 +276,16 @@ function Peripherals({ selection, rig }) {
  * ------------------------------------------------------------------ */
 export function PcBuild({
   pcSelection = {},
-  dragType,
   invalidType,
   simulating,
   report,
+  glass,
   explode = 0,
   trailing = null,
 }) {
   const has = (type) => Boolean(pcSelection[type])
   const invalid = (type) => invalidType === type
 
-  const coolerItem = useMemo(
-    () => (pcSelection.Cooler ? hardwareIndex.pc.get(pcSelection.Cooler) : null),
-    [pcSelection.Cooler],
-  )
 
   /*
    * 每个已选型号解析出一组几何特征（卡长、板型、机箱三围、马甲高度……），
@@ -302,24 +296,25 @@ export function PcBuild({
     [pcSelection],
   )
 
+  const layout = useMemo(()=>boardLayout(rig.Motherboard,rig.GPU),[rig])
+  const [cx,cy]=layout.at(layout.cpu), [rx,ry]=layout.at(layout.ram), [gx,gy,gz]=layout.gpuCenter
   const isAio = rig.Cooler?.isAio ?? false
+  const gpuName = hardwareIndex.pc.get(pcSelection.GPU)?.name ?? "GPU"
+  const plate = gpuName.match(/(?:RTX|GTX|RX|ARC)\s*\w+(?:\s+(?:Ti|SUPER|XTX|XT))?/i)?.[0] ?? gpuName
 
   return (
     <group>
-      <StudioEnvironment />
+      <StudioEnvironment strength={.54} />
       <StudioLights simulating={simulating} />
       <Desk />
       <RgbDriver simulating={simulating} />
 
       {/* ---------- 机箱结构（三围由型号决定） ---------- */}
       <Shifted base={[0, 0, 0]} shift={[0, 0, 0]} explode={explode}>
-        <CaseShell offset={0} profile={rig.Case} />
+        <CaseShell board={rig.Motherboard} offset={0} profile={rig.Case} />
       </Shifted>
 
-      {/* 玻璃侧板：拆解时向观察者方向拉开 */}
-      <Shifted base={[0, 0, 0]} shift={[-2.05, 0.35, 1.35]} explode={explode}>
-        <GlassPanel profile={rig.Case} />
-      </Shifted>
+      {glass && explode===0 && <GlassPanel profile={rig.Case}/>}
 
       {/* 前置进风风扇：向前抽出 */}
       <Shifted base={[0, 0, 0]} shift={[1.5, 0, 0]} explode={explode}>
@@ -327,42 +322,26 @@ export function PcBuild({
       </Shifted>
 
       {/* ---------- 主板层 ---------- */}
-      <Shifted base={[-0.45, 2.7, -1.0]} shift={[0, 0, 0.35]} explode={explode}>
-        <Motherboard
-          offset={0}
-          image={imageFor(pcSelection.Motherboard)}
-          profile={rig.Motherboard}
-        />
-        {!has('CPU') && (
-          <EmptySlot position={[-0.54, 0.42, 0.1]} size={[0.44, 0.44, 0.1]} color="#f2b45d" />
-        )}
-        {has('CPU') && <Cpu position={[-0.54, 0.42, 0.075]} profile={rig.CPU} />}
-        {!has('Memory') && (
-          <EmptySlot position={[0.7, 0.42, 0.14]} size={[0.5, 1.36, 0.1]} color="#7ba7ff" />
-        )}
-        {!has('SSD') && (
-          <EmptySlot position={[0.28, -1.08, 0.09]} size={[1.1, 0.12, 0.06]} color="#61d0ff" />
-        )}
-        {has('SSD') &&
-          (rig.SSD?.isM2 ?? true ? (
-            <M2Ssd offset={0} image={imageFor(pcSelection.SSD)} profile={rig.SSD} />
-          ) : (
-            <SataSsd offset={0} image={imageFor(pcSelection.SSD)} profile={rig.SSD} />
-          ))}
-        {invalid('CPU') && <InvalidHalo position={[-0.54, 0.42, 0.1]} size={[0.5, 0.5, 0.16]} />}
-        {invalid('Memory') && <InvalidHalo position={[0.7, 0.42, 0.1]} size={[0.6, 1.4, 0.2]} />}
+      <Shifted base={[0,0,0]} shift={[0, 0, 0.35]} explode={explode}>
+        {["Motherboard","CPU","GPU","Memory","SSD","Cooler"].some(has) && <InstalledBoard layout={layout} model={hardwareIndex.pc.get(pcSelection.Motherboard)?.name} /> }
+        {has('CPU') && <Cpu position={layout.at(layout.cpu,.068)} profile={rig.CPU} />}
+        {has("SSD") && rig.SSD?.isM2!==false && <M2Ssd profile={rig.SSD} position={layout.at(layout.drive,.062)}/>}
+        {invalid('CPU') && <InvalidHalo position={layout.at(layout.cpu,.1)} size={[0.5, 0.5, 0.16]} />}
+        {invalid('Memory') && <InvalidHalo position={[rx+.18,ry,-.78]} size={[0.6, 1.4, 0.2]} />}
       </Shifted>
 
+      {has("SSD") && rig.SSD?.isM2===false && <Shifted shift={[.8,.1,1.3]} explode={explode}><SataSsd profile={rig.SSD}/></Shifted>}
+      {has("PSU") && explode===0 && <Harness rig={rig} selection={pcSelection}/>}
       {/* 内存：插几条由套装规格决定（单条 / 双条隔槽 / 四条全插） */}
       {has('Memory') && (
-        <Shifted base={[0, 0, 0]} shift={[0, 0.12, 0.95]} explode={explode}>
-          <Ram offset={0} image={imageFor(pcSelection.Memory)} profile={rig.Memory} />
+        <Shifted base={[rx-.05,ry-3.12,0]} shift={[0, 0.12, 0.95]} explode={explode}>
+          <Ram offset={0} profile={layout.n===2?{...rig.Memory,slots:rig.Memory.slots.slice(0,2).map((_,i)=>i)}:rig.Memory} />
         </Shifted>
       )}
 
       {/* 散热器：下压式 / 单塔 / 双塔 / 一体水冷，四种结构 */}
       {has('Cooler') && (
-        <Shifted base={[0, 0, 0]} shift={[0, 0.35, 1.75]} explode={explode}>
+        <Shifted base={[cx+.99,cy-(isAio?3.16:3.12),0]} shift={[0, 0.35, 1.75]} explode={explode}>
           {isAio ? (
             <AioCooler
               profile={rig.Cooler}
@@ -370,41 +349,34 @@ export function PcBuild({
               caseHeight={rig.Case?.height ?? 4.6}
             />
           ) : (
-            <AirCooler position={[-0.99, 3.62, -0.72]} profile={rig.Cooler} offset={0} />
+            <group position={[-.99,3.12,-.78]} rotation={[Math.PI/2,Math.PI/2,0]}>
+              <AirCooler position={[0,.52,0]} profile={rig.Cooler} offset={0}/>
+            </group>
           )}
         </Shifted>
-      )}
-      {!has('Cooler') && (
-        <EmptySlot position={[-0.99, 3.75, -0.5]} size={[1.0, 1.1, 0.9]} color="#8fe4da" />
       )}
 
       {/* 显卡：卡长 / 槽厚 / 风扇数 / 造型全部来自型号 */}
       {has('GPU') ? (
-        <Shifted base={[0, 0, 0]} shift={[0, -0.15, 1.3]} explode={explode}>
-          <Gpu offset={0} image={imageFor(pcSelection.GPU)} profile={rig.GPU} />
+        <Shifted base={[gx+.6,gy-2.16,gz+.42]} shift={[0, -0.15, 1.3]} explode={explode}>
+          <Gpu offset={0} model={plate} profile={rig.GPU} />
         </Shifted>
-      ) : (
-        <EmptySlot position={[-0.6, 2.14, -0.42]} size={[2.8, 0.56, 1.1]} color="#b7db78" />
-      )}
-      {invalid('GPU') && <InvalidHalo position={[-0.6, 2.14, -0.42]} size={[2.9, 0.6, 1.15]} />}
+      ) : null}
+      {invalid('GPU') && <InvalidHalo position={layout.gpuCenter} size={[2.9, 0.6, 1.15]} />}
 
       {/* 机械硬盘 */}
       {has('HDD') ? (
-        <Shifted base={[0, 0, 0]} shift={[0.7, 0.05, 0.9]} explode={explode}>
-          <Hdd offset={0} image={imageFor(pcSelection.HDD)} profile={rig.HDD} />
+        <Shifted base={[0, 0, 0]} shift={[.4,.15,1.18]} explode={explode}>
+          <Hdd offset={0} profile={rig.HDD} />
         </Shifted>
-      ) : (
-        <EmptySlot position={[1.35, 0.44, 0]} size={[1.4, 0.28, 1.0]} color="#8294a2" />
-      )}
+      ) : null}
 
       {/* 电源：长度 / 模组化 / 网罩工艺来自型号 */}
       {has('PSU') ? (
-        <Shifted base={[0, 0, 0]} shift={[-1.5, -0.05, 0]} explode={explode}>
-          <Psu offset={0} image={imageFor(pcSelection.PSU)} profile={rig.PSU} />
+        <Shifted base={[0, 0, 0]} shift={[-.78,.11,.82]} explode={explode}>
+          <Psu offset={0} profile={rig.PSU} />
         </Shifted>
-      ) : (
-        <EmptySlot position={[-1.28, 0.5, 0]} size={[1.7, 0.86, 1.6]} color="#f08a5d" />
-      )}
+      ) : null}
       {invalid('PSU') && <InvalidHalo position={[-1.28, 0.5, 0]} size={[1.72, 0.88, 1.62]} />}
 
       {/* 后置排风 */}

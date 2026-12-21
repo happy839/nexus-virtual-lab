@@ -4,6 +4,432 @@
   "name": "NEXUS PC 八件套与外围设备硬件库",
   "items": [
     {
+      "id": "case-fd-north",
+      "name": "Fractal Design North Charcoal Black",
+      "type": "Case",
+      "spec": "ATX · 显卡 ≤ 355 mm · 风冷 ≤ 145 mm · 顶部冷排 ≤ 240 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 355,
+        "maxCoolerHeight": 145,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔",
+        "topRadiators": [
+          120,
+          240
+        ],
+        "dimensions": [
+          447,
+          215,
+          469
+        ],
+        "front": "walnut",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": false
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 2 × 140 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/north-series/north/north-charcoal-black/",
+      "price": null
+    },
+    {
+      "id": "case-fd-north-xl",
+      "name": "Fractal Design North XL Charcoal Black Mesh",
+      "type": "Case",
+      "spec": "E-ATX · 显卡 ≤ 413 mm · 风冷 ≤ 185 mm · 顶部冷排 ≤ 360 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 413,
+        "maxCoolerHeight": 185,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "全塔",
+        "topRadiators": [
+          120,
+          140,
+          240,
+          280,
+          360
+        ],
+        "dimensions": [
+          503,
+          240,
+          509
+        ],
+        "front": "walnut",
+        "fanSize": 140,
+        "frontFans": 3,
+        "rearFan": false
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 3 × 140 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/north-series/north-xl/north-xl-charcoal-black-mesh/",
+      "price": null
+    },
+    {
+      "id": "case-fd-meshify-2-compact",
+      "name": "Fractal Design Meshify 2 Compact Black Dark TG",
+      "type": "Case",
+      "spec": "ATX · 显卡 ≤ 341 mm · 风冷 ≤ 169 mm · 顶部冷排 ≤ 240 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 341,
+        "maxCoolerHeight": 169,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔",
+        "topRadiators": [
+          120,
+          240
+        ],
+        "dimensions": [
+          424,
+          210,
+          475
+        ],
+        "front": "facet",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 2 × 140 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/meshify-series/meshify-2-compact/meshify-2-compact-black-dark-tg/",
+      "price": null
+    },
+    {
+      "id": "case-fd-pop-air",
+      "name": "Fractal Design Pop Air RGB Black TG Clear Tint",
+      "type": "Case",
+      "spec": "ATX · 显卡 ≤ 405 mm · 风冷 ≤ 170 mm · 顶部冷排 ≤ 240 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 405,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 7,
+        "caseSize": "中塔",
+        "topRadiators": [
+          120,
+          240
+        ],
+        "dimensions": [
+          473.5,
+          215,
+          454
+        ],
+        "front": "pop",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 2 × 120 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-air/pop-air-rgb-black-tg-clear-tint/",
+      "price": null
+    },
+    {
+      "id": "case-fd-pop-mini-air",
+      "name": "Fractal Design Pop Mini Air RGB Black TG Clear Tint",
+      "type": "Case",
+      "spec": "Micro-ATX · 显卡 ≤ 365 mm · 风冷 ≤ 170 mm · 顶部冷排 ≤ 240 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 365,
+        "maxCoolerHeight": 170,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 4,
+        "caseSize": "紧凑型",
+        "topRadiators": [
+          120,
+          240
+        ],
+        "dimensions": [
+          432,
+          215,
+          393
+        ],
+        "front": "pop",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 2 × 120 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-mini-air/pop-mini-air-rgb-black-tg-clear-tint/",
+      "price": null
+    },
+    {
+      "id": "case-fd-pop-xl-air",
+      "name": "Fractal Design Pop XL Air RGB Black TG Clear Tint",
+      "type": "Case",
+      "spec": "E-ATX · 显卡 ≤ 455 mm · 风冷 ≤ 185 mm · 顶部冷排 ≤ 280 mm",
+      "power": 0,
+      "compatible": {
+        "formFactor": [
+          "E-ATX",
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 455,
+        "maxCoolerHeight": 185,
+        "psuStandard": [
+          "ATX"
+        ],
+        "pcieSlots": 8,
+        "caseSize": "全塔",
+        "topRadiators": [
+          120,
+          140,
+          240,
+          280
+        ],
+        "dimensions": [
+          522.0,
+          230.0,
+          520.0
+        ],
+        "front": "pop",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
+      },
+      "benchmark": [
+        0,
+        0,
+        0
+      ],
+      "desc": "前置风扇 3 × 120 mm。按预装风扇及顶部冷排配置校验。",
+      "source": "https://www.fractal-design.com/products/cases/pop-series/pop-xl-air/pop-xl-air-rgb-black-tg-clear-tint/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-kc3000-512",
+      "name": "Kingston KC3000 512GB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 7000/3900 MB/s",
+      "power": 5,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 512,
+        "read": 7000,
+        "write": 3900
+      },
+      "benchmark": [
+        81,
+        74,
+        78
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-kc3000-1024",
+      "name": "Kingston KC3000 1024GB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 7000/6000 MB/s",
+      "power": 7,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 1024,
+        "read": 7000,
+        "write": 6000
+      },
+      "benchmark": [
+        81,
+        74,
+        78
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-kc3000-2048",
+      "name": "Kingston KC3000 2048GB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 7000/7000 MB/s",
+      "power": 10,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 2048,
+        "read": 7000,
+        "write": 7000
+      },
+      "benchmark": [
+        81,
+        74,
+        78
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-kc3000-4096",
+      "name": "Kingston KC3000 4096GB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 7000/7000 MB/s",
+      "power": 11,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 4096,
+        "read": 7000,
+        "write": 7000
+      },
+      "benchmark": [
+        81,
+        74,
+        78
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/kc3000-nvme-m2-solid-state-drive/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-nv3-500",
+      "name": "Kingston NV3 500GB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 5000/3000 MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 500,
+        "read": 5000,
+        "write": 3000
+      },
+      "benchmark": [
+        58,
+        53,
+        56
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-nv3-1000",
+      "name": "Kingston NV3 1TB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 6000/4000 MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 1000,
+        "read": 6000,
+        "write": 4000
+      },
+      "benchmark": [
+        70,
+        64,
+        67
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-nv3-2000",
+      "name": "Kingston NV3 2TB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 6000/5000 MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 2000,
+        "read": 6000,
+        "write": 5000
+      },
+      "benchmark": [
+        70,
+        64,
+        67
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd/",
+      "price": null
+    },
+    {
+      "id": "ssd-kst-nv3-4000",
+      "name": "Kingston NV3 4TB",
+      "type": "SSD",
+      "spec": "M.2 2280 · PCIe 4.0 ×4 · 读/写 6000/5000 MB/s",
+      "power": 6,
+      "compatible": {
+        "interface": "M.2 NVMe",
+        "capacity": 4000,
+        "read": 6000,
+        "write": 5000
+      },
+      "benchmark": [
+        70,
+        64,
+        67
+      ],
+      "desc": "顺序读写为标称上限，功耗和评分为教学估计。",
+      "source": "https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd/",
+      "price": null
+    },
+    {
       "id": "cpu-i5-14400f",
       "name": "Intel Core i5-14400F",
       "type": "CPU",
@@ -508,12 +934,12 @@
       "id": "ssd-990evo-2t",
       "name": "Samsung 990 EVO 2TB",
       "type": "SSD",
-      "spec": "2TB · PCIe 5.0 x2 · 7250MB/s",
+      "spec": "2TB · PCIe 4.0 x4 / 5.0 x2 · 5000MB/s",
       "power": 7,
       "compatible": {
         "interface": "M.2 NVMe",
         "capacity": 2000,
-        "read": 7250
+        "read": 5000
       },
       "benchmark": [
         71,
@@ -3962,7 +4388,7 @@
     },
     {
       "id": "mb-h610m-d4",
-      "name": "华擎 H610M-HDV/M.2 D4",
+      "name": "华擎 H610M-HDV/M.2",
       "type": "Motherboard",
       "spec": "Micro-ATX · H610 · DDR4 · 2 DIMM",
       "power": 30,
@@ -4050,15 +4476,15 @@
     },
     {
       "id": "mb-b760m-d4",
-      "name": "技嘉 B760M GAMING D4",
+      "name": "技嘉 B760M GAMING DDR4",
       "type": "Motherboard",
-      "spec": "Micro-ATX · B760 · DDR4 · 4 DIMM",
+      "spec": "Micro-ATX · B760 · DDR4 · 2 DIMM",
       "power": 30,
       "compatible": {
         "socket": "LGA1700",
         "memoryType": "DDR4",
-        "memorySlots": 4,
-        "maxMemory": 128,
+        "memorySlots": 2,
+        "maxMemory": 64,
         "formFactor": "Micro-ATX",
         "pcieSlots": 2
       },
@@ -4067,7 +4493,7 @@
         10,
         10
       ],
-      "desc": "B760 芯片组，Micro-ATX 版型，支持 DDR4 内存，4 条插槽最高 128GB。",
+      "desc": "B760 芯片组，Micro-ATX 版型，支持 DDR4 内存，2 条插槽最高 64GB。",
       "price": 1049
     },
     {
@@ -4424,7 +4850,7 @@
     },
     {
       "id": "mb-b840m",
-      "name": "华擎 B840M-HDV",
+      "name": "华擎 B840M-HVS",
       "type": "Motherboard",
       "spec": "Micro-ATX · B840 · DDR5 · 2 DIMM",
       "power": 30,
@@ -4432,21 +4858,21 @@
         "socket": "AM5",
         "memoryType": "DDR5",
         "memorySlots": 2,
-        "maxMemory": 96,
+        "maxMemory": 128,
         "formFactor": "Micro-ATX",
-        "pcieSlots": 2
+        "pcieSlots": 3
       },
       "benchmark": [
         8,
         8,
         8
       ],
-      "desc": "B840 芯片组，Micro-ATX 版型，支持 DDR5 内存，2 条插槽最高 96GB。",
+      "desc": "B840 芯片组，Micro-ATX 版型，支持 DDR5 内存，2 条插槽最高 128GB。",
       "price": 600
     },
     {
       "id": "mb-b850m",
-      "name": "七彩虹 BATTLE-AX B850M-PLUS WIFI7",
+      "name": "七彩虹 BATTLE-AX B850M-PLUS S WIFI7 V14",
       "type": "Motherboard",
       "spec": "Micro-ATX · B850 · DDR5 · 4 DIMM",
       "power": 30,
@@ -4456,7 +4882,7 @@
         "memorySlots": 4,
         "maxMemory": 192,
         "formFactor": "Micro-ATX",
-        "pcieSlots": 3
+        "pcieSlots": 2
       },
       "benchmark": [
         12,
@@ -4468,7 +4894,7 @@
     },
     {
       "id": "mb-b850-atx",
-      "name": "技嘉 B850 AORUS ELITE WIFI6E",
+      "name": "技嘉 B850 AORUS ELITE WIFI7",
       "type": "Motherboard",
       "spec": "ATX · B850 · DDR5 · 4 DIMM",
       "power": 32,
@@ -4476,16 +4902,16 @@
         "socket": "AM5",
         "memoryType": "DDR5",
         "memorySlots": 4,
-        "maxMemory": 192,
+        "maxMemory": 256,
         "formFactor": "ATX",
-        "pcieSlots": 4
+        "pcieSlots": 3
       },
       "benchmark": [
         12,
         12,
         12
       ],
-      "desc": "B850 芯片组，ATX 版型，支持 DDR5 内存，4 条插槽最高 192GB。",
+      "desc": "B850 芯片组，ATX 版型，支持 DDR5 内存，4 条插槽最高 256GB。",
       "price": 1949
     },
     {
@@ -8385,7 +8811,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          200.0,
+          435.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8413,7 +8848,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          410.0,
+          205.0,
+          440.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8441,7 +8885,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          400.0,
+          196.0,
+          430.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8470,7 +8923,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          450.0,
+          210.0,
+          465.0
+        ],
+        "front": "glass",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8499,7 +8961,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          452.0,
+          210.0,
+          468.0
+        ],
+        "front": "mesh",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8527,7 +8998,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          410.0,
+          202.0,
+          438.0
+        ],
+        "front": "glass",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8554,7 +9034,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "迷你"
+        "caseSize": "迷你",
+        "dimensions": [
+          375.0,
+          185.0,
+          390.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 1,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8583,7 +9072,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          448.0,
+          206.0,
+          462.0
+        ],
+        "front": "solid",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8611,7 +9109,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          200.0,
+          435.0
+        ],
+        "front": "glass",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8640,7 +9147,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          452.0,
+          210.0,
+          468.0
+        ],
+        "front": "mesh",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8668,7 +9184,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          408.0,
+          202.0,
+          438.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8696,7 +9221,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          200.0,
+          440.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8724,7 +9258,16 @@
           "SFX"
         ],
         "pcieSlots": 5,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          415.0,
+          210.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8753,7 +9296,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          468.0,
+          215.0,
+          490.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8781,7 +9333,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          202.0,
+          438.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8809,7 +9370,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          420.0,
+          212.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8838,7 +9408,16 @@
           "SFX"
         ],
         "pcieSlots": 5,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          450.0,
+          212.0,
+          470.0
+        ],
+        "front": "glass",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8866,7 +9445,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          200.0,
+          435.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8894,7 +9482,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          410.0,
+          210.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8922,7 +9519,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          200.0,
+          438.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8950,7 +9556,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          410.0,
+          210.0,
+          442.0
+        ],
+        "front": "glass",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -8979,7 +9594,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          468.0,
+          212.0,
+          486.0
+        ],
+        "front": "solid",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9007,7 +9631,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          205.0,
+          442.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9036,7 +9669,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          462.0,
+          210.0,
+          480.0
+        ],
+        "front": "solid",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9065,7 +9707,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          472.0,
+          216.0,
+          488.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9093,7 +9744,16 @@
           "SFX"
         ],
         "pcieSlots": 5,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          415.0,
+          210.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9121,7 +9781,16 @@
           "SFX"
         ],
         "pcieSlots": 5,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          410.0,
+          210.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9149,7 +9818,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          398.0,
+          205.0,
+          430.0
+        ],
+        "front": "aluminum",
+        "fanSize": 120,
+        "frontFans": 1,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9177,7 +9855,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          405.0,
+          205.0,
+          438.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9207,7 +9894,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "全塔"
+        "caseSize": "全塔",
+        "dimensions": [
+          500.0,
+          225.0,
+          540.0
+        ],
+        "front": "solid",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9236,7 +9932,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          455.0,
+          215.0,
+          485.0
+        ],
+        "front": "aquarium",
+        "fanSize": 140,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9264,7 +9969,16 @@
           "SFX"
         ],
         "pcieSlots": 3,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          415.0,
+          205.0,
+          440.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9292,7 +10006,16 @@
           "SFX"
         ],
         "pcieSlots": 4,
-        "caseSize": "紧凑型"
+        "caseSize": "紧凑型",
+        "dimensions": [
+          420.0,
+          212.0,
+          445.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9321,7 +10044,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          465.0,
+          215.0,
+          486.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9350,7 +10082,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          468.0,
+          220.0,
+          490.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9379,7 +10120,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          480.0,
+          220.0,
+          495.0
+        ],
+        "front": "mesh",
+        "fanSize": 160,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9408,7 +10158,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          460.0,
+          230.0,
+          500.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9437,7 +10196,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          485.0,
+          220.0,
+          500.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9466,7 +10234,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          485.0,
+          220.0,
+          500.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9495,7 +10272,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          485.0,
+          220.0,
+          500.0
+        ],
+        "front": "glass",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9525,7 +10311,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          466.0,
+          216.0,
+          484.0
+        ],
+        "front": "mesh",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9554,7 +10349,16 @@
           "SFX"
         ],
         "pcieSlots": 7,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          482.0,
+          220.0,
+          500.0
+        ],
+        "front": "mesh",
+        "fanSize": 160,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9583,7 +10387,16 @@
           "SFX"
         ],
         "pcieSlots": 11,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          476.0,
+          232.0,
+          492.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9613,7 +10426,16 @@
           "SFX"
         ],
         "pcieSlots": 8,
-        "caseSize": "全塔"
+        "caseSize": "全塔",
+        "dimensions": [
+          520.0,
+          235.0,
+          560.0
+        ],
+        "front": "mesh",
+        "fanSize": 200,
+        "frontFans": 2,
+        "rearFan": true
       },
       "benchmark": [
         0,
@@ -9643,7 +10465,16 @@
           "SFX"
         ],
         "pcieSlots": 8,
-        "caseSize": "中塔"
+        "caseSize": "中塔",
+        "dimensions": [
+          478.0,
+          230.0,
+          500.0
+        ],
+        "front": "aquarium",
+        "fanSize": 120,
+        "frontFans": 3,
+        "rearFan": true
       },
       "benchmark": [
         0,

@@ -1,3 +1,4 @@
+import {ProjectMount} from './pc/ProjectMount'
 import { Suspense, useMemo, useRef, useState } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei/core/OrbitControls.js'
@@ -214,13 +215,7 @@ function RackModule({ position, color, width = 2.65, height = 0.34, active = tru
   )
 }
 
-function ClusterRack({
-  clusterSelection,
-  dragType,
-  invalidType,
-  simulating,
-  report,
-}) {
+function ClusterRack({ clusterSelection, dragType, invalidType, simulating, report }) {
   const entries = useMemo(() => {
     const result = []
     Object.entries(clusterSelection).forEach(([id, quantity]) => {
@@ -240,8 +235,7 @@ function ClusterRack({
       return null
     })
     .filter(Boolean)
-  const rackAccent =
-    invalidType ? colors.coral : selectionColors[0] ?? colors.teal
+  const rackAccent = invalidType ? colors.coral : (selectionColors[0] ?? colors.teal)
 
   const modules = []
   Object.entries(clusterSelection).forEach(([id, quantity]) => {
@@ -295,22 +289,13 @@ function ClusterRack({
         {Array.from({ length: 14 }, (_, index) => (
           <mesh key={index} position={[0, 3.25 - index * 0.47, 1.57]}>
             <boxGeometry args={[3.1, 0.018, 0.035]} />
-            <meshBasicMaterial
-              color="#45636a"
-              transparent
-              opacity={0.28}
-              toneMapped={false}
-            />
+            <meshBasicMaterial color="#45636a" transparent opacity={0.28} toneMapped={false} />
           </mesh>
         ))}
 
         <mesh position={[0, 2.9, 1.66]}>
           <boxGeometry args={[2.92, 0.32, 0.12]} />
-          <meshStandardMaterial
-            color="#10191d"
-            metalness={0.7}
-            roughness={0.35}
-          />
+          <meshStandardMaterial color="#10191d" metalness={0.7} roughness={0.35} />
         </mesh>
         <mesh position={[-0.9, 2.9, 1.735]}>
           <boxGeometry args={[0.58, 0.035, 0.018]} />
@@ -342,11 +327,7 @@ function ClusterRack({
             <group key={x} position={[x, 0, 0]}>
               <mesh castShadow>
                 <boxGeometry args={[0.58, 0.64, 0.24]} />
-                <meshStandardMaterial
-                  color="#182329"
-                  metalness={0.72}
-                  roughness={0.32}
-                />
+                <meshStandardMaterial color="#182329" metalness={0.72} roughness={0.32} />
               </mesh>
               <mesh position={[0, 0.19, 0.13]}>
                 <boxGeometry args={[0.28, 0.025, 0.018]} />
@@ -363,12 +344,7 @@ function ClusterRack({
 
         <mesh position={[-1.76, 1.7, 1.63]}>
           <boxGeometry args={[0.035, 1.25, 0.035]} />
-          <meshBasicMaterial
-            color={colors.amber}
-            transparent
-            opacity={0.55}
-            toneMapped={false}
-          />
+          <meshBasicMaterial color={colors.amber} transparent opacity={0.55} toneMapped={false} />
         </mesh>
       </group>
 
@@ -379,24 +355,12 @@ function ClusterRack({
         </mesh>
         <mesh position={[0, 0.12, 0]} rotation={[-Math.PI / 2, 0, 0]}>
           <ringGeometry args={[0.72, 0.75, 48]} />
-          <meshBasicMaterial
-            color={colors.teal}
-            transparent
-            opacity={0.52}
-            toneMapped={false}
-          />
+          <meshBasicMaterial color={colors.teal} transparent opacity={0.52} toneMapped={false} />
         </mesh>
         {[0, 1, 2].map((index) => (
-          <mesh
-            key={index}
-            position={[Math.sin(index * 2.1) * 0.73, 0.15, Math.cos(index * 2.1) * 0.73]}
-          >
+          <mesh key={index} position={[Math.sin(index * 2.1) * 0.73, 0.15, Math.cos(index * 2.1) * 0.73]}>
             <cylinderGeometry args={[0.1, 0.12, 0.22, 12]} />
-            <meshStandardMaterial
-              color="#213036"
-              emissive={colors.teal}
-              emissiveIntensity={0.12}
-            />
+            <meshStandardMaterial color="#213036" emissive={colors.teal} emissiveIntensity={0.12} />
           </mesh>
         ))}
       </group>
@@ -405,17 +369,10 @@ function ClusterRack({
         mode="cluster"
         active={active}
         intensity={
-          report
-            ? 1 - Math.min(report.factors?.interconnect ?? 1, report.factors?.pcie ?? 1)
-            : 1
+          report ? 1 - Math.min(report.factors?.interconnect ?? 1, report.factors?.pcie ?? 1) : 1
         }
       />
-      <pointLight
-        position={[0, 1.1, 1.9]}
-        intensity={active ? 7 : 2.5}
-        distance={5}
-        color={rackAccent}
-      />
+      <pointLight position={[0, 1.1, 1.9]} intensity={active ? 7 : 2.5} distance={5} color={rackAccent} />
     </group>
   )
 }
@@ -429,26 +386,27 @@ function SceneContent({
   simulating,
   report,
   explode,
+  glass,
 }) {
   return (
     <>
       <color attach="background" args={['#080c0f']} />
       <fog attach="fog" args={['#080c0f', 18, 35]} />
-      <StudioLights rack={mode === 'cluster'} />
+      {mode === 'cluster' && <StudioLights rack />}
       <Floor rack={mode === 'cluster'} />
       {mode === 'pc' ? (
         <PcBuild
           pcSelection={pcSelection}
-          dragType={dragType}
           invalidType={invalidType}
           simulating={simulating}
           report={report}
+          glass={glass}
           explode={explode}
           trailing={
             <FlowParticles
               mode="pc"
               active={simulating || Boolean(report && !report.blocking)}
-              intensity={report ? report.power?.penalty ?? 1 : 1}
+              intensity={report ? (report.power?.penalty ?? 1) : 1}
             />
           }
         />
@@ -466,6 +424,8 @@ function SceneContent({
 }
 
 export default function HardwareLabScene({
+  targetItem,
+  marker,
   mode,
   pcSelection,
   clusterSelection,
@@ -476,7 +436,35 @@ export default function HardwareLabScene({
 }) {
   const isPc = mode === 'pc'
   const [explode, setExplode] = useState(0)
-  const [rgbOn, setRgbOn] = useState(true)
+  const orbit = useRef()
+  const [detail, setDetail] = useState(false)
+  function inspect() {
+    const o = orbit.current
+    if (!o) return
+    if (!detail) {
+      setGlass(false)
+      setExplode(0)
+    }
+    o.object.position.set(...(detail ? [-3.5, 4.85, 11.27] : [.23, 3.65, 4.48]))
+    o.target.set(...(detail ? [0.15, 2.15, 0] : [-.83, 2.96, -.72]))
+    o.update()
+    setDetail(!detail)
+  }
+  // Preserve the orbit angle and fit the separated parts in the narrow middle pane.
+  function separate(value) {
+    if (detail) inspect()
+    const controls = orbit.current
+    if (controls && (value || explode)) {
+      const camera = controls.object
+      const fit = Math.max(1, 0.815 / camera.aspect)
+      const distance = Math.min(26, (12 + 5.1 * value) * fit)
+      camera.position.sub(controls.target).setLength(distance).add(controls.target)
+      controls.update()
+    }
+    setExplode(value)
+  }
+  const [glass, setGlass] = useState(false)
+  const [rgbOn, setRgbOn] = useState(rgbState.enabled)
 
   return (
     <div className="hw-canvas-wrap">
@@ -485,7 +473,7 @@ export default function HardwareLabScene({
         shadows
         dpr={[1, 1.65]}
         camera={{
-          position: isPc ? [5.4, 6.3, 9.0] : [9.2, 6.8, 10.4],
+          position: isPc ? [-3.5, 4.85, 11.27] : [9.2, 6.8, 10.4],
           fov: isPc ? 34 : 40,
           near: 0.1,
           far: 80,
@@ -501,6 +489,7 @@ export default function HardwareLabScene({
         }}
       >
         <Suspense fallback={null}>
+          {targetItem && <ProjectMount selection={pcSelection} item={targetItem} marker={marker} explode={explode} />}
           <SceneContent
             mode={mode}
             pcSelection={pcSelection}
@@ -509,33 +498,50 @@ export default function HardwareLabScene({
             invalidType={invalidType}
             simulating={simulating}
             report={report}
+            glass={glass}
             explode={explode}
           />
           <OrbitControls
+            ref={orbit}
             makeDefault
             enableDamping
             dampingFactor={0.07}
-            minDistance={5.5}
-            maxDistance={20}
+            minDistance={isPc ? 3.2 : 5.5}
+            maxDistance={isPc ? 26 : 20}
             minPolarAngle={0.42}
             maxPolarAngle={Math.PI / 2.05}
-            target={isPc ? [0.15, 2.15, 0] : [0, 3.25, 0]}
+            target={isPc ? (detail ? [-.83, 2.96, -.72] : [0.15, 2.15, 0]) : [0, 3.25, 0]}
           />
         </Suspense>
       </Canvas>
 
       {isPc && (
         <div className="hw-real-controls">
+          <button className="hw-real-rgb" type="button" onClick={inspect}>
+            {detail ? '整机' : '近看'}
+          </button>
+          <button
+            type="button"
+            className="hw-real-rgb"
+            aria-pressed={glass && !explode}
+            onClick={() => {
+              setGlass(explode > 0 || !glass)
+              separate(0)
+            }}
+          >
+            {glass && !explode ? '取下侧板' : '装上侧板'}
+          </button>
           <div className="hw-real-row">
             <span className="hw-real-label">拆解</span>
             <input
+              aria-label="拆解程度"
               className="hw-real-slider"
               type="range"
               min="0"
               max="1"
               step="0.01"
               value={explode}
-              onChange={(event) => setExplode(Number(event.target.value))}
+              onChange={(event) => separate(Number(event.target.value))}
             />
             <span className="hw-real-value">{Math.round(explode * 100)}%</span>
           </div>

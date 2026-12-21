@@ -1,3 +1,4 @@
+import { radiatorSize } from '../studio/radiator'
 import pcLibraryData from '../data/hardware/pc-hardware.json'
 import { PC_REQUIRED_TYPES, PC_TASKS } from '../data/simulationConfig'
 
@@ -114,7 +115,13 @@ function validateCompatibility(selection) {
   if (chassis && cooler) {
     const height = cooler.compatible.height ?? 0
     const limit = chassis.compatible.maxCoolerHeight ?? 0
-    if (limit && height > limit) {
+    const radiator = radiatorSize(cooler.id)
+    const allowed = chassis.compatible.topRadiators
+    if (radiator && allowed && !allowed.includes(Math.round(radiator.length*100))) {
+      errors.push({code:'CASE_TOP_RADIATOR',title:'顶部冷排尺寸不匹配',
+        message:chassis.name+' 顶部仅支持 '+allowed.join(' / ')+' mm 冷排。'})
+    }
+    if (!radiator && limit && height > limit) {
       errors.push({
         code: 'CASE_COOLER_HEIGHT',
         title: '散热器高于机箱限高',

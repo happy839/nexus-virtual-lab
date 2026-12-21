@@ -1,0 +1,102 @@
+{
+  "batch": "Fractal Design workbench cases",
+  "generator": "blender/x870/cases.py",
+  "source_blend": "blender/x870/Cases.blend",
+  "coordinate_contract": {
+    "modelling": "millimetres; +X toward front, +Y up, +Z open display side",
+    "blender_source_bake": "meshes baked to metres; export_yup=True",
+    "workbench_transform": "GLTFLoader -> rotation [PI/2,0,0], scale 10; 1 unit = 100 mm",
+    "rear_x_mm": -218.0,
+    "foot_bottom_y_mm": 0.0,
+    "top_y_mm": "case H",
+    "motherboard_plane_z_mm": -92.8,
+    "psu_shroud_top_y_mm": 124.0,
+    "psu_opening": "rear sheet split around an actual 152 x 98 mm opening",
+    "pcie_first_slot_y_mm": "H - 24 - 182.7; pitch 20.32 mm; ATX 7 / micro-ATX 4 slots",
+    "display_side": "left/TG side is intentionally open in the GLB like North XL; hidden glass panel exists only in Cases.blend"
+  },
+  "cases": [
+    {
+      "key": "north",
+      "sku": "case-fd-north",
+      "label": "Fractal North",
+      "dimensions_mm": [
+        447.0,
+        215.0,
+        469.0
+      ],
+      "fan_mm": 140.0,
+      "front_fans": 2,
+      "rgb": false,
+      "pcie_slots": 7,
+      "pattern": "north",
+      "url": "https://www.fractal-design.com/products/cases/north-series/north/north-charcoal-black/",
+      "source_case_dimensions": "447 x 215 x 469 mm (catalog / Fractal North official specifications)",
+      "reference": ".codex-qa/cases/refs/north-ref.jpg",
+      "notes": "Walnut vertical slats, fine steel mesh, round feet with bronze trim; 2x140 mm front mount."
+    },
+    {
+      "key": "meshify2c",
+      "sku": "case-fd-meshify-2-compact",
+      "label": "Fractal Meshify 2 Compact",
+      "dimensions_mm": [
+        424.0,
+        210.0,
+        475.0
+      ],
+      "fan_mm": 140.0,
+      "front_fans": 2,
+      "rgb": false,
+      "pcie_slots": 7,
+      "pattern": "meshify",
+      "url": "https://www.fractal-design.com/products/cases/meshify/meshify-2-compact/black-tg-dark-tint/",
+      "source_case_dimensions": "424 x 210 x 475 mm (body 412 x 210 x 455 mm) - official specification",
+      "reference": ".codex-qa/cases/refs/meshify2c-ref.jpg",
+      "notes": "Faceted octagonal front bezel around diamond mesh, dark tint TG left side, Fractal badge lower-left."
+    },
+    {
+      "key": "popAir",
+      "sku": "case-fd-pop-air",
+      "label": "Fractal Pop Air RGB",
+      "dimensions_mm": [
+        473.5,
+        215.0,
+        454.0
+      ],
+      "fan_mm": 120.0,
+      "front_fans": 2,
+      "rgb": true,
+      "pcie_slots": 7,
+      "pattern": "pop",
+      "url": "https://www.fractal-design.com/products/cases/pop/pop-air/rgb-orange-core/",
+      "source_case_dimensions": "473.5 x 215 x 454 mm (catalog / official specification)",
+      "reference": ".codex-qa/cases/refs/popair-ref.jpg",
+      "notes": "Upper perforated mesh front, separate solid lower cover, two static 120 mm RGB fans, four block feet."
+    },
+    {
+      "key": "popMini",
+      "sku": "case-fd-pop-mini-air",
+      "label": "Fractal Pop Mini Air RGB",
+      "dimensions_mm": [
+        432.0,
+        215.0,
+        393.0
+      ],
+      "fan_mm": 120.0,
+      "front_fans": 2,
+      "rgb": true,
+      "pcie_slots": 4,
+      "pattern": "pop",
+      "url": "https://www.fractal-design.com/products/cases/pop-series/pop-mini-air/pop-mini-air-rgb-black-tg-clear-tint/",
+      "source_case_dimensions": "432 x 215 x 393 mm (catalog / official specification)",
+      "reference": ".codex-qa/cases/refs/popmini-ref.jpg",
+      "notes": "Compact Pop body with upper mesh front, 2x120 mm RGB fans and 4 PCIe slots; micro-ATX case."
+    }
+  ],
+  "verification": {
+    "glb_nominal_bbox": "x[-218, -218+L], y up 0..H, width lateral +-W/2",
+    "browser_integration": "Case catalog entries installed and rendered in Workbench; scripts/checkStudio.mjs passed",
+    "visual_review": "compared with official product views and .codex-qa/cases/refs/*.jpg; QA renders in .codex-qa/cases/",
+    "bbox_check": "GLBs re-imported into Blender; overall envelope checked against nominal L x W x H and foot datum"
+  }
+}

@@ -8,3 +8,7 @@ dist
 
 shots/
 scripts/.zol-cache.json
+__pycache__/
+*.pyc
+*.blend[0-9]
+public/models/**/*.next.glb

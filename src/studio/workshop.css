@@ -1,0 +1,424 @@
+.forge {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: row;
+  padding-top: 66px;
+  --gold: #ffbc70;
+  --rule: #ffffff1b;
+  background: #101114;
+  color: #f9f8f5;
+  font:
+    14px 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+}
+.forge button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: transparent;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.forge button:hover,
+.forge button[aria-pressed='true'] {
+  background: #ffffff10;
+  color: var(--gold);
+}
+.forge button:disabled {
+  opacity: 0.38;
+}
+.forge header,
+.forge footer,
+.forge label,
+.forge .views {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.forge header {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 66px;
+  border-bottom: 1px solid var(--rule);
+  padding: 0 22px;
+  z-index: 6;
+  background: #111215;
+}
+.forge header div,
+.forge main,
+.forge nav {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+}
+.forge header b {
+  border-left: 1px solid #ffffff38;
+  padding-left: 23px;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+.forge button.hot,
+.forge button.seat {
+  background: var(--gold);
+  color: #21160c;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.forge aside {
+  width: clamp(230px, 21vw, 340px);
+  background: #16171b;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid var(--rule);
+  z-index: 5;
+}
+.forge section {
+  padding: 22px 20px 14px;
+}
+.forge small,
+.forge em,
+.forge .legend {
+  color: #aaaeb7;
+  font:
+    12px 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  display: block;
+}
+.forge section > small,
+.forge article small {
+  letter-spacing: 2px;
+  color: var(--gold);
+  font: 11px monospace;
+}
+.forge h2 {
+  margin: 9px 0;
+  font-size: 22px;
+}
+.forge em {
+  float: right;
+  line-height: 30px;
+}
+.forge progress {
+  width: 100%;
+  height: 3px;
+  appearance: none;
+  display: block;
+  margin-top: 15px;
+}
+.forge progress::-webkit-progress-bar {
+  background: #393a40;
+}
+.forge progress::-webkit-progress-value {
+  background: var(--gold);
+}
+.forge nav {
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #414249 transparent;
+  padding: 0 10px;
+}
+.forge nav button {
+  width: 100%;
+  text-align: left;
+  padding: clamp(9px, 1.45vh, 20px) 12px;
+  gap: 12px;
+  border-bottom: 1px solid #ffffff0b;
+}
+.forge nav span {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+}
+.forge nav small {
+  margin-top: 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.forge nav svg {
+  color: #a9aeb9;
+  flex-shrink: 0;
+}
+.forge nav svg:last-child {
+  color: var(--gold);
+}
+.forge footer {
+  justify-content: space-evenly;
+  border-top: 1px solid var(--rule);
+  padding: 11px 0;
+}
+.forge footer button,
+.forge .catalog section button {
+  border: 1px solid #ffffff26;
+}
+.forge main {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 43%, #454853, #262931 46%, #111317 80%);
+}
+.forge .stage {
+  position: absolute;
+  inset: 50px 0 35px;
+}
+.forge .seat-portal { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.forge .seat-portal .seat, .forge .seat-portal .fastener-marker { pointer-events: auto; }
+.forge .fastener-marker { padding: 6px 8px; background: #14161bf2; border: 1px solid #ffbc7099; white-space: nowrap; color: var(--gold); }
+.forge .fastener-marker small { white-space: nowrap; color: #d0d3da; }
+.forge .views,
+.forge .legend {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #131418d9;
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  padding: 3px;
+  top: 12px;
+  white-space: nowrap;
+}
+.forge .legend {
+  top: auto;
+  bottom: 10px;
+  max-width: 96%;
+  padding: 8px 14px;
+  text-align: center;
+  color: #e2dacf;
+  white-space: normal;
+  width: max-content;
+  pointer-events: none;
+}
+.forge[data-service] .stage { bottom: 171px; }
+.forge .service-controls {
+  position: absolute;
+  inset: auto 12px 10px;
+  z-index: 3;
+  max-width: 680px;
+  margin-inline: auto;
+  padding: 10px 12px;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background: #14161bf2;
+}
+.forge .service-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; }
+.forge .service-heading strong { color: var(--gold); }
+.forge .service-heading span { color: #bdc3cc; font-size: 12px; }
+.forge .service-heading .hot { margin-inline-start: auto; }
+.forge .service-controls p { margin: 4px 0 0; color: #d6d9df; font-size: 12px; overflow-wrap: anywhere; }
+.forge .service-controls .service-bench { color: var(--gold); }
+.forge .service-fasteners { display: flex; gap: 8px; margin: 5px 0; flex-wrap: wrap; }
+.forge .service-fasteners button, .forge .fastener-tabs button { border: 1px solid var(--rule); padding: 5px 8px; }
+.forge .fastener-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.forge .fastener-tab-state { color: #9ba7b0; }
+.forge .fastener-tab-state[data-open="true"] { color: #91d8aa; }
+.forge .fastener-grip { margin-top: 10px; background: #101318; border: 1px solid #ffffff25; border-radius: 10px; cursor: grab; touch-action: none; user-select: none; }
+.forge .fastener-grip:active { cursor: grabbing; }
+.forge .fastener-grip[aria-disabled="true"] { cursor: default; opacity: .66; }
+.forge .fastener-grip svg { width: 100%; display: block; }
+.forge .fastener-detail .fastener-order { color: var(--gold); }
+.forge[data-service] nav button[data-removed="true"] { color: var(--gold); }
+@media (max-width: 640px) {
+  .forge[data-service] .stage { bottom: 213px; }
+  .forge .service-controls { inset-inline: 5px; padding: 8px; }
+  .forge .service-heading { gap: 4px 7px; }
+  .forge .service-heading .hot { margin-inline-start: 0; }
+}
+.forge .catalog {
+  border-left: 1px solid var(--rule);
+}
+.forge .catalog section button:first-child,
+.forge article button {
+  float: right;
+}
+.forge .catalog nav small {
+  white-space: normal;
+}
+.forge label {
+  background: #0f1013;
+  border-radius: 6px;
+  padding: 10px;
+  margin-top: 14px;
+}
+.forge input {
+  background: none;
+  border: 0;
+  color: white;
+  min-width: 0;
+  width: 100%;
+}
+.forge .catalog img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  background: white;
+  border-radius: 6px;
+}
+.forge .catalog .hot {
+  margin-top: 12px;
+  width: 100%;
+}
+.forge article,
+.forge .empty {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+.forge article {
+  padding: 24px;
+  border: 1px solid #ffffff29;
+  border-radius: 14px;
+  max-height: 86%;
+  overflow: auto;
+  background: #15161bfa;
+  width: min(420px, 94%);
+  line-height: 1.65;
+  box-shadow: 0 18px 80px #0009;
+}
+@media (max-width: 940px) {
+  .forge aside:first-of-type {
+    width: 74px;
+  }
+  .forge aside:first-of-type section,
+  .forge aside:first-of-type nav small,
+  .forge aside:first-of-type nav svg:last-child,
+  .forge header b {
+    display: none;
+  }
+  .forge aside:first-of-type nav button,
+  .forge footer {
+    flex-direction: column;
+    gap: 4px;
+    padding: 8px 0;
+  }
+  .forge aside:first-of-type nav span,
+  .forge footer button {
+    font-size: 11px;
+    padding: 3px;
+  }
+  .forge header {
+    padding: 0 6px;
+    gap: 0;
+  }
+  .forge button {
+    padding: 9px 8px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 670px) {
+  .forge .catalog {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 74px;
+    height: 36%;
+    width: auto;
+  }
+  .forge:has(.catalog) main {
+    margin-bottom: 36vh;
+  }
+  .forge .catalog section {
+    padding: 6px 10px;
+  }
+  .forge .catalog section > small,
+  .forge .catalog h2 {
+    display: none;
+  }
+  .forge .catalog label {
+    margin: 4px 0;
+    padding: 6px;
+  }
+  .forge .catalog .hot {
+    margin: 0;
+  }
+  .forge .views {
+    gap: 1px;
+  }
+  .forge .stage {
+    inset: 43px 0 38px;
+  }
+  .forge .legend {
+    font-size: 11px;
+    padding: 4px;
+  }
+}
+
+.forge .quantity {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: 500;
+}
+.forge .repair {
+  margin: auto;
+  width: min(460px, 94vw);
+  max-height: 90dvh;
+  padding: clamp(16px, 4vw, 26px);
+  background: #191b20;
+  color: #f9f8f5;
+  border: 1px solid #ffffff29;
+  border-radius: 14px;
+  line-height: 1.6;
+  box-shadow: 0 20px 80px #0009;
+}
+.forge .repair::backdrop { background: #080a0dbb; }
+.forge .repair-close { float: right; padding: 5px; }
+.forge .repair small, .forge .repair strong { color: var(--gold); }
+.forge .repair strong.repair-ok { color: #8fddaf; }
+.forge .repair p { color: #d1d4dc; margin: 12px 0; }
+.forge .repair .repair-option {
+  width: 100%;
+  border: 1px solid #ffffff22;
+  margin-top: 9px;
+  justify-content: space-between;
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+.forge .repair-option[aria-pressed=true] { opacity: 1; border-color: var(--gold); }
+.forge .repair .repair-goal { padding: 12px; background: #ffffff09; border-left: 2px solid var(--gold); }
+.forge .repair-actions { display: flex; justify-content: space-between; margin-top: 18px; }
+.observation-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.forge .assessment-task { position: absolute; inset: 49px 8px auto; z-index: 1; text-align: center; padding: 5px; color: #ffdbac; background: #141519ed; border-radius: 6px; font-size: 12px; pointer-events: none; }
+.forge:has(.assessment-task) .stage { top: 90px; }
+.forge[data-assessment] article .hot { float: none; }
+@media (max-width: 470px) {
+  .forge:has(.assessment-task) .stage { top: 120px; }
+}
+@media (max-width: 470px) {
+  .forge header button { padding: 9px 5px; white-space: nowrap; }
+  .forge header button svg { display: none; }
+  .forge[data-practice]:not(:has(.catalog)) .stage { bottom: 68px; }
+}
+@media (max-width: 940px) {
+  .forge aside:first-of-type nav { padding: 0 3px; }
+  .forge aside:first-of-type nav small {
+    display: block;
+    max-width: 66px;
+    font-size: 10px;
+  }
+  .forge aside:first-of-type nav button { position: relative; }
+  .forge aside:first-of-type nav svg:last-child {
+    display: block;
+    position: absolute;
+    top: 6px;
+    right: 1px;
+    width: 11px;
+  }
+  .forge aside:first-of-type nav span { text-align: center; }
+  .forge .views { max-width: 99%; gap: 1px; }
+  .forge .views button { white-space: nowrap; gap: 3px; }
+}
+@media (max-width: 430px) {
+  .forge .views svg { display: none; }
+  .forge .views button { padding: 9px 5px; font-size: 11px; }
+  .forge .catalog nav { padding: 0 4px; }
+  .forge .catalog nav button { padding: 8px 4px; gap: 6px; }
+  .forge .catalog nav span { overflow-wrap: anywhere; font-size: 12px; }
+  .forge .catalog nav small { font-size: 11px; }
+}
